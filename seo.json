@@ -1,27 +1,106 @@
 {
-  "susle": {"title": "Süsle: Sevdiğine Özel Süsleme, Kart ve Video Hazırla", "desc": "Annene, babana, sevgiline ya da arkadaşına süsleme yap; müzikli video, resim ya da hediye linki olarak gönder. Doğum günü ve yılbaşı için. Ücretsiz."},
-  "ezbere": {"title": "Ezbere: Ücretsiz Metin, Şiir ve Dua Ezberleme Sitesi", "desc": "Şiir, dua, sunum ya da replik: metnini yapıştır, kelimeler azar azar gizlensin, sen hatırla. Cümle cümle ezberle, aralıklı tekrarla unutma. Ücretsiz."},
-  "tikle": {"title": "Tikle: Ücretsiz Yapılacaklar Listesi (To Do List) Uygulaması", "desc": "“Yarın 10’da diş hekimi” yaz, Tikle anlasın. Sade, istediğin gibi özelleştirilen Türkçe yapılacaklar listesi. Üyeliksiz, reklamsız, ücretsiz."},
-  "makas": {"title": "Makas: Ücretsiz Filigransız Video Düzenleyici (Online)", "desc": "Videonu kes, birleştir, yazı ve müzik ekle, Reels ve TikTok için 9:16 yap, WhatsApp durumu için böl. Filigran yok, üyelik yok, video yüklenmez."},
-  "ay-sonu": {"title": "Ay Sonu: Ücretsiz Bütçe ve Harcama Takibi Uygulaması", "desc": "Gelir, gider ve borcuna göre bu ay ne kadar harcayabileceğini gör. Harcamaları kategorile, taksitleri izle, günlük limitini bil. Ücretsiz, üyeliksiz."},
-  "hergun1proje": {"title": "Her Gün 1 Proje: Ücretsiz Türkçe Oyunlar, Araçlar ve Siteler", "desc": "Her gün yeni bir proje: ücretsiz Türkçe tarayıcı oyunları, egzersiz, İngilizce, odak ve farkındalık siteleri. Reklamsız, üyeliksiz, indirmeden kullan."},
-  "uykuya-dal": {"title": "Uykuya Dal: Kolay Uyumak İçin Sesli Uyku Rehberi", "desc": "Uyuyamıyor musun? Yatağa uzan, gözlerini kapat ve dinle: yavaş nefes ve gözünde canlanan kelimeler. Araştırmaya dayalı, ücretsiz sesli uyku rehberi."},
-  "kazan-kepce": {"title": "Kazan Kepçe: Ücretsiz Kepçe ve Canavar Doyurma Oyunu", "desc": "Kepçeyi kazana daldır, ne çıkarsa aç canavarlara fırlat! Her öğünden sonra yeni yetenek seç, Koca Aç'ı doyur. Ücretsiz, reklamsız tarayıcı oyunu."},
-  "kutsal-diyar": {"title": "Kutsal Diyar: Ücretsiz 3D Köy Kurma Oyunu (Idle)", "desc": "Tek bir tohumla solmuş diyarı canlandır: kereste taşı, köyünü kur, Kutsal Ağaç'ı büyüt. Sen yokken de üreten, tarayıcıda oynanan ücretsiz 3D idle oyun."},
-  "kose-donmece": {"title": "Köşe Dönmece: Ücretsiz 3D Şehir ve Kariyer Oyunu", "desc": "Pizza kuryeliğinden holding patronluğuna yüksel: taksi sür, işletme kur, araç kaçır, soygun planla. Tarayıcıda oynanan ücretsiz 3D şehir oyunu."},
-  "kafa-hizasi": {"title": "Kafa Hizası: Valorant Aim Antrenmanı (Ücretsiz Aim Trainer)", "desc": "Valorant sensinle birebir çalışan Türkçe aim trainer: flick, takip, switching, crosshair placement ve dur-vur için 19 senaryo. Günde 8-10 dakika, ücretsiz."},
-  "acik-algi": {"title": "Açık Algı: 9 Dakikalık Odak ve Algı Egzersizi", "desc": "Algı eşiğini ölç, nefes, geniş görüş ve çoklu takip adımlarından geç, sonra tekrar ölç. 5-9 dakikalık ücretsiz, rehberli odak ve farkındalık seansı."},
-  "kup-kup": {"title": "Küp Küp: Görseli Küplere Çevir, 3D Voxel Editör", "desc": "Renkli küplerle 3D tasarım yap ya da fotoğrafını küplere çevir. Sonucu görsel olarak al veya küplerin yerine uçtuğu videoyu indir. Ücretsiz, üyeliksiz."},
-  "tersten-soyle": {"title": "Tersten Söyle: Sesini Ters Çevir, Ters Konuşma Oyunu", "desc": "Sesini kaydet, tersten dinle ve taklit et; taklidin ters çevrilince ne çıkacak? Arkadaşlarınla oynanan ücretsiz ters ses oyunu, tarayıcıda çalışır."},
-  "anda-kal": {"title": "Anda Kal: Kaygı İçin Nefes ve Farkındalık Egzersizleri", "desc": "Geçmişin yükünü yazıp bırak, kaygını kaygı saatine park et, nefes al ve beş duyunla şimdiye dön. 1-5 dakikalık ücretsiz farkındalık egzersizleri."},
-  "tikir-tikir": {"title": "Tıkır Tıkır: Bilye Parkuru Kurma ve Bilye Yarışı Oyunu", "desc": "Rampa, huni, sarmal ve metalofonla kendi bilye parkurunu kur, renkleri yarıştır, yarışın videosunu indir. Tarayıcıda oynanan ücretsiz 3D bilye oyunu."},
-  "seken-nota": {"title": "Seken Nota: Bilyeyle Müzik Yapma Oyunu", "desc": "Neon platformları diz, bilye her çarptığında bir nota çalsın. Hazır şarkı seç ya da kendi melodini yap, videosunu indir. Ücretsiz müzik oyunu."},
-  "slime-atolyesi": {"title": "Slime Atölyesi: 3D Slime Oyunu, ASMR Slime Simülatörü", "desc": "3D slime'ını yoğur, sık, çek, tokatla, kes ve ASMR seslerini dinle. Rengini, simini ve süslerini sen seç. Tarayıcıda oynanan ücretsiz slime oyunu."},
-  "tek-cizgi-kelime": {"title": "Tek Çizgi Kelime: Kalemi Kaldırmadan Çizim Oyunu", "desc": "Muz, ev, kuş, araba… Söyleneni 30 saniyede, kalemi kaldırmadan tek çizgiyle çiz. Çizimlerini galerinde biriktir ve paylaş. Ücretsiz çizim oyunu."},
-  "kelime-zinciri": {"title": "Kelime Zinciri: Günlük Türkçe Kelime Bulmacası", "desc": "Her gün yeni bir Türkçe kelime bulmacası: her hamlede tek harf değiştir, hedef kelimeye en kısa yoldan ulaş. Ücretsiz günlük kelime oyunu."},
-  "zaman-algisi-oyunu": {"title": "Zaman Algısı Oyunu: Kronometreye Bakmadan Süreyi Tahmin Et", "desc": "BAŞLA'ya bas, istediğin an dur ve kaç saniye geçtiğini tahmin et. Tek başına puanını gör ya da 2-6 arkadaşınla yarış. Ücretsiz zaman tahmin oyunu."},
-  "formda": {"title": "Formda: Evde Ekipmansız 10 Dakikalık Günlük Egzersiz", "desc": "Her gün 10 dakikada evde, ekipmansız antrenman: ısınma, güç hareketi, kardiyo ve bir sağlıklı alışkanlık. Ücretsiz, reklamsız, üyeliksiz."},
-  "lokma": {"title": "Lokma İngilizce: Günde 5 Dakikada Ücretsiz İngilizce Öğren", "desc": "Her gün 5 yeni İngilizce kelime, mini test, günün kalıbı ve gerçek hayatta küçük bir görev. Günde 5 dakika; ücretsiz, reklamsız, üyeliksiz."},
-  "sosyal-cesaret": {"title": "Cesaret Adımı: Sosyal Kaygı İçin Günlük Küçük Görevler", "desc": "Sosyal kaygı ve utangaçlığa karşı her gün küçük bir cesaret görevi. Ücretsiz, reklamsız, üyeliksiz; verilerin yalnızca kendi cihazında saklanır."},
-  "dijital-detoks": {"title": "Dijital Detoks: Ekran Süresini Azaltmak İçin Günlük Görevler", "desc": "Günün detoks görevi, telefonsuz odak molası, ekran süresi kaydı ve akşam yansımasıyla ekran süreni adım adım azalt. Ücretsiz, reklamsız, üyeliksiz."}
+  "yil-fisim": {
+    "title": "2026 Fişim: Yılının Fişini Kes, Hikâyende Paylaş",
+    "desc": "12 soruda 2026'nın hesabını çıkar: kaç bardak çay, kaç 'pazartesi başlarım', kaç km Reels. Fişini kes, hikâyende paylaş, arkadaşınla uyumuna bak."
+  },
+  "susle": {
+    "title": "Süsle: Sevdiğine Özel Süsleme, Kart ve Video Hazırla",
+    "desc": "Annene, babana, sevgiline ya da arkadaşına süsleme yap; müzikli video, resim ya da hediye linki olarak gönder. Doğum günü ve yılbaşı için. Ücretsiz."
+  },
+  "ezbere": {
+    "title": "Ezbere: Ücretsiz Metin, Şiir ve Dua Ezberleme Sitesi",
+    "desc": "Şiir, dua, sunum ya da replik: metnini yapıştır, kelimeler azar azar gizlensin, sen hatırla. Cümle cümle ezberle, aralıklı tekrarla unutma. Ücretsiz."
+  },
+  "tikle": {
+    "title": "Tikle: Ücretsiz Yapılacaklar Listesi (To Do List) Uygulaması",
+    "desc": "“Yarın 10’da diş hekimi” yaz, Tikle anlasın. Sade, istediğin gibi özelleştirilen Türkçe yapılacaklar listesi. Üyeliksiz, reklamsız, ücretsiz."
+  },
+  "makas": {
+    "title": "Makas: Ücretsiz Filigransız Video Düzenleyici (Online)",
+    "desc": "Videonu kes, birleştir, yazı ve müzik ekle, Reels ve TikTok için 9:16 yap, WhatsApp durumu için böl. Filigran yok, üyelik yok, video yüklenmez."
+  },
+  "ay-sonu": {
+    "title": "Ay Sonu: Ücretsiz Bütçe ve Harcama Takibi Uygulaması",
+    "desc": "Gelir, gider ve borcuna göre bu ay ne kadar harcayabileceğini gör. Harcamaları kategorile, taksitleri izle, günlük limitini bil. Ücretsiz, üyeliksiz."
+  },
+  "hergun1proje": {
+    "title": "Her Gün 1 Proje: Ücretsiz Türkçe Oyunlar, Araçlar ve Siteler",
+    "desc": "Her gün yeni bir proje: ücretsiz Türkçe tarayıcı oyunları, egzersiz, İngilizce, odak ve farkındalık siteleri. Reklamsız, üyeliksiz, indirmeden kullan."
+  },
+  "uykuya-dal": {
+    "title": "Uykuya Dal: Kolay Uyumak İçin Sesli Uyku Rehberi",
+    "desc": "Uyuyamıyor musun? Yatağa uzan, gözlerini kapat ve dinle: yavaş nefes ve gözünde canlanan kelimeler. Araştırmaya dayalı, ücretsiz sesli uyku rehberi."
+  },
+  "kazan-kepce": {
+    "title": "Kazan Kepçe: Ücretsiz Kepçe ve Canavar Doyurma Oyunu",
+    "desc": "Kepçeyi kazana daldır, ne çıkarsa aç canavarlara fırlat! Her öğünden sonra yeni yetenek seç, Koca Aç'ı doyur. Ücretsiz, reklamsız tarayıcı oyunu."
+  },
+  "kutsal-diyar": {
+    "title": "Kutsal Diyar: Ücretsiz 3D Köy Kurma Oyunu (Idle)",
+    "desc": "Tek bir tohumla solmuş diyarı canlandır: kereste taşı, köyünü kur, Kutsal Ağaç'ı büyüt. Sen yokken de üreten, tarayıcıda oynanan ücretsiz 3D idle oyun."
+  },
+  "kose-donmece": {
+    "title": "Köşe Dönmece: Ücretsiz 3D Şehir ve Kariyer Oyunu",
+    "desc": "Pizza kuryeliğinden holding patronluğuna yüksel: taksi sür, işletme kur, araç kaçır, soygun planla. Tarayıcıda oynanan ücretsiz 3D şehir oyunu."
+  },
+  "kafa-hizasi": {
+    "title": "Kafa Hizası: Valorant Aim Antrenmanı (Ücretsiz Aim Trainer)",
+    "desc": "Valorant sensinle birebir çalışan Türkçe aim trainer: flick, takip, switching, crosshair placement ve dur-vur için 19 senaryo. Günde 8-10 dakika, ücretsiz."
+  },
+  "acik-algi": {
+    "title": "Açık Algı: 9 Dakikalık Odak ve Algı Egzersizi",
+    "desc": "Algı eşiğini ölç, nefes, geniş görüş ve çoklu takip adımlarından geç, sonra tekrar ölç. 5-9 dakikalık ücretsiz, rehberli odak ve farkındalık seansı."
+  },
+  "kup-kup": {
+    "title": "Küp Küp: Görseli Küplere Çevir, 3D Voxel Editör",
+    "desc": "Renkli küplerle 3D tasarım yap ya da fotoğrafını küplere çevir. Sonucu görsel olarak al veya küplerin yerine uçtuğu videoyu indir. Ücretsiz, üyeliksiz."
+  },
+  "tersten-soyle": {
+    "title": "Tersten Söyle: Sesini Ters Çevir, Ters Konuşma Oyunu",
+    "desc": "Sesini kaydet, tersten dinle ve taklit et; taklidin ters çevrilince ne çıkacak? Arkadaşlarınla oynanan ücretsiz ters ses oyunu, tarayıcıda çalışır."
+  },
+  "anda-kal": {
+    "title": "Anda Kal: Kaygı İçin Nefes ve Farkındalık Egzersizleri",
+    "desc": "Geçmişin yükünü yazıp bırak, kaygını kaygı saatine park et, nefes al ve beş duyunla şimdiye dön. 1-5 dakikalık ücretsiz farkındalık egzersizleri."
+  },
+  "tikir-tikir": {
+    "title": "Tıkır Tıkır: Bilye Parkuru Kurma ve Bilye Yarışı Oyunu",
+    "desc": "Rampa, huni, sarmal ve metalofonla kendi bilye parkurunu kur, renkleri yarıştır, yarışın videosunu indir. Tarayıcıda oynanan ücretsiz 3D bilye oyunu."
+  },
+  "seken-nota": {
+    "title": "Seken Nota: Bilyeyle Müzik Yapma Oyunu",
+    "desc": "Neon platformları diz, bilye her çarptığında bir nota çalsın. Hazır şarkı seç ya da kendi melodini yap, videosunu indir. Ücretsiz müzik oyunu."
+  },
+  "slime-atolyesi": {
+    "title": "Slime Atölyesi: 3D Slime Oyunu, ASMR Slime Simülatörü",
+    "desc": "3D slime'ını yoğur, sık, çek, tokatla, kes ve ASMR seslerini dinle. Rengini, simini ve süslerini sen seç. Tarayıcıda oynanan ücretsiz slime oyunu."
+  },
+  "tek-cizgi-kelime": {
+    "title": "Tek Çizgi Kelime: Kalemi Kaldırmadan Çizim Oyunu",
+    "desc": "Muz, ev, kuş, araba… Söyleneni 30 saniyede, kalemi kaldırmadan tek çizgiyle çiz. Çizimlerini galerinde biriktir ve paylaş. Ücretsiz çizim oyunu."
+  },
+  "kelime-zinciri": {
+    "title": "Kelime Zinciri: Günlük Türkçe Kelime Bulmacası",
+    "desc": "Her gün yeni bir Türkçe kelime bulmacası: her hamlede tek harf değiştir, hedef kelimeye en kısa yoldan ulaş. Ücretsiz günlük kelime oyunu."
+  },
+  "zaman-algisi-oyunu": {
+    "title": "Zaman Algısı Oyunu: Kronometreye Bakmadan Süreyi Tahmin Et",
+    "desc": "BAŞLA'ya bas, istediğin an dur ve kaç saniye geçtiğini tahmin et. Tek başına puanını gör ya da 2-6 arkadaşınla yarış. Ücretsiz zaman tahmin oyunu."
+  },
+  "formda": {
+    "title": "Formda: Evde Ekipmansız 10 Dakikalık Günlük Egzersiz",
+    "desc": "Her gün 10 dakikada evde, ekipmansız antrenman: ısınma, güç hareketi, kardiyo ve bir sağlıklı alışkanlık. Ücretsiz, reklamsız, üyeliksiz."
+  },
+  "lokma": {
+    "title": "Lokma İngilizce: Günde 5 Dakikada Ücretsiz İngilizce Öğren",
+    "desc": "Her gün 5 yeni İngilizce kelime, mini test, günün kalıbı ve gerçek hayatta küçük bir görev. Günde 5 dakika; ücretsiz, reklamsız, üyeliksiz."
+  },
+  "sosyal-cesaret": {
+    "title": "Cesaret Adımı: Sosyal Kaygı İçin Günlük Küçük Görevler",
+    "desc": "Sosyal kaygı ve utangaçlığa karşı her gün küçük bir cesaret görevi. Ücretsiz, reklamsız, üyeliksiz; verilerin yalnızca kendi cihazında saklanır."
+  },
+  "dijital-detoks": {
+    "title": "Dijital Detoks: Ekran Süresini Azaltmak İçin Günlük Görevler",
+    "desc": "Günün detoks görevi, telefonsuz odak molası, ekran süresi kaydı ve akşam yansımasıyla ekran süreni adım adım azalt. Ücretsiz, reklamsız, üyeliksiz."
+  }
 }
