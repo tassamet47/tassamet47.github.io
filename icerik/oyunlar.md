@@ -1,3 +1,25 @@
+@ dilim-dilim
+repo: dilim-dilim
+h1: Pizzacı oyunu nasıl oynanır?
+title: Pizzacı Oyunu Nasıl Oynanır? Pizza Dükkânı İşletme Rehberi
+desc: Pizza dükkânı işletme oyunu Dilim Dilim'de önce ne alınır, hangi çalışan ne işe yarar, şubeler nasıl hızlı büyür? Kısa ipuçları ve ücretsiz oyna bağlantısı.
+link: Dilim Dilim'i oyna
+Dilim Dilim, kendi pizzacını tek fırınla açıp büyüttüğün bir işletme oyunu. Hamuru hazırlık masasından alır, fırına verir, pişen pizzayı tezgâha bırakır, kasada parayı toplarsın. Hepsi yanına yaklaşınca kendiliğinden olur; bilgisayarda W A S D ile yürümen yeter.
+## Dükkânı hızlı büyütmek için
+- İlk paranı bekletme. Kesik çizgili karede durunca para oraya akar ve yeni eşya kurulur.
+- Tepsini erken geliştir. Bir seferde daha çok pizza taşımak ilk dakikalarda en çok yolu kısaltır.
+- Kasiyer gelince kasada beklemen gerekmez. O andan sonra fırınlarla tezgâh arasında kal.
+- Aşçı fırınlara hamur, garson tezgâha pizza taşır. İkisi birlikteyken sen paket siparişine bakabilirsin.
+- Paket servis siparişleri iki kat öder. Kurye dönünce parasını paket masasından alırsın.
+## Yıldızlar ve şubeler
+Bir ürünü sattıkça yıldız kazanır, her yıldız fiyatını %20 artırır. Dükkân tamamlanınca yeni şubeye geçersin. Geliştirmelerin ve yıldızların seninle gelir, eski şube de para kazandırmayı sürdürür. Sekiz farklı yer var, sonrasında şubeler devam eder.
+? Dilim Dilim My Mini Mart'a benziyor mu?
+Evet, aynı türden. Ürünü elinle taşır, satar, kazandığınla dükkânı büyütürsün. Burada market yerine pizzacı işletiyorsun; tarif yıldızları, paket servis ve şubeler var.
+? Pizza oyunu telefonda da çalışır mı?
+Evet, tarayıcıdan açılır. Ekranı sürükleyerek yürürsün, indirme gerekmez.
+? Oyun kaydediliyor mu?
+Evet, kullandığın tarayıcıda kaydedilir. Tarayıcı verilerini silersen kayıt da silinir.
+
 @ kunduz-koprusu
 repo: kunduz-koprusu
 h1: Köprü yapma oyunu nasıl kazanılır?
