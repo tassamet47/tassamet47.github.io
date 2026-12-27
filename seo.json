@@ -3,12 +3,16 @@
     "title": "Son Sefer: Otobüs Yolcu Bindirme Oyunu, Sakin Bulmaca",
     "desc": "Otobüsleri otoparktan çıkar, yolcuları renklerine göre bindir. Süresiz, koyu temalı, rahatlatıcı otobüs bulmacası. Ücretsiz ve indirmesiz oyna.",
     "alt": [
-      "otobüs oyunu",
       "otobüs yolcu bindirme oyunu",
+      "otobüs renk oyunu",
+      "otobüs oyunu",
       "otoparktan araba çıkarma oyunu",
       "rahatlatıcı oyun",
-      "kafa dağıtmalık oyun",
-      "renk eşleştirme oyunu"
+      "kafa dağıtmalık oyun"
+    ],
+    "hak": [
+      "Son Sefer, otobüslere yolcu bindirdiğin sakin bir bulmaca. Sıkışık park yerindeki renkli otobüsleri doğru sırayla çıkarırsın; durakta bekleyenler kendi renklerindeki otobüse biner, dolan otobüs yola çıkar. Bütün duraklar dolar ve kimse binemezse seferi yeniden denersin.",
+      "Otobüs renk eşleştirme ve otoparktan araba çıkarma oyunlarını sevenler yabancılık çekmez. Burada süre sayacı yok, ekran koyu, sesler kısık; kafa dağıtmak için birkaç sefer yapıp çıkabilirsin."
     ]
   },
   "dilim-dilim": {
@@ -21,29 +25,40 @@
       "pizza dükkanı işletme oyunu",
       "restoran işletme oyunu",
       "dükkan işletme oyunu"
+    ],
+    "hak": [
+      "Dilim Dilim, tek fırınla açtığın pizzacıyı şube şube büyüttüğün bir dükkân işletme oyunu. Hamuru fırına verir, pizzayı tezgâha koyar, kasada parayı toplarsın. Kazandıkça fırın, masa ve çalışan alırsın; aşçı, garson ve kasiyer işleri devralır.",
+      "Market ya da restoran işletme oyunlarındaki \"taşı, sat, büyüt\" düzenini pizzacıya uyarladık. Bilgisayarda W A S D, telefonda parmağını sürüklemek yeter."
     ]
   },
   "kunduz-koprusu": {
-    "title": "Kunduz Köprüsü: Köprü Yapma ve Yarış Oyunu Oyna",
+    "title": "Kunduz Köprüsü: Köprü Yarışı ve Tahta Toplama Oyunu",
     "desc": "Tahta topla, köprü kur, üç kunduzdan önce karşıya geç. İndirmeden oynanan ücretsiz 3D köprü yarışı oyunu; barajını büyüt, yeni nehirler aç.",
     "alt": [
-      "köprü yapma oyunu",
       "köprü yarışı oyunu",
-      "köprü kurma oyunu",
-      "blok toplama oyunu",
+      "tahta toplama oyunu",
+      "köprü yapma oyunu",
       "renk toplama oyunu",
       "kunduz oyunu"
+    ],
+    "hak": [
+      "Kunduz Köprüsü bir köprü yarışı oyunu. Kendi renginden tahta toplar, sırtına yığar, adalar arasına köprü kurar ve üç kunduzdan önce bitişe varmaya çalışırsın. Tahtası çok olan, çarpıştığı rakibi devirir.",
+      "Yarışta döşediğin her tahta evdeki barajını büyütür, kaybettiğin yarış da işe yarar. Baraj dolunca nehrin reisiyle yarışır, kalıcı bir kart seçer ve yeni nehre geçersin."
     ]
   },
   "tamu-kapisi": {
-    "title": "Tamu Kapısı: Türkçe Idle RPG, Ücretsiz AFK Oyun",
-    "desc": "24 kahramandan beşini diz, sen yokken de savaşsınlar. Türk mitolojisinden esinlenen ücretsiz idle RPG: zindanlar, boss'lar, dokunarak kombo.",
+    "title": "Tamu Kapısı: Türk Mitolojisi Oyunu, Ücretsiz Idle RPG",
+    "desc": "24 kahramandan beşini diz, sen yokken de savaşsınlar. Türk mitolojisinden esinlenen, tarayıcıda oynanan Türkçe idle RPG: zindanlar, boss'lar, kombo.",
     "alt": [
+      "Türk mitolojisi oyunu",
+      "idle rpg",
       "idle oyun",
       "AFK oyun",
-      "clicker oyunu",
-      "zindan oyunu",
-      "Türk mitolojisi oyunu"
+      "zindan oyunu"
+    ],
+    "hak": [
+      "Tamu Kapısı, Türk mitolojisinden esinlenen Türkçe bir idle RPG. 24 kahramandan beşini dizersin, onlar kendi kendine savaşır; tarayıcıyı kapattığında da kazanmaya devam ederler. Dokunarak sen de vurabilir, kombo yapabilirsin.",
+      "10 bölümlük hikâyede Erlik Han'ın sarayına inersin. Beş sınırsız zindanın her biri başka bir takım ister: silah, zırh ve tılsım toplayıp dizilişini ona göre değiştirirsin."
     ]
   },
   "dipsiz": {
@@ -54,6 +69,10 @@
       "delik oyunu",
       "şehir yutma oyunu",
       "yiyerek büyüme oyunu"
+    ],
+    "hak": [
+      "Dipsiz, küçük bir kara delikle başlayıp koca şehri yuttuğun bir oyun. Önce çiçekleri, tavukları, çitleri yutarsın; delik büyüdükçe arabalar, evler ve gökdelenler de sığar. Bir tur 90 saniye sürer.",
+      "Altınla deliğini geliştirir, şehirde bir şey kalmayınca sıradakine geçersin. Kasabadan adaya, şeker diyarından Ay'a on temalı şehir var; ondan sonra her numara yeni bir şehir kurar."
     ]
   },
   "yil-fisim": {
@@ -137,13 +156,17 @@
     ]
   },
   "kazan-kepce": {
-    "title": "Kazan Kepçe: Ücretsiz Kepçe ve Canavar Besleme Oyunu",
-    "desc": "Kepçeyi kazana daldır, ne çıkarsa aç canavarlara fırlat! İndirmeden oynanan, reklamsız canavar ve yemek oyunu. Yetenek seç, Koca Aç'ı doyur.",
+    "title": "Kazan Kepçe: Canavar Besleme Oyunu, Ücretsiz Oyna",
+    "desc": "Kepçeyi kazana daldır, çıkan yemekleri aç canavarlara fırlat. İndirmeden oynanan, reklamsız canavar besleme oyunu. Yetenek seç, Koca Aç'ı doyur.",
     "alt": [
-      "kepçe oyunu",
+      "canavar besleme oyunu",
       "pençe oyunu",
       "canavar oyunu",
-      "yemek oyunu"
+      "yemek fırlatma oyunu"
+    ],
+    "hak": [
+      "Kazan Kepçe, aç canavarları doyurduğun bir oyun. Oyuncak makinesindeki pençe gibi kepçeyi kazana bırakırsın, ne tutarsa canavarlara fırlar: köfte doyurur, biber yakar, limon seker, soğan ağlatır.",
+      "Her turda tek dalış hakkın var ve canavarlar bir adım yaklaşır. Öğün aralarında yetenek seçer, Koca Aç gelmeden kepçeni büyütürsün. Üç mekân ve sonsuz mod var. İş makinesi oyunu değil; buradaki kepçe mutfaktan."
     ]
   },
   "kutsal-diyar": {
@@ -154,27 +177,41 @@
       "şehir kurma oyunu",
       "bina yapma oyunu",
       "idle oyun"
+    ],
+    "hak": [
+      "Kutsal Diyar, solmuş bir toprağı yeniden canlandırdığın 3D köy kurma oyunu. İşçilerin kereste taşır, binalar gözünün önünde parça parça yükselir, yollar evleri birbirine bağlar.",
+      "Ortadaki Kutsal Ağaç büyüdükçe toprak yeşerir ve yeni alanlar açılır. Süre ya da rakip baskısı yok; oyunu kapattığında da üretim sürer, dönünce birikeni toplarsın."
     ]
   },
   "kose-donmece": {
-    "title": "Köşe Dönmece: Taksi, Kurye ve İş Kurma Oyunu (3D)",
-    "desc": "Sıfır liradan holding patronluğuna: pizza dağıt, taksi sür, işletme kur, soygun planla. İndirmeden oynanan ücretsiz 3D şehir ve zengin olma oyunu.",
+    "title": "Köşe Dönmece: Fakirden Zengin Olma ve Kurye Oyunu (3D)",
+    "desc": "Sıfır liradan holding patronluğuna: pizza kuryeliği yap, taksi sür, işletme kur, soygun planla. İndirmeden oynanan ücretsiz 3D zengin olma oyunu.",
     "alt": [
-      "taksi oyunu",
-      "kurye oyunu",
-      "iş kurma oyunu",
       "zengin olma oyunu",
-      "3D şehir oyunu"
+      "fakirden zengin olma oyunu",
+      "kurye oyunu",
+      "pizza kurye oyunu",
+      "taksi oyunu",
+      "iş kurma oyunu"
+    ],
+    "hak": [
+      "Köşe Dönmece'de cebinde sıfır lirayla şehre çıkarsın. Pizza kuryeliği yapar, taksi sürer, balık tutarsın; kazandığınla işletme, araç ve ekip alır, 144 kariyer kademesinden geçerek patronluğa yükselirsin.",
+      "Fakirlikten zenginliğe giden kurye, taksi ve iş kurma oyunlarını tek bir 3D şehirde topladık. Günün hedefleri yaklaşık 10 dakika sürer. Oyundaki para gerçek değildir, senden de para istenmez."
     ]
   },
   "kafa-hizasi": {
-    "title": "Kafa Hizası: Valorant Aim Trainer, Aim Geliştirme Sitesi",
+    "title": "Kafa Hizası: Valorant Aim Geliştirme Sitesi, Aim Trainer",
     "desc": "Valorant sensinle birebir çalışan ücretsiz Türkçe aim trainer: flick, takip, crosshair placement ve dur-vur. Günde 8-10 dakika aim antrenmanı.",
     "alt": [
+      "Valorant aim geliştirme sitesi",
+      "Valorant aim çalışma sitesi",
       "aim trainer",
       "aim antrenmanı",
-      "aim geliştirme",
-      "valorant aim çalışma sitesi"
+      "aim geliştirme"
+    ],
+    "hak": [
+      "Kafa Hizası, Valorant için Türkçe bir aim geliştirme sitesi. Oyundaki sensini girersin, fare burada da aynı hızda döner. Flick, kafa takibi, nişangah yeri, dur-vur ve açı tutma ayrı senaryolarda çalışılır; her birinin nasıl yapılacağı yanında yazar.",
+      "Günde 8-10 dakikalık bir antrenman düzeni, DPI, eDPI ve cm/360 ayarları ile sens karşılaştırma testi de var. Fare ve klavye gerekir, indirme gerekmez."
     ]
   },
   "acik-algi": {
@@ -188,13 +225,18 @@
     ]
   },
   "kup-kup": {
-    "title": "Küp Küp: Fotoğrafı Piksele, Küplere Çevir (3D Voxel)",
-    "desc": "Fotoğrafını online küplere çevir ya da renkli küplerle 3D tasarım yap. Pixel art gibi görsel al veya küplerin uçtuğu videoyu indir. Ücretsiz.",
+    "title": "Küp Küp: Resmi Piksele ve Küplere Çevirme (3D Voxel)",
+    "desc": "Resmi online piksele ve küplere çevir ya da renkli küplerle 3D tasarım yap. Görsel al veya küplerin uçtuğu videoyu indir. Ücretsiz, üyeliksiz.",
     "alt": [
+      "resmi piksele çevirme",
+      "fotoğrafı piksele çevirme",
       "pixel art yapma",
       "voxel editör",
-      "fotoğrafı piksele çevirme",
       "küp oyunu"
+    ],
+    "hak": [
+      "Küp Küp, resmi piksele ve üç boyutlu küplere çevirir. Fotoğrafını yükler, küp sayısını seçersin; her küp görseldeki rengini alır. Az küple pixel art gibi iri, çok küple ayrıntılı bir sonuç çıkar.",
+      "Boş sahnede renk renk küp koyarak elle de tasarım yapabilirsin. Sonucu görsel olarak alabilir ya da küplerin uçarak yerine oturduğu videoyu indirebilirsin."
     ]
   },
   "tersten-soyle": {
@@ -204,6 +246,10 @@
       "sesi ters çevirme",
       "ters konuşma oyunu",
       "tersten konuşma"
+    ],
+    "hak": [
+      "Tersten Söyle'de sesini kaydedersin, kayıt ters çevrilip çalar. O garip sesi taklit edersin; taklidin de ters çevrildiğinde ilk söylediğin cümle çıkıyorsa kazandın.",
+      "Yalnızca sesi ters çevirip dinlemek için de kullanabilirsin. Arkadaş grubunda biri gizlice kaydeder, diğeri tersini taklit eder. Kayıt cihazında kalır, bir yere gönderilmez."
     ]
   },
   "anda-kal": {
@@ -223,6 +269,10 @@
       "bilye yarışı",
       "top yarışı",
       "misket yarışı"
+    ],
+    "hak": [
+      "Tıkır Tıkır, kendi parkurunu kurduğun üç boyutlu bir bilye yarışı. Rampa, huni, sarmal, cam boru ve çivi tahtasını uç uca ekler, renkli bilyeleri bırakır ve kimin önce varacağını izlersin.",
+      "Bilyelere arkadaşlarının adını verip kura çekebilir, yarışın videosunu indirebilir, parkurunu bağlantıyla gönderebilirsin. Kurmaya üşenirsen hazır marble run parkurları var."
     ]
   },
   "seken-nota": {
@@ -232,6 +282,10 @@
       "müzik yapma oyunu",
       "nota oyunu",
       "müzik oyunu"
+    ],
+    "hak": [
+      "Seken Nota'da müziği bir bilye çalar. Platformları dizersin, bilye her çarptığında bir nota duyulur; aradaki mesafe ritmi, seçtiğin nota melodiyi belirler. Nota okumayı bilmen gerekmez.",
+      "Hazır bir şarkı seçip platformların kendiliğinden dizilmesini izleyebilir ya da kendi melodini kurabilirsin. Videosunu indir veya adını gizleyip arkadaşına \"şarkıyı tahmin et\" diye gönder."
     ]
   },
   "slime-atolyesi": {
@@ -242,33 +296,53 @@
       "ASMR oyunu",
       "stres atma oyunu",
       "rahatlatıcı oyun"
+    ],
+    "hak": [
+      "Slime Atölyesi, ekranda yoğurduğun üç boyutlu bir slime. Dürter, iki elle sıkar, çekip bırakır, bıçakla kesersin; parçalar yeniden birleşir. Kulaklıkla ASMR sesleri daha iyi duyulur.",
+      "Boya damlatır, sim ve göz ekler, beğendiğini kavanoza kaldırırsın. Puan ve süre yok; birkaç dakika elini oyalayıp stres atmak isteyenler için."
     ]
   },
   "tek-cizgi-kelime": {
-    "title": "Tek Çizgi Kelime: El Kaldırmadan Çizim Oyunu",
-    "desc": "Muz, ev, kuş, araba… Söyleneni 30 saniyede, el kaldırmadan tek çizgiyle çiz. Galerinde biriktir, paylaş. Ücretsiz online resim çizme oyunu.",
+    "title": "Tek Çizgi Kelime: El Kaldırmadan Çizme Oyunu",
+    "desc": "El kaldırmadan çizme oyunu: muz, ev, kuş, araba… Söyleneni 30 saniyede tek çizgiyle çiz, galerinde biriktir, paylaş. Ücretsiz ve indirmesiz.",
     "alt": [
-      "çizim oyunu",
+      "el kaldırmadan çizme oyunu",
+      "tek çizgi çizme oyunu",
       "tek çizgi oyunu",
       "resim çizme oyunu"
+    ],
+    "hak": [
+      "Tek Çizgi Kelime bir el kaldırmadan çizme oyunu. Ne çizeceğin söylenir: muz, ev, kuş, araba. 30 saniyen var ve kalemi kaldırdığın an çizim biter.",
+      "Hazır çizgilerin üstünden geçilen bulmacalardan farklı olarak burada serbestsin; söyleneni kendi çizginle anlatırsın. Çizimlerin galerinde birikir, beğendiğini kart olarak paylaşırsın."
     ]
   },
   "kelime-zinciri": {
-    "title": "Kelime Zinciri: Günlük Türkçe Kelime Bulmaca Oyunu",
-    "desc": "Her gün yeni bir Türkçe kelime bulmacası: her hamlede tek harf değiştir, hedef kelimeye en kısa yoldan ulaş. Ücretsiz harf değiştirme oyunu.",
+    "title": "Kelime Zinciri: Kelime Merdiveni, Harf Değiştirme Oyunu",
+    "desc": "Kelime merdiveni oyununu online oyna: her hamlede tek harf değiştir, hedef kelimeye en kısa yoldan ulaş. Her gün yeni Türkçe bulmaca, ücretsiz.",
     "alt": [
+      "kelime merdiveni oyunu",
       "harf değiştirme oyunu",
+      "tek harf değiştirme oyunu",
       "günlük kelime oyunu",
       "kelime bulmaca"
+    ],
+    "hak": [
+      "Kelime Zinciri, kelime merdiveni diye de bilinen harf değiştirme oyunu. Bir başlangıç, bir hedef kelimen var; her hamlede tek harf değiştirirsin ve her adım gerçek bir Türkçe kelime olmalıdır. Örneğin KAR, KAŞ, TAŞ.",
+      "Her gün herkese aynı yeni bulmaca gelir, serbest oyunda istediğin kadar devam edebilirsin. Son harften yeni kelime türetilen oyunla karıştırılır; burada kelimenin içinden harf değişir."
     ]
   },
   "zaman-algisi-oyunu": {
-    "title": "Zaman Tahmin Oyunu: Saniyeyi Bakmadan Durdur | Zaman Algısı",
-    "desc": "Süreye bakmadan durdur, kaç saniye geçtiğini tahmin et. Tek başına ya da 2-6 arkadaşınla oynanan ücretsiz saniye durdurma ve zaman tahmin oyunu.",
+    "title": "10 Saniye Durdurma Oyunu, Saniye Tahmin Et | Zaman Algısı",
+    "desc": "Süreye bakmadan durdur, kaç saniye geçtiğini tahmin et. Tek başına ya da 2-6 arkadaşınla oynanan ücretsiz 10 saniye durdurma ve zaman tahmin oyunu.",
     "alt": [
-      "saniye tahmin oyunu",
       "10 saniye durdurma oyunu",
+      "saniye tahmin etme oyunu",
+      "zaman tahmin etme oyunu",
       "zaman algısı testi"
+    ],
+    "hak": [
+      "Zaman Algısı, süreye bakmadan oynanan bir tahmin oyunu. Başlat, istediğin an durdur ve kaç saniye geçtiğini söyle. 10 saniye durdurma oyununu da böyle oynarsınız: hedef 10 der, en yakın olanı seçersiniz.",
+      "Tek başına puanını izleyebilir ya da aynı telefonda 2-6 kişi yarışabilirsiniz. Gerçek süreye en yakın tahmin turu alır."
     ]
   },
   "formda": {

@@ -26,7 +26,7 @@ export function apply(h, p) {
         { '@type': 'ItemList', name: 'Tüm projeler', itemListElement: others.map((o, i) => ({ '@type': 'ListItem', position: i + 1, name: o.name, url: o.url })) } ] }
     : { '@context': 'https://schema.org', '@type': p.type === 'oyun' ? ['VideoGame', 'WebApplication'] : 'WebApplication', name: p.name, ...(s.alt ? { keywords: s.alt.join(', ') } : {}), url, description: desc,
         ...(reh(p.repo) ? { subjectOf: { '@type': 'Article', headline: reh(p.repo).h1, url: `${ROOT}rehber/${p.repo}/` } } : {}),
-        image: `${url}og-image.png`, inLanguage: 'tr', applicationCategory: p.type === 'arac' ? 'DesignApplication' : CAT[p.cat] || 'WebApplication',
+        ...(p.type === 'oyun' ? { gamePlatform: 'Web browser', playMode: 'SinglePlayer' } : {}), image: `${url}og-image.png`, inLanguage: 'tr', applicationCategory: p.type === 'arac' ? 'DesignApplication' : CAT[p.cat] || 'WebApplication',
         operatingSystem: 'Web', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, publisher: ORG };
   const block = `<!-- SEO:start (tools/seo.mjs üretir, elle değiştirme) -->
 <link rel="canonical" href="${url}">
@@ -42,6 +42,15 @@ export function apply(h, p) {
   if (hub) {
     const li = others.map(o => `    <li><a href="${o.url}">${esc(o.name)}</a> <span>${esc(o.hook)}</span>${reh(o.repo) ? ` <a class="reh" href="${ROOT}rehber/${o.repo}/">${esc(reh(o.repo).h1)}</a>` : ''}</li>`).join('\n') + '\n' + REH.filter(x => x.konu).map(x => `    <li><a href="${ROOT}rehber/${x.slug}/">${esc(x.h1)}</a></li>`).join('\n');
     need(/<!-- DIZIN:start -->[\s\S]*?<!-- DIZIN:end -->/, `<!-- DIZIN:start -->\n${li}\n    <!-- DIZIN:end -->`);
+  }
+  if (!hub) { // sayfanın kendi metni + iç bağlantılar; menüdeki "Hakkında ve benzer projeler" düğmesi açar (ortak/hg1x.html)
+    const ayni = others.filter(o => o.repo !== p.repo && o.cat === p.cat), i = others.findIndex(o => o.repo === p.repo), ben = [...ayni.filter(o => others.indexOf(o) > i), ...ayni, ...others.filter(o => o.repo !== p.repo)].filter((o, k, A) => A.indexOf(o) === k).slice(0, 6);
+    const ad = o => (SEO[o.repo]?.alt || [])[0], hak = `<!-- HAK:start (tools/seo.mjs üretir) -->
+<section id="hg1-hak" data-ad="${esc(p.name)}" hidden style="display:none"><h2>${esc(p.name)} hakkında</h2><div>${(s.hak || [desc]).map(x => `<p>${esc(x)}</p>`).join('')}<h3>${p.cat === 'oyun' ? 'Benzer ücretsiz oyunlar' : 'Diğer ücretsiz projeler'}</h3><ul>${ben.map(o => `<li><a href="${o.url}">${esc(o.name)}${ad(o) ? ': ' + esc(ad(o)) : ''}</a></li>`).join('')}</ul></div></section>
+<!-- HAK:end -->
+`;
+    h = h.replace(/<!-- HAK:start[\s\S]*?<!-- HAK:end -->\n?/, ''); const yer = h.indexOf('<!-- HG1X:start'), bod = h.indexOf('<body'); if (yer < 0 || yer < bod) throw new Error(p.repo + ': HG1X bloğu gövdede değil');
+    h = h.slice(0, yer) + hak + h.slice(yer);
   }
   return h.replace(/\n/g, nl);
 }

@@ -59,6 +59,8 @@ Köprü yarışı oyunlarında kendi rengindeki blokları toplar, onlarla karş�
 Yarışta döşediğin tahtalar evdeki barajına eklenir, kaybetsen bile. Baraj dolunca o nehrin reisiyle yarışırsın. Reisi yenince üç karttan birini seçersin. Geliştirmelerin yeni nehirde sıfırlanır, kartların ise hep seninle kalır.
 ? Köprü yapma oyunu ile köprü yarışı aynı şey mi?
 Tam değil. Köprü yapma oyunlarının bir bölümü mühendislik bulmacasıdır, köprünün yükü taşıması gerekir. Köprü yarışında ise blok toplayıp rakiplerden önce karşıya geçmeye çalışırsın. Kunduz Köprüsü ikinci türdendir.
+? Kunduz Köprüsü Bridge Race'e benziyor mu?
+Köprü kurma kısmı benzer: kendi rengini toplar, karşıya geçersin. Burada yarışlar arasında baraj büyütür, reis yarışı yapar ve kalıcı kart biriktirirsin.
 ? Kunduz Köprüsü ücretsiz mi?
 Evet. Reklam ve satın alma yok, indirmeden telefonda ya da bilgisayarda açılır.
 ? Rakipler gerçek kişi mi?
@@ -78,6 +80,8 @@ Kara delik oyunlarında yerde gezen bir deliği yönetirsin. Üstünden geçtiğ
 Her turda altın kazanırsın. Altınla deliğini geliştirip aynı şehre daha güçlü dönersin; şehirde bir şey kalmayınca sıradaki açılır. Kasabadan adaya, şeker diyarından Ay'a farklı temalar var, sonrasında yeni şehirler gelmeye devam eder.
 ? Şehir yutma oyunu ile kara delik oyunu aynı şey mi?
 Evet, aynı türün iki adı. Delik oyunu, yutma oyunu, yiyerek büyüme oyunu diye de aranır. Hepsinde küçük başlayıp yuttukça büyürsün.
+? Dipsiz Hole.io'ya benziyor mu?
+Türü aynı: delik büyüdükçe daha iri şeyler yutar. Dipsiz'de rakip delik yok; kazandığın altınla deliğini geliştirip şehirden şehre ilerlersin.
 ? Dipsiz ücretsiz mi, indirmek gerekiyor mu?
 Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
 
@@ -133,8 +137,8 @@ Hayır. Bu bir oyun; gerçek para kazandırmaz, senden de para istemez.
 Evet, tarayıcıda açılır. İndirme ve üyelik yok.
 
 @ kazan-kepce
-h1: Kepçe oyunu ve canavar besleme: Kazan Kepçe rehberi
-title: Kepçe Oyunu: Canavar Besleme Rehberi ve İpuçları
+h1: Canavar besleme oyunu: Kazan Kepçe rehberi
+title: Canavar Besleme Oyunu: Kazan Kepçe Rehberi ve İpuçları
 desc: Kepçeyi kazana daldır, çıkan yemekle canavarları doyur. Ücretsiz kepçe oyunu Kazan Kepçe'de hangi malzeme ne yapar, hangi yetenek seçilir?
 Oyuncak makinesindeki pençeyi düşün; burada oyuncak yerine köfte, biber ve soğan çıkıyor. Kazan Kepçe'de kepçeyi kazana daldırır, ne tutarsan üstüne gelen aç canavarlara fırlatırsın.
 ## Malzemeler ne yapar?
@@ -258,10 +262,10 @@ Hayır. O bulmacada çizgiler hazırdır ve aynı yerden iki kez geçemezsin. Bu
 Gerekmez. Yamuk çizgiler çoğu zaman daha güzel duruyor.
 
 @ kelime-zinciri
-h1: Harf değiştirme oyunu: Kelime Zinciri nasıl oynanır?
-title: Harf Değiştirme Oyunu: Günlük Kelime Zinciri Nasıl Oynanır?
+h1: Kelime merdiveni oyunu nasıl oynanır?
+title: Kelime Merdiveni Oyunu Nasıl Oynanır? Örnek ve İpuçları
 desc: Tek harf değiştirerek bir kelimeden diğerine ulaştığın günlük Türkçe kelime bulmacası. Kurallar, örnek zincir ve az hamlede bitirme ipuçları.
-Kelime Zinciri'nde bir başlangıç, bir hedef kelimen var. Her hamlede tek harf değiştirirsin ve her adım gerçek bir Türkçe kelime olmak zorundadır. Her gün yeni bir bulmaca gelir.
+Kelime merdiveninde bir başlangıç, bir hedef kelimen var. Kelime Zinciri bu oyunun günlük, online hâli. Her hamlede tek harf değiştirirsin ve her adım gerçek bir Türkçe kelime olmak zorundadır. Her gün yeni bir bulmaca gelir.
 ## Örnek
 KAR kelimesinden TAŞ kelimesine gidelim: KAR, KAŞ, TAŞ. İki hamle. İlkinde sondaki R harfi Ş oldu, ikincisinde baştaki K harfi T.
 ## Az hamlede bitirmek için
@@ -348,6 +352,31 @@ CS2 sensini 3,18'e bölersen Valorant karşılığını bulursun. Ters yönde 3,
 Oyunda tam bir tur dönmek için fareyi kaç santim kaydırdığındır. Oyundan bağımsız olduğu için en dürüst karşılaştırma budur.
 ? Valorant için iyi eDPI kaç?
 Tek doğru yok. Oyuncuların çoğu kabaca 200-400 aralığında oynar. Rahat 180 derece dönebildiğin ve küçük düzeltmede titremediğin değer sana uygundur.
+
+@ benzer-oyunlar
+repo: hergun1proje
+h1: Hole.io, Bridge Race ve My Mini Mart benzeri ücretsiz oyunlar
+title: Hole.io, Bridge Race, My Mini Mart Benzeri Oyunlar (Türkçe)
+desc: Hole.io, Bridge Race, My Mini Mart, TapTap Heroes ve Idle Ants sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar, farklarıyla birlikte.
+Sevdiğin bir telefon oyununun benzerini indirmeden oynamak istiyorsan bu liste işini görür. Aşağıdakiler o oyunların kendisi ya da kopyası değil; aynı türde, bizim yaptığımız Türkçe tarayıcı oyunları. Neyin benzediğini, neyin farklı olduğunu tek tek yazdık.
+## Hole.io benzeri: Dipsiz
+[[dipsiz]] da küçük bir delikle başlayıp yuttukça büyüdüğün bir oyun. Farkı, rakip delikler yerine şehrin kendisiyle uğraşman: her turdan altın kalır, deliğin gelişir, şehir bitince yenisi açılır.
+## Bridge Race benzeri: Kunduz Köprüsü
+[[kunduz-koprusu]] içinde kendi renginden tahta toplar, köprü kurar, karşıya ilk geçmeye çalışırsın. Ek olarak döşediğin tahtalar evdeki barajını büyütür ve kalıcı kartlar kazanırsın.
+## My Mini Mart benzeri: Dilim Dilim
+[[dilim-dilim]] aynı "taşı, sat, büyüt" düzeninde ilerler ama market yerine pizzacı işletirsin. Tarif yıldızları, paket servis ve yeni şubeler var.
+## Bus Jam ve Bus Boarding Rush benzeri: Son Sefer
+[[son-sefer]] de renkli otobüsleri park yerinden çıkarıp yolcuları bindirdiğin bir bulmaca. Farkı sakin olması: gece geçer, süre yoktur, hamleni geri alabilirsin.
+## TapTap Heroes benzeri: Tamu Kapısı
+[[tamu-kapisi]] beş kahramanını dizdiğin, sen yokken de savaşan bir idle RPG. Kahramanlar ve mekânlar Türk mitolojisinden esinlenir; satın alma yoktur.
+## Idle Ants sevenlere: Kutsal Diyar
+[[kutsal-diyar]] taşıyan küçük işçileri izlemenin keyfini tersine çevirir: parçalayıp götürmek yerine taşıyıp inşa ederler.
+## Claw Master sevenlere: Kazan Kepçe
+[[kazan-kepce]] kepçeyle ne tutarsan onunla savaştığın bir oyun. Burada silah yerine yemek çıkar, canavarları da yenmez, doyurursun.
+? Bu oyunlar ücretsiz mi?
+Evet. İndirme, üyelik, reklam ve oyun içi satın alma yok.
+? Asıl oyunlarla bir bağlantınız var mı?
+Hayır. Adı geçen oyunlar kendi yapımcılarına aittir, burada yalnızca türü anlatmak için anılıyor.
 
 @ can-sikintisi
 repo: hergun1proje
