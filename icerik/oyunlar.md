@@ -1,3 +1,25 @@
+@ son-sefer
+repo: son-sefer
+h1: Otobüse yolcu bindirme oyunu nasıl oynanır?
+title: Otobüs Yolcu Bindirme Oyunu Nasıl Oynanır? Son Sefer Rehberi
+desc: Otoparktan otobüs çıkarma ve renk eşleştirme oyunu Son Sefer'de hangi otobüs önce çıkmalı, duraklar dolunca ne yapmalı? Kısa ipuçları ve oyna bağlantısı.
+link: Son Sefer'i oyna
+Son Sefer, gece vakti geçen sakin bir otobüs bulmacası. Sıkışık park yerindeki otobüsleri doğru sırayla çıkarırsın, durakta bekleyen yolcular kendi renklerindeki otobüse biner. Süre ve puan baskısı yoktur, kafa dağıtmak için birkaç sefer yapıp çıkabilirsin.
+## Hangi otobüs önce çıkmalı?
+- Işığı yanan otobüslerin önü açıktır, yalnız onlar çıkabilir.
+- Kuyruğun başındaki yolcunun rengine bak. O renkten bir otobüs çıkarsa durak çabuk boşalır.
+- Yalnız ilk yolcuya değil, arkasındaki beş altı kişiye de bak. Sıradaki renkleri önceden durağa almak yer kazandırır.
+- Aradığın renk arkada sıkıştıysa önce yolunu kapatan otobüsü çıkar.
+- En az bir durağı boş tutmaya çalış.
+## Duraklar dolarsa
+Oyun bitmez. Son hamleni istediğin kadar geri alabilir, her seferde iki ek durak açabilirsin. İpucu düğmesi de sıradaki doğru otobüsün altını aydınlatır.
+? Son Sefer rahatlatıcı bir oyun mu?
+Öyle olsun diye yapıldı. Renkler koyu ve yumuşak, sesler kısık; süre sayacı, yanıp sönen efekt ve kaybetme ekranı yok. Sesleri ve müziği ayrı ayrı kapatabilirsin.
+? Renkleri ayırt etmekte zorlanıyorum, oynayabilir miyim?
+Menüden renk simgelerini aç. Her rengin otobüsünde ve yolcusunda aynı şekil görünür.
+? Kaç bölüm var?
+Bölümler sıra numarasından üretilir, yenileri gelmeye devam eder. On seferde bir semt değişir.
+
 @ dilim-dilim
 repo: dilim-dilim
 h1: Pizzacı oyunu nasıl oynanır?

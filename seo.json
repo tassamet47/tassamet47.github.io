@@ -1,4 +1,16 @@
 {
+  "son-sefer": {
+    "title": "Son Sefer: Otobüs Yolcu Bindirme Oyunu, Sakin Bulmaca",
+    "desc": "Otobüsleri otoparktan çıkar, yolcuları renklerine göre bindir. Süresiz, koyu temalı, rahatlatıcı otobüs bulmacası. Ücretsiz ve indirmesiz oyna.",
+    "alt": [
+      "otobüs oyunu",
+      "otobüs yolcu bindirme oyunu",
+      "otoparktan araba çıkarma oyunu",
+      "rahatlatıcı oyun",
+      "kafa dağıtmalık oyun",
+      "renk eşleştirme oyunu"
+    ]
+  },
   "dilim-dilim": {
     "title": "Dilim Dilim: Pizzacı Oyunu Oyna, Pizza Dükkânı İşlet",
     "desc": "Ücretsiz pizzacı oyunu: pizzayı pişir, sat, çalışan al, yeni şubeler aç. W A S D ile kolay oynanan, indirmesiz 3D pizza dükkânı işletme oyunu.",
