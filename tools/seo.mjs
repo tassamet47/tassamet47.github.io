@@ -6,6 +6,8 @@
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 import { execFile } from 'node:child_process'; import { promisify } from 'node:util';
 import { projects, ROOT, HUB, OWNER } from './lib.mjs';
+import { oku } from './rehber.mjs';
+const REH = oku(), reh = r => REH.find(s => s.repo === r && !s.konu);
 const run = promisify(execFile), git = (dir, ...a) => run('git', ['-C', dir, ...a]);
 const SEO = JSON.parse(fs.readFileSync(new URL('../seo.json', import.meta.url), 'utf8'));
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -22,7 +24,8 @@ export function apply(h, p) {
     ? { '@context': 'https://schema.org', '@graph': [
         { '@type': 'WebSite', name: 'Her Gün 1 Proje', url, inLanguage: 'tr', description: desc, publisher: ORG },
         { '@type': 'ItemList', name: 'Tüm projeler', itemListElement: others.map((o, i) => ({ '@type': 'ListItem', position: i + 1, name: o.name, url: o.url })) } ] }
-    : { '@context': 'https://schema.org', '@type': p.type === 'oyun' ? ['VideoGame', 'WebApplication'] : 'WebApplication', name: p.name, url, description: desc,
+    : { '@context': 'https://schema.org', '@type': p.type === 'oyun' ? ['VideoGame', 'WebApplication'] : 'WebApplication', name: p.name, ...(s.alt ? { keywords: s.alt.join(', ') } : {}), url, description: desc,
+        ...(reh(p.repo) ? { subjectOf: { '@type': 'Article', headline: reh(p.repo).h1, url: `${ROOT}rehber/${p.repo}/` } } : {}),
         image: `${url}og-image.png`, inLanguage: 'tr', applicationCategory: p.type === 'arac' ? 'DesignApplication' : CAT[p.cat] || 'WebApplication',
         operatingSystem: 'Web', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, publisher: ORG };
   const block = `<!-- SEO:start (tools/seo.mjs üretir, elle değiştirme) -->
@@ -37,7 +40,7 @@ export function apply(h, p) {
   need(/<meta name="description"\s+content="[^"]*">/, `<meta name="description" content="${esc(desc)}">`);
   need(/<\/head>/, block + '\n</head>');
   if (hub) {
-    const li = others.map(o => `    <li><a href="${o.url}">${esc(o.name)}</a> <span>${esc(o.hook)}</span></li>`).join('\n');
+    const li = others.map(o => `    <li><a href="${o.url}">${esc(o.name)}</a> <span>${esc(o.hook)}</span>${reh(o.repo) ? ` <a class="reh" href="${ROOT}rehber/${o.repo}/">${esc(reh(o.repo).h1)}</a>` : ''}</li>`).join('\n') + '\n' + REH.filter(x => x.konu).map(x => `    <li><a href="${ROOT}rehber/${x.slug}/">${esc(x.h1)}</a></li>`).join('\n');
     need(/<!-- DIZIN:start -->[\s\S]*?<!-- DIZIN:end -->/, `<!-- DIZIN:start -->\n${li}\n    <!-- DIZIN:end -->`);
   }
   return h.replace(/\n/g, nl);

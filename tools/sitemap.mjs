@@ -9,6 +9,9 @@ const rows = await Promise.all(repos.map(async repo => {
   if (!r.ok) throw new Error(`${repo}: GitHub ${r.status}`);
   return { url: `${ROOT}${repo}/`, img: `${ROOT}${repo}/og-image.png`, mod: (await r.json())[0].commit.committer.date };
 }));
+for (const s of (fs.existsSync('rehber') ? ['', ...fs.readdirSync('rehber', { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name + '/')] : [])) {
+  const h = fs.readFileSync(`rehber/${s}index.html`, 'utf8'); rows.push({ url: `${ROOT}rehber/${s}`, img: /og:image" content="([^"]+)/.exec(h)[1], mod: /"dateModified":"([^"]+)/.exec(h)[1] });
+}
 const old = fs.existsSync('sitemap.xml') ? fs.readFileSync('sitemap.xml', 'utf8') : '';
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
@@ -16,6 +19,8 @@ ${rows.map(r => `  <url><loc>${r.url}</loc><lastmod>${r.mod}</lastmod><image:ima
 </urlset>
 `;
 fs.writeFileSync('sitemap.xml', xml);
+// Aynı liste, ek ad alanı olmadan: Search Console ilk dosyayı hiç okumadığı için ikinci bir adresten de veriliyor.
+fs.writeFileSync('site-haritasi.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.map(r => `<url><loc>${r.url}</loc><lastmod>${r.mod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 const changed = rows.filter(r => !old.includes(`<loc>${r.url}</loc><lastmod>${r.mod}</lastmod>`)).map(r => r.url);
 console.log(`${rows.length} adres, ${changed.length} değişen`);
 if (process.argv.includes('--bildir') && changed.length) {

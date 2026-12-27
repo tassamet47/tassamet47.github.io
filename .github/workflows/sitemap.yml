@@ -2,7 +2,7 @@ name: Site haritası
 on:
   schedule: [{ cron: '17 3 * * *' }]
   workflow_dispatch:
-  push: { branches: [main], paths: ['tools/**', 'seo.json'] }
+  push: { branches: [main], paths: ['tools/**', 'seo.json', 'rehber/**'] }
 permissions: { contents: write }
 concurrency: sitemap
 jobs:
@@ -15,5 +15,5 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sitemap.xml
+          git add sitemap.xml site-haritasi.xml
           git diff --cached --quiet || { git commit -m "Site haritası güncellendi"; git push; }

@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://tassamet47.github.io/sitemap.xml
+Sitemap: https://tassamet47.github.io/site-haritasi.xml

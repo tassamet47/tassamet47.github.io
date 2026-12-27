@@ -1,0 +1,334 @@
+@ dipsiz
+h1: Kara delik oyunu nasıl oynanır?
+title: Kara Delik Oyunu Nasıl Oynanır? Dipsiz Rehberi
+desc: Delik büyütme ve şehir yutma oyunu Dipsiz'de önce ne yutulur, süre nasıl yetişir, hangi güçlendirme ne işe yarar? Kısa rehber ve ücretsiz oyna bağlantısı.
+Kara delik oyunlarında yerde gezen bir deliği yönetirsin. Üstünden geçtiğin şeyler içine düşer, delik büyür, büyüdükçe daha iri şeyleri yutar. Dipsiz bu fikrin indirmeden, tarayıcıda oynanan Türkçe hâli: 90 saniyen var, hedef koca bir şehri yutmak.
+## Hızlı büyümek için ne yapmalı?
+- İlk saniyelerde çiçek, tavuk, çit gibi küçük şeylerin sık olduğu yerde dolaş. Tek tek uzaklara koşmak süre kaybettirir.
+- Deliğinden geniş bir şey sığmaz. Bir arabaya takılıyorsan bırak, birkaç küçük şey daha yutup geri dön.
+- Büyük binalara son bölümde sıra gelir. Yolunu, turun sonunda gökdelenlerin yanında olacak şekilde çiz.
+- Mıknatısı kalabalık bir sokakta, Turbo'yu boş bir meydanı geçerken kullan.
+## Şehri bitiremiyorsan
+Her turda altın kazanırsın. Altınla deliğini geliştirip aynı şehre daha güçlü dönersin; şehirde bir şey kalmayınca sıradaki açılır. Kasabadan adaya, şeker diyarından Ay'a farklı temalar var, sonrasında yeni şehirler gelmeye devam eder.
+? Şehir yutma oyunu ile kara delik oyunu aynı şey mi?
+Evet, aynı türün iki adı. Delik oyunu, yutma oyunu, yiyerek büyüme oyunu diye de aranır. Hepsinde küçük başlayıp yuttukça büyürsün.
+? Dipsiz ücretsiz mi, indirmek gerekiyor mu?
+Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
+
+@ tamu-kapisi
+h1: Idle oyun nedir? Tamu Kapısı'na başlangıç rehberi
+title: Idle Oyun Nedir, Nasıl Oynanır? Türkçe Idle RPG Rehberi
+desc: Idle (AFK) oyun ne demek, takım nasıl dizilir, zindanda takılınca ne yapılır? Türk mitolojisinden esinlenen ücretsiz idle RPG Tamu Kapısı ile anlatım.
+Idle oyun, sen oynamazken de ilerleyen oyundur. AFK oyun ya da kendi kendine oynanan oyun da denir. Kahramanların savaşmaya devam eder; geri döndüğünde birikenleri toplar, takımını güçlendirirsin. Tamu Kapısı bu türün Türkçe, tarayıcıda oynanan bir örneği.
+## Tamu Kapısı'nda ne yaparsın?
+- 24 kahramandan beşini seçip dizersin. Onlar kendi kendine savaşır.
+- Ekrana dokunursan kendi kahramanın da vurur. Hızlı dokunuş kombo yapar.
+- 10 bölümlük hikâyede Erlik Han'ın sarayına inersin.
+- Beş sınırsız zindandan silah, zırh ve tılsım toplarsın.
+## Takıldığında
+Güçlü kahramanları yan yana koymak her yerde işe yaramaz. Cin Pazarı alan hasarını, Demirkazık Ocağı fiziksel vuruşu sever. Bir durakta kalırsan önce dizilişi o yere göre değiştir, sonra bir alt katta kasıp geri dön.
+? Clicker oyun ile idle oyun aynı mı?
+Akrabalar. Clicker, yani tıklama oyununda ilerleme dokunuşla başlar; idle oyunda sen yokken de sürer. Tamu Kapısı'nda ikisi de var.
+? İnternetten indirmeden oynanır mı?
+Evet, tarayıcıda açılır. Üyelik, reklam ve ücret yok.
+
+@ kutsal-diyar
+h1: Köy kurma oyunu: Kutsal Diyar rehberi
+title: Köy Kurma Oyunu Rehberi: İndirmeden 3D Köyünü Kur
+desc: Tarayıcıda oynanan ücretsiz köy ve şehir kurma oyunu Kutsal Diyar'da nereden başlanır, üretim nasıl hızlanır, sen yokken ne olur? Kısa başlangıç rehberi.
+Köy kurma oyunlarında elinde küçük bir arazi ve birkaç işçiyle başlarsın. Kereste taşınır, bina yükselir, bina yeni iş açar. Kutsal Diyar'da buna bir de ağaç eklenir: Kutsal Ağaç büyüdükçe solmuş toprak yeşerir.
+## İlk dakikalar
+- Önce kereste akışını sağlam kur. İnşaatın hızı taşınan keresteye bağlıdır.
+- Binaları yollarla bağla.
+- Üretim yetişmiyorsa yeni bina açmadan önce işçilerini güçlendir.
+- Ağacı ihmal etme; yeni alanlar onun büyümesiyle açılır.
+## Kimler sever?
+Şehir kurma, bina yapma ve çiftlik oyunlarının sakin tarafını sevenler. Rakip baskısı ya da süre sınırı yok, işçilerin çalışmasını izlemek de oyunun parçası.
+? Köy kurma oyunu bilgisayarda oynanır mı?
+Evet. Kutsal Diyar bilgisayarda ve telefonda, indirmeden tarayıcıda açılır.
+? Kapatınca üretim durur mu?
+Hayır. Sen yokken de üretim sürer, döndüğünde birikeni alırsın.
+
+@ kose-donmece
+h1: Kurye, taksi ve iş kurma oyunu: Köşe Dönmece rehberi
+title: Zengin Olma Oyunu: Kurye, Taksi ve İş Kurma Rehberi
+desc: Sıfır lirayla başlayıp pizza dağıttığın, taksi sürdüğün, işletme kurduğun ücretsiz 3D şehir oyunu Köşe Dönmece. İlk para nasıl kazanılır, nasıl yükselinir?
+Köşe Dönmece'de cebinde sıfır lira var, şehir önünde. Pizza kuryeliğiyle başlayıp taksi şoförlüğüne, kendi işletmene ve holding patronluğuna uzanırsın. Tek oyunda kurye oyunu, taksi oyunu ve iş kurma oyunu var gibi düşünebilirsin.
+## İlk paranı kazanmak
+- Pizza dağıtımıyla başla. Yolları öğrenmenin de en kolay yolu bu.
+- Taksiye geçtiğinde kestirmeleri bilmek işine yarar.
+- Yorulunca balık tut; sakin ama kazandıran bir iş.
+- Kazandığını bekletme. İşletme, araç ve ekip sonraki kademeleri açar.
+## Kısa oturumla oynamak
+Oyunda 144 kariyer kademesi var ama hepsini bir günde bitirmen gerekmiyor. Günün hedefleri yaklaşık 10 dakika sürer.
+? Kazandığım para gerçek mi?
+Hayır. Bu bir oyun; gerçek para kazandırmaz, senden de para istemez.
+? Telefonda açılır mı?
+Evet, tarayıcıda açılır. İndirme ve üyelik yok.
+
+@ kazan-kepce
+h1: Kepçe oyunu ve canavar besleme: Kazan Kepçe rehberi
+title: Kepçe Oyunu: Canavar Besleme Rehberi ve İpuçları
+desc: Kepçeyi kazana daldır, çıkan yemekle canavarları doyur. Ücretsiz kepçe oyunu Kazan Kepçe'de hangi malzeme ne yapar, hangi yetenek seçilir?
+Oyuncak makinesindeki pençeyi düşün; burada oyuncak yerine köfte, biber ve soğan çıkıyor. Kazan Kepçe'de kepçeyi kazana daldırır, ne tutarsan üstüne gelen aç canavarlara fırlatırsın.
+## Malzemeler ne yapar?
+- Köfte doyurur; en güvenilir atışın.
+- Biber yakar.
+- Limon sekip başka canavara da gider.
+- Soğan ağlatır.
+## Daha uzun dayanmak için
+Her turda tek dalış hakkın var ve canavarlar her turda bir adım yaklaşır. Bu yüzden en yakındakini doyurmak çoğu zaman en büyüğe vurmaktan iyidir. Öğün aralarında seçtiğin yetenekleri aynı yöne yığ: kepçeyi büyütmek ile malzemeyi güçlendirmek birlikte iyi çalışır. Koca Aç gelmeden hazır ol.
+? Pençe oyunu ile farkı ne?
+Tutma kısmı aynı his. Farkı, tuttuğun şeyin hemen bir işe yaraması ve her elin başka gelişmesi.
+? Ücretsiz mi?
+Evet, reklamsız ve üyeliksiz. Üç mekân ve sonsuz mod var.
+
+@ kup-kup
+h1: Fotoğrafı piksele ve küplere çevirme
+title: Fotoğrafı Piksele, Küplere Çevirme (Pixel Art, Voxel)
+desc: Fotoğrafını online ve ücretsiz olarak 3D küplere çevir, pixel art gibi kullan ya da küplerin uçarak yerleştiği videoyu indir. Adım adım anlatım.
+Pixel art, resmi küçük karelerle anlatmaktır. Voxel aynı işin üç boyutlusu: kare yerine küp. Küp Küp fotoğrafını alır, seçtiğin sayıda küpe böler ve her küpe görseldeki rengini verir.
+## Fotoğrafı küplere çevirme adımları
+- Küp Küp'ü aç, "Görselden küp" düğmesine bas ve fotoğrafını seç.
+- Küp sayısını belirle. 2.500 küp iri ve pikselli, 100.000 küp çok daha ayrıntılı durur. En çok 2.000.000 küp seçebilirsin.
+- Duvar, yer ya da bayrak yerleşiminden birini seç ve çevir.
+- Sonucu görsel olarak al ya da küplerin uçarak yerine oturduğu videoyu indir.
+## Hangi fotoğraf iyi görünür?
+Konusu net, arka planı sade fotoğraflar. Beyaz arka planı küpe çevirmemeyi seçebilirsin; logo ve kalp gibi şekillerde temiz durur. Az küple çalışıyorsan yüzü kadrajın çoğunu kaplayan bir kare seç.
+? Kendi 3D tasarımımı da yapabilir miyim?
+Evet. Boş sahneye renk renk küp koyarak elle de tasarım yapabilirsin; basit bir online voxel editörü gibi çalışır.
+? Video hangi boyutlarda iniyor?
+Dikey 9:16, 4:5, kare ve yatay 16:9.
+
+@ slime-atolyesi
+h1: Slime oyunu ve ASMR: Slime Atölyesi rehberi
+title: Slime Oyunu: ASMR Sesli, Stres Atma ve Rahatlama Rehberi
+desc: Ücretsiz 3D slime oyununda slime nasıl yoğrulur, kesilir, süslenir? ASMR sesleri, stres atma ve rahatlatıcı oyun önerileriyle Slime Atölyesi rehberi.
+Slime oyunları kazanmak için değil, oyalanmak için oynanır. Slime Atölyesi'nde boşlukta süzülen bir slime var: dürter, yoğurur, iki elle sıkar, çekip bırakırsın. Puan yok, süre yok.
+## Neler deneyebilirsin?
+- Çekip bırak: sallanışı izlemek en rahatlatıcı kısmı.
+- Bıçakla kes, sonra parçaların birleşmesini izle.
+- Boya damlat, sim serp, göz yerleştir.
+- Sesi aç ya da kulaklık tak; ASMR sesleri asıl orada duyulur.
+- Beğendiğin slime'ı kavanoza kaldır, sonra geri çıkar.
+## Stres atmak için kısa bir mola
+Birkaç dakika elini oyalamak kafayı dağıtmaya yarar. Sakin bir şey arıyorsan hızlı hareketler yerine yavaş yoğurmayı dene.
+? Slime yapma oyunu telefonda oynanır mı?
+Evet, parmakla oynamak daha da keyifli. Tarayıcıda açılır, indirme gerekmez.
+? Ellerim kirlenmeden slime gibi olur mu?
+Dokunma hissini vermez ama sesi ve hareketi yakındır; ortalık da temiz kalır.
+
+@ tikir-tikir
+h1: Bilye yarışı ve marble run nasıl yapılır?
+title: Bilye Yarışı ve Marble Run Oyunu: Kendi Parkurunu Kur
+desc: Tarayıcıda ücretsiz marble run: rampa, huni ve sarmalla bilye parkuru kur, renkleri yarıştır, yarışın videosunu indir. Parkur kurma ipuçları.
+Marble run, bilyelerin rampa ve hunilerden geçerek aşağı indiği parkurdur. Tıkır Tıkır'da bu parkuru ekranda kurar, renkli bilyeleri yarıştırırsın. Bilye yarışı, top yarışı ya da misket yarışı diye de geçer.
+## İyi bir yarış parkuru için
+- Başa kısa bir rampa koy; bilyeler hız alsın.
+- Ortaya huni ya da çivi tahtası ekle. Sıralama en çok burada karışır.
+- Uzun düzlükten kaçın, bilyeler arka arkaya dizilir ve heyecan biter.
+- Metalofon ekle; bilyeler geçerken nota çalar.
+- Sona uzunca bir rampa bırak ki son anda geçiş olsun.
+## Yarışı paylaşmak
+Renkleri seçip her birine isim verebilirsin: arkadaşların, takımlar, ülkeler. Yarış dikey video olarak iner, parkurunu bağlantıyla da gönderebilirsin.
+? Kaç bilye yarışabilir?
+2 ile 8 renk arasında seçersin, her renkten birden fazla bilye koyabilirsin.
+? Parkuru kurmaya üşeniyorsam?
+Hazır parkurlardan biriyle başla ya da nasıl bir parkur istediğini yazıp yapay zekaya kurdur.
+
+@ kura-cekme
+repo: tikir-tikir
+h1: Bilye yarışıyla online kura çekme
+title: Online Kura Çekme: İsimleri Bilye Yarışıyla Çek
+desc: Çark yerine bilye yarışıyla ücretsiz online kura çek: isimleri yaz, bilyeleri bırak, ilk gelen kazansın. Kim ödeyecek, kim başlayacak gibi kararlar için.
+link: Bilyelerle kura çek
+Kim çay koyacak, oyuna kim başlayacak, hangi film izlenecek? İsimleri çarka yazmak yerine bilyelere ver, parkurdan bırak, ilk gelen kazansın. Sonucu beklerken izleyecek bir şey de olur.
+## Nasıl yapılır?
+- Tıkır Tıkır'ı aç ve hazır parkurlardan birini seç.
+- "Yarışçılar"a bas, 2 ile 8 arasında renk seç ve her renge bir isim yaz.
+- Yarışı başlat. Bitişe ilk varan renk kurayı kazanır.
+- Grupta herkes görsün istersen yarışın videosunu indirip gönder.
+## Sıralama gerekiyorsa
+Yarış yalnızca kazananı değil, sırayı da verir. Sunum sırası ya da oyun sırası belirlemek için kullanışlıdır.
+? Kaç kişiyle kura çekebilirim?
+Tek yarışta en çok 8 isim. Daha kalabalıksanız gruplara bölüp kazananları finalde yarıştırın.
+? Resmî bir çekilişte kullanabilir miyim?
+Hayır. Bu bir eğlence aracı. Ödüllü ya da resmî çekilişler için noter gibi yasal yollar gerekir. Fizikte küçük konum farkları da sonucu etkilediği için matematiksel eşitlik sözü vermiyoruz.
+
+@ seken-nota
+h1: Müzik yapma oyunu: bilyeyle melodi kurmak
+title: Müzik Yapma Oyunu: Bilyeyle Nota Diz, Melodi Çal
+desc: Nota bilmeden melodi kurabileceğin ücretsiz müzik yapma oyunu. Platformları diz, bilye çarptıkça nota çalsın. Hazır şarkı, tempo ve video indirme rehberi.
+Seken Nota'da piyano tuşu yerine platform var. Bilyeyi bırakırsın, çarptığı her platform bir nota çalar. Aralarındaki mesafe ritmi, seçtiğin nota melodiyi belirler. Nota okumayı bilmen gerekmez.
+## Kolay bir başlangıç
+- Hazır şarkılardan birini seç; platformlar kendiliğinden dizilir.
+- Birkaç platformun notasını değiştirip farkı dinle.
+- Kendi melodini kurarken 5-6 notayla başla, kısa bir cümle gibi düşün.
+- Ritim kayıyorsa "Vuruşa oturt" düğmesini kullan.
+- Tempoyu düşürmek hatayı duymayı kolaylaştırır.
+## Arkadaşına gönder
+Şarkının adını gizleyip "şarkıyı tahmin et" olarak yollayabilir ya da dikey video indirebilirsin.
+? Piyano oyunu gibi mi?
+Benzer yanı var: notalar sırayla çalar. Farkı, tuşlara yetişmeye çalışmaman; parçayı önce kurup sonra izlersin.
+? Beste yapma programı yerine geçer mi?
+Hayır, küçük melodiler kurmak ve denemek içindir. Profesyonel kayıt için ayrı bir müzik programı gerekir.
+
+@ tek-cizgi-kelime
+h1: Tek çizgi çizim oyunu: el kaldırmadan çizmek
+title: El Kaldırmadan Tek Çizgi Çizim Oyunu ve İpuçları
+desc: El kaldırmadan tek çizgiyle kedi, ev, araba nasıl çizilir? 30 saniyelik ücretsiz online çizim oyunu Tek Çizgi Kelime için kolay teknikler ve fikirler.
+Tek çizgi çiziminde kalem kâğıda bir kez değer ve resim bitene kadar kalkmaz. Tek Çizgi Kelime bunu oyuna çevirir: ne çizeceğin söylenir, 30 saniyen vardır, parmağını kaldırdığın an çizim biter.
+## El kaldırmadan çizmenin yolu
+- Başlamadan şekli gözünde bitir. Nereden girip nereden çıkacağını bilmek yarı iş.
+- Dış hattan başla. Kedide kulaklar ve sırt, evde çatı seni ele verir.
+- Ayrıntıya geçmek için çizgiyi geri takip et; üstünden geçmek serbest.
+- Küçük bir ilmek göz yerine geçer.
+- Benzetmeye değil, tanınmasına çalış.
+## Neyle başlamalı?
+Muz, balık ve ev en kolayları. Kuş ve araba biraz plan ister. Arkadaşınla aynı kelimeyi çizip kartları karşılaştırabilirsiniz.
+? Bu, el kaldırmadan zarf çizme bulmacası mı?
+Hayır. O bulmacada çizgiler hazırdır ve aynı yerden iki kez geçemezsin. Burada serbestsin; söyleneni kendi çizginle anlatırsın.
+? Resim çizme yeteneği gerekir mi?
+Gerekmez. Yamuk çizgiler çoğu zaman daha güzel duruyor.
+
+@ kelime-zinciri
+h1: Harf değiştirme oyunu: Kelime Zinciri nasıl oynanır?
+title: Harf Değiştirme Oyunu: Günlük Kelime Zinciri Nasıl Oynanır?
+desc: Tek harf değiştirerek bir kelimeden diğerine ulaştığın günlük Türkçe kelime bulmacası. Kurallar, örnek zincir ve az hamlede bitirme ipuçları.
+Kelime Zinciri'nde bir başlangıç, bir hedef kelimen var. Her hamlede tek harf değiştirirsin ve her adım gerçek bir Türkçe kelime olmak zorundadır. Her gün yeni bir bulmaca gelir.
+## Örnek
+KAR kelimesinden TAŞ kelimesine gidelim: KAR, KAŞ, TAŞ. İki hamle. İlkinde sondaki R harfi Ş oldu, ikincisinde baştaki K harfi T.
+## Az hamlede bitirmek için
+- Hedefle ortak harfleri bul ve onları koru.
+- Ünlüyü değiştirmek genelde en zorudur. Hangi adımda değişebileceğini önce düşün.
+- Hedeften geriye doğru da dene; bazen yol tersinden görünür.
+- Hedeften uzaklaştıran bir hamle bazen en kısa yolu açar.
+? "Son harfle kelime türetme" oyunu mu?
+Hayır. O oyunda söylenen kelimenin son harfiyle yenisini bulursun. Burada kelimenin içinden tek harf değişir. İkisine de kelime zinciri dendiği için karışır.
+? Wordle gibi her gün yenileniyor mu?
+Evet, günde bir ortak bulmaca var. Beklemek istemezsen serbest oyunla devam edebilirsin.
+
+@ zaman-algisi-oyunu
+h1: Süre tahmin oyunu: 10 saniyeyi tutturabilir misin?
+title: Saniye Tahmin Oyunu: 10 Saniyeyi Bakmadan Durdur
+desc: Kronometreye bakmadan süreyi durdur ve kaç saniye geçtiğini tahmin et. Zaman algısı neden yanıltır, daha iyi tahmin için ne yapılır? Ücretsiz oyun.
+10 saniye durdurma oyununu bilirsin: bakmadan durdur, en yakın kazansın. Zaman Algısı Oyunu aynı fikrin daha serbest hâli. İstediğin an durur, kaç saniye geçtiğini tahmin edersin.
+## Arkadaşlarla 10 saniye oyunu nasıl oynanır?
+- 2-6 kişinin adını yazın.
+- "Bu tur hedef 10 saniye" deyip başlatın, ekranda süre görünmez.
+- Biri DUR desin, herkes tahminini yazsın.
+- Gerçek süreye en yakın olan turu alır.
+## Zaman neden bazen hızlı akar?
+Dikkatin nereye gittiği hissi değiştirir. Beklerken zamanın kendisine bakarız ve uzun gelir; bir işe dalınca fark etmeyiz. O yüzden sıkıldığında tahminin genelde yüksek çıkar.
+## Tahminini iyileştir
+İçinden "bin bir, bin iki" diye saymak çoğu kişide tempoyu sabitler. Sonra saymadan dene ve farkına bak.
+? Zaman algısı testi olarak kullanılır mı?
+Eğlence için evet. Tıbbi ya da psikolojik bir ölçüm değildir.
+
+@ tersten-soyle
+h1: Sesi ters çevirme ve ters konuşma oyunu
+title: Sesi Ters Çevirme (Online) ve Ters Konuşma Oyunu Rehberi
+desc: Sesini online ve ücretsiz ters çevir, tersten dinle, taklit et. Ters konuşma oyunu nasıl oynanır, hangi kelimeler kolay? Uygulama indirmeden dene.
+Sesini kaydedip tersten çalınca kulağa yabancı bir dil gibi gelir. Ters konuşma oyunu burada başlar: o garip sesi taklit edersin, taklidin de ters çevrilir ve ilk söylediğin cümle çıkarsa kazanırsın.
+## Sesi ters çevirmek için
+- Tersten Söyle'yi aç, büyük düğmeye bas ve konuş.
+- Bitince tekrar bas. Kaydın tersine dönüp kendiliğinden çalar.
+- İstersen dinleyip bırak, istersen taklit edip oyuna devam et.
+## Hangi kelimeler kolay?
+- Kısa ve bol ünlülü kelimelerle başla: elma, anne, araba.
+- P, T, K gibi patlayan sesler terste yumuşak bir başlangıç gibi duyulur, zorlar.
+- Harfleri değil duyduğun ezgiyi taklit et. Vurgu tutarsa kelime de tutar.
+## Kalabalıkla
+Biri gizlice kaydeder, diğeri yalnızca tersini duyup taklit eder. Sonucu herkes birlikte dinler.
+? Ses dosyam bir yere yükleniyor mu?
+Hayır. Kayıt ve ters çevirme kendi cihazında olur.
+? Uygulama indirmem gerekir mi?
+Hayır, mikrofon izni verdiğinde tarayıcıda çalışır.
+
+@ kafa-hizasi
+h1: Valorant aim geliştirme rehberi
+title: Valorant Aim Geliştirme: Günlük Antrenman ve Aim Trainer
+desc: Valorant'ta aim nasıl geliştirilir? Crosshair placement, flick, takip ve dur-vur için günde 10 dakikalık antrenman planı ve ücretsiz Türkçe aim trainer.
+Aim geliştirmek çok oynamaktan çok, neyi çalıştığını bilmektir. Kafa Hizası, Valorant sensinle birebir çalışan ücretsiz bir aim trainer. Her senaryo tek bir tekniği çalıştırır, yanında nasıl yapılacağı yazar.
+## Önce nişangah yeri
+Rakip çıktığında nişangahın zaten kafa hizasındaysa büyük bir flick'e gerek kalmaz. Yürürken yere bakmamak, köşeden biraz açık tutmak çoğu oyuncuda en hızlı kazançtır.
+## Günde 10 dakikalık düzen
+- 2 dakika yavaş ve isabetli flick; hız kendiliğinden gelir.
+- 3 dakika kafa takibi. Kolunu kasma.
+- 3 dakika dur-vur: hareket ederken değil, durduğunda ateş et.
+- 2 dakika en zayıf olduğun senaryo.
+## Sık yapılan hatalar
+- Her kötü maçtan sonra sens değiştirmek.
+- Yalnızca iyi olduğun senaryoyu oynamak.
+- Yorulunca devam etmek. Kısa ve düzenli çalışma daha iyidir.
+? Aim antrenmanı telefonda yapılır mı?
+Hayır, fare ve klavye gerekir. Rehberleri telefondan okuyabilirsin.
+? CS2 oynuyorum, işime yarar mı?
+Senaryolar Valorant'a göre hazırlandı, ama flick ve takip ortak beceriler. CS2 sensini Valorant karşılığına çevirebilirsin.
+
+@ edpi-hesaplama
+repo: kafa-hizasi
+h1: eDPI hesaplama ve sens çevirme
+title: eDPI Hesaplama: Valorant ve CS2 Sens Çevirici, cm/360
+desc: DPI ve hassasiyetini yaz; eDPI değerini, cm/360 mesafeni ve Valorant ile CS2 arasındaki sens karşılığını anında gör. Ücretsiz eDPI hesaplama aracı.
+link: Yeni sensinle aim çalış
+eDPI, fare DPI'ın ile oyun içi hassasiyetinin çarpımıdır. İki oyuncunun sensini karşılaştırmanın en kolay yolu budur, çünkü yalnızca oyun içi sayı DPI bilinmeden bir şey anlatmaz.
+{{edpi}}
+## Nasıl hesaplanır?
+eDPI = DPI × oyun içi hassasiyet. Örneğin 800 DPI ve 0,35 Valorant hassasiyeti 280 eDPI eder. 1600 DPI ve 0,175 de aynı 280'dir; imleç aynı hızda döner.
+## CS2 ve Valorant sensi nasıl çevrilir?
+CS2 sensini 3,18'e bölersen Valorant karşılığını bulursun. Ters yönde 3,18 ile çarparsın. DPI aynı kaldığı sürece dönüş mesafen değişmez. İki oyunun eDPI sayıları doğrudan karşılaştırılmaz; ölçekleri farklıdır.
+## cm/360 ne demek?
+Oyunda tam bir tur dönmek için fareyi kaç santim kaydırdığındır. Oyundan bağımsız olduğu için en dürüst karşılaştırma budur.
+? Valorant için iyi eDPI kaç?
+Tek doğru yok. Oyuncuların çoğu kabaca 200-400 aralığında oynar. Rahat 180 derece dönebildiğin ve küçük düzeltmede titremediğin değer sana uygundur.
+
+@ can-sikintisi
+repo: hergun1proje
+h1: Can sıkıntısını giderecek siteler
+title: Can Sıkıntısı Giderecek Siteler: 14 Ücretsiz Oyun ve Fikir
+desc: Canı sıkılanlar için indirmeden açılan, reklamsız ve üyeliksiz 14 site: 2 dakikalık oyunlar, rahatlatıcı şeyler ve bir şey üretmek isteyenler için araçlar.
+link: Bütün projelere bak
+Canın sıkıldığında ne kadar vaktin olduğu ve neye hâlin olduğu önemli. Listeyi buna göre böldük. Hepsi tarayıcıda açılır, üyelik istemez, reklam göstermez. Hepsini de biz yaptık; her gün bir yenisi ekleniyor.
+## 2 dakikan varsa
+- [[dipsiz]]: bir delikle başla, 90 saniyede şehri yut.
+- [[zaman-algisi-oyunu]]: süreye bakmadan durdur, kaç saniye geçtiğini tahmin et.
+- [[tek-cizgi-kelime]]: 30 saniyede, el kaldırmadan çiz.
+- [[kelime-zinciri]]: günün kelime bulmacasını çöz.
+## Kafanı dağıtmak istiyorsan
+- [[slime-atolyesi]]: slime yoğur, sesini dinle.
+- [[tikir-tikir]]: bilyeleri bırak, hangi renk kazanacak izle.
+- [[seken-nota]]: seken bir bilyeyle melodi kur.
+## Uzun uzun oynamak istiyorsan
+- [[kose-donmece]]: kuryelikten patronluğa yüksel.
+- [[kutsal-diyar]]: köyünü kur, ağacını büyüt.
+- [[tamu-kapisi]]: beş kahramanını diz, zindana in.
+- [[kazan-kepce]]: kepçeyle yemek çıkar, canavarları doyur.
+## Bir şey üretmek istiyorsan
+- [[kup-kup]]: fotoğrafını küplere çevir.
+- [[susle]]: sevdiğin birine süslü bir kart hazırla.
+- [[makas]]: telefonundaki videoları birleştir.
+? Okulda ya da işte açılır mı?
+İndirme gerektirmez, tarayıcıda çalışır. Bulunduğun ağın kuralları siteleri kapatmış olabilir; o kurallara uymak gerekir.
+
+@ arkadaslarla-oyunlar
+repo: hergun1proje
+h1: Arkadaşlarla oynanacak oyunlar: tek telefon yeter
+title: Arkadaşlarla Oynanacak Oyunlar: Tek Telefonla, Yüz Yüze
+desc: Evde, yolda ya da kafede arkadaşlarla yüz yüze oynanacak ücretsiz oyunlar. Tek telefon yeter; indirme ve üyelik yok. Kuralları ve kaç kişilik oldukları burada.
+link: Bütün projelere bak
+Herkesin telefona gömüldüğü anlar için, telefonu ortaya koyup birlikte oynanan oyunlar. Hiçbirini indirmeniz gerekmez.
+## Süre tahmin yarışı (2-6 kişi)
+[[zaman-algisi-oyunu]] ile biri başlatır ve durdurur, herkes kaç saniye geçtiğini tahmin eder. En yakın olan kazanır.
+## Ters konuşma (2 kişi ve üstü)
+[[tersten-soyle]] ile biri gizlice bir şey kaydeder. Diğeri yalnızca tersini duyup taklit eder. Taklit de çevrilince cümle çıkıyor mu, birlikte dinlersiniz. En çok güldüren bu.
+## Bilye yarışı (2-8 kişi)
+[[tikir-tikir]] içinde herkes bir renk seçer, isimler yazılır, bilyeler bırakılır. Kaybeden çayları alır.
+## Şarkıyı tahmin et
+[[seken-nota]] ile bir melodi seç, adını gizle ve gönder. Arkadaşın bilyenin çaldığı notalardan şarkıyı bulsun.
+## Aynı şeyi çiz (2 kişi ve üstü)
+[[tek-cizgi-kelime]] açıp aynı kelimeyi sırayla, el kaldırmadan çizin. Hangisinin daha çok benzediğine diğerleri karar versin.
+? İki kişiyle hangisi daha iyi?
+Ters konuşma. Üç kişi ve üstünde süre tahmini daha çok çekişme çıkarır.
+? Uzaktaki arkadaşımla oynayabilir miyim?
+Şarkı tahmini ve bilye parkuru bağlantıyla gönderilir, yan yana olmanız gerekmez.
