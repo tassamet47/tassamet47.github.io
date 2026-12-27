@@ -1,4 +1,16 @@
 {
+  "kunduz-koprusu": {
+    "title": "Kunduz Köprüsü: Köprü Yapma ve Yarış Oyunu Oyna",
+    "desc": "Tahta topla, köprü kur, üç kunduzdan önce karşıya geç. İndirmeden oynanan ücretsiz 3D köprü yarışı oyunu; barajını büyüt, yeni nehirler aç.",
+    "alt": [
+      "köprü yapma oyunu",
+      "köprü yarışı oyunu",
+      "köprü kurma oyunu",
+      "blok toplama oyunu",
+      "renk toplama oyunu",
+      "kunduz oyunu"
+    ]
+  },
   "tamu-kapisi": {
     "title": "Tamu Kapısı: Türkçe Idle RPG, Ücretsiz AFK Oyun",
     "desc": "24 kahramandan beşini diz, sen yokken de savaşsınlar. Türk mitolojisinden esinlenen ücretsiz idle RPG: zindanlar, boss'lar, dokunarak kombo.",

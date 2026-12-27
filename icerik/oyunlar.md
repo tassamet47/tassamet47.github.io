@@ -1,3 +1,25 @@
+@ kunduz-koprusu
+repo: kunduz-koprusu
+h1: Köprü yapma oyunu nasıl kazanılır?
+title: Köprü Yapma ve Köprü Yarışı Oyunu: Kunduz Köprüsü Rehberi
+desc: Köprü yarışı oyununda kaç tahta toplamalı, hangi köprüyü seçmeli, çarpışmadan nasıl kaçmalı? Kunduz Köprüsü için kısa ipuçları ve ücretsiz oyna bağlantısı.
+link: Kunduz Köprüsü'nü oyna
+Köprü yarışı oyunlarında kendi rengindeki blokları toplar, onlarla karşı adaya köprü kurarsın. Kunduz Köprüsü'nde bu işi dört kunduz aynı anda yapar: herkes kendi renginden tahta toplar, son adaya ilk varan kazanır.
+## Yarışı kazandıran alışkanlıklar
+- Köprünün boyunu gözünle ölç. Yarı yolda tahtan biterse geri dönmen gerekir; birkaç tahta fazla toplamak çoğu zaman daha hızlıdır.
+- Kendi başladığın köprüye dön. Kendi rengine döşenmiş basamaklar tahta harcatmaz.
+- Rakibin yarım bıraktığı köprüyü de kullanabilirsin, ama onun her basamağı senden bir tahta ister.
+- Sırtın boşken kalabalığa girme. Çarpışmada tahtası çok olan diğerini devirir, dökülen gri tahtaları herkes toplayabilir.
+- Dev kunduz gücünü kalabalık adada, yaylı çizmeyi uzun köprüde kullan.
+## Baraj ve kartlar
+Yarışta döşediğin tahtalar evdeki barajına eklenir, kaybetsen bile. Baraj dolunca o nehrin reisiyle yarışırsın. Reisi yenince üç karttan birini seçersin. Geliştirmelerin yeni nehirde sıfırlanır, kartların ise hep seninle kalır.
+? Köprü yapma oyunu ile köprü yarışı aynı şey mi?
+Tam değil. Köprü yapma oyunlarının bir bölümü mühendislik bulmacasıdır, köprünün yükü taşıması gerekir. Köprü yarışında ise blok toplayıp rakiplerden önce karşıya geçmeye çalışırsın. Kunduz Köprüsü ikinci türdendir.
+? Kunduz Köprüsü ücretsiz mi?
+Evet. Reklam ve satın alma yok, indirmeden telefonda ya da bilgisayarda açılır.
+? Rakipler gerçek kişi mi?
+Hayır, rakipleri oyun yönetir. İnternetten kimseyle eşleşmezsin.
+
 @ dipsiz
 h1: Kara delik oyunu nasıl oynanır?
 title: Kara Delik Oyunu Nasıl Oynanır? Dipsiz Rehberi
