@@ -12,9 +12,9 @@ Son Sefer, gece vakti geçen sakin bir otobüs bulmacası. Sıkışık park yeri
 - Aradığın renk arkada sıkıştıysa önce yolunu kapatan otobüsü çıkar.
 - En az bir durağı boş tutmaya çalış.
 ## Duraklar dolarsa
-Oyun bitmez. Son hamleni istediğin kadar geri alabilir, her seferde iki ek durak açabilirsin. İpucu düğmesi de sıradaki doğru otobüsün altını aydınlatır.
+Bütün duraklar dolar ve sıradaki yolcu hiçbirine binemezse sefer kaybedilir, aynı bölümü baştan denersin. O noktaya gelmeden hamlelerini istediğin kadar geri alabilir, her seferde iki ek durak açabilirsin. İpucu düğmesi de sıradaki doğru otobüsün altını aydınlatır.
 ? Son Sefer rahatlatıcı bir oyun mu?
-Öyle olsun diye yapıldı. Renkler koyu ve yumuşak, sesler kısık; süre sayacı, yanıp sönen efekt ve kaybetme ekranı yok. Sesleri ve müziği ayrı ayrı kapatabilirsin.
+Öyle olsun diye yapıldı. Renkler koyu ve yumuşak, sesler kısık; süre sayacı ve yanıp sönen efekt yok. Kaybedersen tek dokunuşla baştan başlarsın. Sesleri ve müziği ayrı ayrı kapatabilirsin.
 ? Renkleri ayırt etmekte zorlanıyorum, oynayabilir miyim?
 Menüden renk simgelerini aç. Her rengin otobüsünde ve yolcusunda aynı şekil görünür.
 ? Kaç bölüm var?
