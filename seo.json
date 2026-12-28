@@ -14,7 +14,8 @@
     ],
     "hak": [
       "Aya Merdiven, tarayıcıda oynanan ücretsiz bir merdiven oyunu. Stickman'in koşarken kendi rengindeki basamakları toplar, merdiveni yukarı doğru uzar. Kapılarda ileride en çok hangi renk varsa onu seçersin, duvara tırmandıkça basamakların eksilir, yeşil trambolinle karşı çatıya uçar, iplerde merdivenine tutunup kayar. Her bölüm çarpanlı bir kuleyle biter.",
-      "Diğer merdiven toplama oyunlarından farkı, bir yere varması: körfezdeki çatılarda başlar, her basamakta yarım metre yükselip şehrin, dağların ve bulutların üstünden uzaya çıkar, 1.500 metrede Ay'a merdiven dayarsın. Takılırsan sonraki denemede duvarlar biraz alçalır."
+      "Diğer merdiven toplama oyunlarından farkı, bir yere varması: körfezdeki çatılarda başlar, her basamakta yarım metre yükselip şehrin, dağların ve bulutların üstünden uzaya çıkar, 1.500 metrede Ay'a merdiven dayarsın. Takılırsan sonraki denemede duvarlar biraz alçalır.",
+      "Ana oyunun yanında Günün Kulesi, Minik Basamak ve Aç Testereler gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "yilan-oyunu": {
@@ -31,7 +32,8 @@
     ],
     "hak": [
       "Sakin Yılan, tarayıcıda oynanan ücretsiz bir yılan oyunu. Meyve yiyerek uzarsın, sayısı seninkinden küçük olan yılanları yutarsın, büyüklerin ağzından uzak durursun. Bahçede başka yılan kalmayınca sıradaki bahçeye geçersin.",
-      "Eski yılan oyunundan farkı, duvara ya da kendine çarpınca yanmaman. Solucan ve snake oyunlarını sevip acele etmek istemeyenler için yapıldı: süre yok, renkler soluk, sesler kısık."
+      "Eski yılan oyunundan farkı, duvara ya da kendine çarpınca yanmaman. Solucan ve snake oyunlarını sevip acele etmek istemeyenler için yapıldı: süre yok, renkler soluk, sesler kısık.",
+      "Ana oyunun yanında Minik Yılan, Meyve Şöleni ve Koca Bahçe gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "son-sefer": {
@@ -47,7 +49,8 @@
     ],
     "hak": [
       "Son Sefer, otobüslere yolcu bindirdiğin sakin bir bulmaca. Sıkışık park yerindeki renkli otobüsleri doğru sırayla çıkarırsın; durakta bekleyenler kendi renklerindeki otobüse biner, dolan otobüs yola çıkar. Bütün duraklar dolar ve kimse binemezse seferi yeniden denersin.",
-      "Otobüs renk eşleştirme ve otoparktan araba çıkarma oyunlarını sevenler yabancılık çekmez. Burada süre sayacı yok, ekran koyu, sesler kısık; kafa dağıtmak için birkaç sefer yapıp çıkabilirsin."
+      "Otobüs renk eşleştirme ve otoparktan araba çıkarma oyunlarını sevenler yabancılık çekmez. Burada süre sayacı yok, ekran koyu, sesler kısık; kafa dağıtmak için birkaç sefer yapıp çıkabilirsin.",
+      "Ana oyunun yanında Günün Seferi, Dört Durak ve Üç Durak gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "dilim-dilim": {
@@ -63,7 +66,8 @@
     ],
     "hak": [
       "Dilim Dilim, tek fırınla açtığın pizzacıyı şube şube büyüttüğün bir dükkân işletme oyunu. Hamuru fırına verir, pizzayı tezgâha koyar, kasada parayı toplarsın. Kazandıkça fırın, masa ve çalışan alırsın; aşçı, garson ve kasiyer işleri devralır.",
-      "Market ya da restoran işletme oyunlarındaki \"taşı, sat, büyüt\" düzenini pizzacıya uyarladık. Bilgisayarda W A S D, telefonda parmağını sürüklemek yeter."
+      "Market ya da restoran işletme oyunlarındaki \"taşı, sat, büyüt\" düzenini pizzacıya uyarladık. Bilgisayarda W A S D, telefonda parmağını sürüklemek yeter.",
+      "Ana oyunun yanında Öğle Telaşı, Tek Başına ve Hızlı Açılış gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "kunduz-koprusu": {
@@ -78,7 +82,8 @@
     ],
     "hak": [
       "Kunduz Köprüsü bir köprü yarışı oyunu. Kendi renginden tahta toplar, sırtına yığar, adalar arasına köprü kurar ve üç kunduzdan önce bitişe varmaya çalışırsın. Tahtası çok olan, çarpıştığı rakibi devirir.",
-      "Yarışta döşediğin her tahta evdeki barajını büyütür, kaybettiğin yarış da işe yarar. Baraj dolunca nehrin reisiyle yarışır, kalıcı bir kart seçer ve yeni nehre geçersin."
+      "Yarışta döşediğin her tahta evdeki barajını büyütür, kaybettiğin yarış da işe yarar. Baraj dolunca nehrin reisiyle yarışır, kalıcı bir kart seçer ve yeni nehre geçersin.",
+      "Ana oyunun yanında Günün Parkuru, Omuz Omuza ve Buz Pisti gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "tamu-kapisi": {
@@ -93,7 +98,8 @@
     ],
     "hak": [
       "Tamu Kapısı, Türk mitolojisinden esinlenen Türkçe bir idle RPG. 24 kahramandan beşini dizersin, onlar kendi kendine savaşır; tarayıcıyı kapattığında da kazanmaya devam ederler. Dokunarak sen de vurabilir, kombo yapabilirsin.",
-      "10 bölümlük hikâyede Erlik Han'ın sarayına inersin. Beş sınırsız zindanın her biri başka bir takım ister: silah, zırh ve tılsım toplayıp dizilişini ona göre değiştirirsin."
+      "10 bölümlük hikâyede Erlik Han'ın sarayına inersin. Beş sınırsız zindanın her biri başka bir takım ister: silah, zırh ve tılsım toplayıp dizilişini ona göre değiştirirsin.",
+      "Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "dipsiz": {
@@ -107,7 +113,8 @@
     ],
     "hak": [
       "Dipsiz, küçük bir kara delikle başlayıp koca şehri yuttuğun bir oyun. Önce çiçekleri, tavukları, çitleri yutarsın; delik büyüdükçe arabalar, evler ve gökdelenler de sığar. Bir tur 90 saniye sürer.",
-      "Altınla deliğini geliştirir, şehirde bir şey kalmayınca sıradakine geçersin. Kasabadan adaya, şeker diyarından Ay'a on temalı şehir var; ondan sonra her numara yeni bir şehir kurar."
+      "Altınla deliğini geliştirir, şehirde bir şey kalmayınca sıradakine geçersin. Kasabadan adaya, şeker diyarından Ay'a on temalı şehir var; ondan sonra her numara yeni bir şehir kurar.",
+      "Ana oyunun yanında Günün Şehri, Otuz Saniye ve Nokta Kadar gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "yil-fisim": {
@@ -201,7 +208,8 @@
     ],
     "hak": [
       "Kazan Kepçe, aç canavarları doyurduğun bir oyun. Oyuncak makinesindeki pençe gibi kepçeyi kazana bırakırsın, ne tutarsa canavarlara fırlar: köfte doyurur, biber yakar, limon seker, soğan ağlatır.",
-      "Her turda tek dalış hakkın var ve canavarlar bir adım yaklaşır. Öğün aralarında yetenek seçer, Koca Aç gelmeden kepçeni büyütürsün. Üç mekân ve sonsuz mod var. İş makinesi oyunu değil; buradaki kepçe mutfaktan."
+      "Her turda tek dalış hakkın var ve canavarlar bir adım yaklaşır. Öğün aralarında yetenek seçer, Koca Aç gelmeden kepçeni büyütürsün. Üç mekân ve sonsuz mod var. İş makinesi oyunu değil; buradaki kepçe mutfaktan.",
+      "Ana oyunun yanında Acı Gecesi, Koca Aç Sofrası ve Çırak İşi gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "kutsal-diyar": {
@@ -215,7 +223,8 @@
     ],
     "hak": [
       "Kutsal Diyar, solmuş bir toprağı yeniden canlandırdığın 3D köy kurma oyunu. İşçilerin kereste taşır, binalar gözünün önünde parça parça yükselir, yollar evleri birbirine bağlar.",
-      "Ortadaki Kutsal Ağaç büyüdükçe toprak yeşerir ve yeni alanlar açılır. Süre ya da rakip baskısı yok; oyunu kapattığında da üretim sürer, dönünce birikeni toplarsın."
+      "Ortadaki Kutsal Ağaç büyüdükçe toprak yeşerir ve yeni alanlar açılır. Süre ya da rakip baskısı yok; oyunu kapattığında da üretim sürer, dönünce birikeni toplarsın.",
+      "Defterde her gün yenilenen işler ve kademeli başarımlar durur. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütebilir, hareketi azaltabilirsin."
     ]
   },
   "kose-donmece": {
@@ -231,7 +240,8 @@
     ],
     "hak": [
       "Köşe Dönmece'de cebinde sıfır lirayla şehre çıkarsın. Pizza kuryeliği yapar, taksi sürer, balık tutarsın; kazandığınla işletme, araç ve ekip alır, 144 kariyer kademesinden geçerek patronluğa yükselirsin.",
-      "Fakirlikten zenginliğe giden kurye, taksi ve iş kurma oyunlarını tek bir 3D şehirde topladık. Günün hedefleri yaklaşık 10 dakika sürer. Oyundaki para gerçek değildir, senden de para istenmez."
+      "Fakirlikten zenginliğe giden kurye, taksi ve iş kurma oyunlarını tek bir 3D şehirde topladık. Günün hedefleri yaklaşık 10 dakika sürer. Oyundaki para gerçek değildir, senden de para istenmez.",
+      "Ayarlardan yazıyı büyütebilir, hareketi azaltabilir, renkleri belirginleştirebilir, kaydını bir kodla yedekleyebilirsin."
     ]
   },
   "kafa-hizasi": {
@@ -246,7 +256,8 @@
     ],
     "hak": [
       "Kafa Hizası, Valorant için Türkçe bir aim geliştirme sitesi. Oyundaki sensini girersin, fare burada da aynı hızda döner. Flick, kafa takibi, nişangah yeri, dur-vur ve açı tutma ayrı senaryolarda çalışılır; her birinin nasıl yapılacağı yanında yazar.",
-      "Günde 8-10 dakikalık bir antrenman düzeni, DPI, eDPI ve cm/360 ayarları ile sens karşılaştırma testi de var. Fare ve klavye gerekir, indirme gerekmez."
+      "Günde 8-10 dakikalık bir antrenman düzeni, DPI, eDPI ve cm/360 ayarları ile sens karşılaştırma testi de var. Fare ve klavye gerekir, indirme gerekmez.",
+      "Her gün yenilenen küçük görevler, başarımlar ve bilgi kartlarından oluşan bir albüm var. İstersen hiç açmazsın, sitenin geri kalanı aynı kalır."
     ]
   },
   "acik-algi": {
@@ -284,7 +295,8 @@
     ],
     "hak": [
       "Tersten Söyle'de sesini kaydedersin, kayıt ters çevrilip çalar. O garip sesi taklit edersin; taklidin de ters çevrildiğinde ilk söylediğin cümle çıkıyorsa kazandın.",
-      "Yalnızca sesi ters çevirip dinlemek için de kullanabilirsin. Arkadaş grubunda biri gizlice kaydeder, diğeri tersini taklit eder. Kayıt cihazında kalır, bir yere gönderilmez."
+      "Yalnızca sesi ters çevirip dinlemek için de kullanabilirsin. Arkadaş grubunda biri gizlice kaydeder, diğeri tersini taklit eder. Kayıt cihazında kalır, bir yere gönderilmez.",
+      "Her gün yenilenen küçük görevler, başarımlar ve bilgi kartlarından oluşan bir albüm var. İstersen hiç açmazsın, sitenin geri kalanı aynı kalır."
     ]
   },
   "anda-kal": {
@@ -307,7 +319,8 @@
     ],
     "hak": [
       "Tıkır Tıkır, kendi parkurunu kurduğun üç boyutlu bir bilye yarışı. Rampa, huni, sarmal, cam boru ve çivi tahtasını uç uca ekler, renkli bilyeleri bırakır ve kimin önce varacağını izlersin.",
-      "Bilyelere arkadaşlarının adını verip kura çekebilir, yarışın videosunu indirebilir, parkurunu bağlantıyla gönderebilirsin. Kurmaya üşenirsen hazır marble run parkurları var."
+      "Bilyelere arkadaşlarının adını verip kura çekebilir, yarışın videosunu indirebilir, parkurunu bağlantıyla gönderebilirsin. Kurmaya üşenirsen hazır marble run parkurları var.",
+      "Her gün yenilenen küçük görevler, başarımlar ve bilgi kartlarından oluşan bir albüm var. İstersen hiç açmazsın, sitenin geri kalanı aynı kalır."
     ]
   },
   "seken-nota": {
@@ -320,7 +333,8 @@
     ],
     "hak": [
       "Seken Nota'da müziği bir bilye çalar. Platformları dizersin, bilye her çarptığında bir nota duyulur; aradaki mesafe ritmi, seçtiğin nota melodiyi belirler. Nota okumayı bilmen gerekmez.",
-      "Hazır bir şarkı seçip platformların kendiliğinden dizilmesini izleyebilir ya da kendi melodini kurabilirsin. Videosunu indir veya adını gizleyip arkadaşına \"şarkıyı tahmin et\" diye gönder."
+      "Hazır bir şarkı seçip platformların kendiliğinden dizilmesini izleyebilir ya da kendi melodini kurabilirsin. Videosunu indir veya adını gizleyip arkadaşına \"şarkıyı tahmin et\" diye gönder.",
+      "Her gün yenilenen küçük görevler, başarımlar ve bilgi kartlarından oluşan bir albüm var. İstersen hiç açmazsın, sitenin geri kalanı aynı kalır."
     ]
   },
   "slime-atolyesi": {
@@ -334,7 +348,8 @@
     ],
     "hak": [
       "Slime Atölyesi, ekranda yoğurduğun üç boyutlu bir slime. Dürter, iki elle sıkar, çekip bırakır, bıçakla kesersin; parçalar yeniden birleşir. Kulaklıkla ASMR sesleri daha iyi duyulur.",
-      "Boya damlatır, sim ve göz ekler, beğendiğini kavanoza kaldırırsın. Puan ve süre yok; birkaç dakika elini oyalayıp stres atmak isteyenler için."
+      "Boya damlatır, sim ve göz ekler, beğendiğini kavanoza kaldırırsın. Puan ve süre yok; birkaç dakika elini oyalayıp stres atmak isteyenler için.",
+      "Her gün yenilenen küçük görevler, başarımlar ve bilgi kartlarından oluşan bir albüm var. İstersen hiç açmazsın, sitenin geri kalanı aynı kalır."
     ]
   },
   "tek-cizgi-kelime": {
@@ -432,7 +447,8 @@
     ],
     "hak": [
       "Tek Mermi, tarayıcıda oynanan ücretsiz bir 3D keskin nişancı oyunu. Küp kafalı 7 rakiple aynı arenaya girersin ve herkesi tek mermi eler. İki dakikada en çok vuruşu yapan kazanır, ilk üçe giren sıradaki maça geçer. Kan yok: vurulan karakter renkli küplere dağılır ve birazdan geri döner.",
-      "Diğer sniper oyunlarından farkı gelişme yolu. Reklam izleyerek güç almazsın: üst üste 3 vuruş Bazuka ya da Duvar Delen gibi bir güç getirir, maçlardan kalan altınla da kurma kolunu, ayakkabını ve yeleğini geliştirirsin. Yaklaşınca bıçağa geçebilirsin: sol tık seri keser, sağ tık yavaştır ama tek vuruşta eler. Maç geçtikçe sekiz bıçak çeşidi açılır. Limandan Ay'a altı arena var, her beşinci maçta bir reis bekler."
+      "Diğer sniper oyunlarından farkı gelişme yolu. Reklam izleyerek güç almazsın: üst üste 3 vuruş Bazuka ya da Duvar Delen gibi bir güç getirir, maçlardan kalan altınla da kurma kolunu, ayakkabını ve yeleğini geliştirirsin. Yaklaşınca bıçağa geçebilirsin: sol tık seri keser, sağ tık yavaştır ama tek vuruşta eler. Maç geçtikçe sekiz bıçak çeşidi açılır. Limandan Ay'a altı arena var, her beşinci maçta bir reis bekler.",
+      "Ana oyunun yanında Yalnız Bıçak, Kafa Avı ve Bir Dakika gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "zombi-oyunu": {
@@ -450,7 +466,8 @@
     ],
     "hak": [
       "Diz Boyu, tarayıcıda oynanan ücretsiz bir 3D zombi oyunu. Dizine kadar gelen sonsuz bir denizdesin ve 27 saniyede bir yeni dalga çıkar. Bitiremediğin dalga bir sonrakiyle birleşir, bu yüzden taramalı, pompalı ve keskin nişancı arasında geçiş yapıp siperleri kullanman gerekir. Kan yok: vurulan zombi renkli küplere dağılır.",
-      "Her 10 dalga bir bölümdür ve sonunda patron bekler. Her 5 dalgada bir ilerlemen kaydedilir; ölürsen son kayıttan başlarsın, altının sende kalır, onunla hasarını, canını ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda yan ekran, otomatik ateş ve isteğe bağlı jiroskop var."
+      "Her 10 dalga bir bölümdür ve sonunda patron bekler. Her 5 dalgada bir ilerlemen kaydedilir; ölürsen son kayıttan başlarsın, altının sende kalır, onunla hasarını, canını ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda yan ekran, otomatik ateş ve isteğe bağlı jiroskop var.",
+      "Ana oyunun yanında Saçma Gecesi, Uzaktan Kumanda ve Cam Kemik gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "dalis-oyunu": {
@@ -469,7 +486,8 @@
     ],
     "hak": [
       "Bubblepocket Dive, tarayıcıda tek parmakla oynanan ücretsiz bir dalış oyunu. Küçük dalgıcın kendi kendine derine iner, sen onu sağa sola kaydırıp altın ve kupa toplar, mayınlardan, denizanalarından ve kayalardan kaçarsın. İlk çarpışta peşine köpekbalığı düşer, o gitmeden bir daha çarparsan yakalanırsın.",
-      "Kupalar dolunca üç karttan birini seçersin. 12 kart ve altı kombo var: Mıknatıs ile Altın Eldiven buluşunca bütün altınlar sana akar, Palet ile Uzun Akıntı buluşunca engelleri kırarak geçersin. Derine indikçe batık gemilerden çan kulesine, cam bahçeden ay ışıklı resife altı bölge görürsün. Her dalgıcın kendi seviyesi, nefesi ve hızı var. Aynı iki dalgıcı birleştirince bir üst dalgıç olur, geliştirmeleri kaybolmaz. Dalış Pası daldıkça ilerler, süresi yoktur ve bitince yenisi başlar."
+      "Kupalar dolunca üç karttan birini seçersin. 12 kart ve altı kombo var: Mıknatıs ile Altın Eldiven buluşunca bütün altınlar sana akar, Palet ile Uzun Akıntı buluşunca engelleri kırarak geçersin. Derine indikçe batık gemilerden çan kulesine, cam bahçeden ay ışıklı resife altı bölge görürsün. Her dalgıcın kendi seviyesi, nefesi ve hızı var. Aynı iki dalgıcı birleştirince bir üst dalgıç olur, geliştirmeleri kaybolmaz. Dalış Pası daldıkça ilerler, süresi yoktur ve bitince yenisi başlar.",
+      "Ana oyunun yanında Tek Nefes, İlk Dalgıç ve Hazine Avı gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "maden-treni": {
