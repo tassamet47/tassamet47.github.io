@@ -1,4 +1,21 @@
 {
+  "yilan-oyunu": {
+    "title": "Yılan Oyunu Oyna: Sakin Yılan, Ücretsiz 3D Yılan Oyunu",
+    "desc": "Ücretsiz 3D yılan oyunu oyna: meyve ye, uza, senden küçük yılanları yut, bahçenin en uzunu ol. Süre yok, reklam yok, indirmeden tarayıcıda açılır.",
+    "alt": [
+      "yılan oyunu",
+      "yılan oyunu oyna",
+      "yılan oyunu io",
+      "solucan oyunu",
+      "snake oyunu",
+      "kobra oyunu",
+      "sakin oyunlar"
+    ],
+    "hak": [
+      "Sakin Yılan, tarayıcıda oynanan ücretsiz bir yılan oyunu. Meyve yiyerek uzarsın, sayısı seninkinden küçük olan yılanları yutarsın, büyüklerin ağzından uzak durursun. Bahçede başka yılan kalmayınca sıradaki bahçeye geçersin.",
+      "Eski yılan oyunundan farkı, duvara ya da kendine çarpınca yanmaman. Solucan ve snake oyunlarını sevip acele etmek istemeyenler için yapıldı: süre yok, renkler soluk, sesler kısık."
+    ]
+  },
   "son-sefer": {
     "title": "Son Sefer: Otobüs Yolcu Bindirme Oyunu, Sakin Bulmaca",
     "desc": "Otobüsleri otoparktan çıkar, yolcuları renklerine göre bindir. Süresiz, koyu temalı, rahatlatıcı otobüs bulmacası. Ücretsiz ve indirmesiz oyna.",

@@ -1,3 +1,30 @@
+@ yilan-oyunu
+repo: yilan-oyunu
+h1: Yılan oyunu nasıl oynanır?
+title: Yılan Oyunu Nasıl Oynanır? Sakin Yılan Rehberi ve İpuçları
+desc: Yılan oyununda hızlı uzamanın yolu, hangi yılan yenir, hangisinden kaçılır? Sakin Yılan için kısa ipuçları ve indirmeden, ücretsiz oyna bağlantısı.
+link: Sakin Yılan'ı oyna
+Yılan oyununda kural yıllardır aynı: ye, uza, tehlikeden uzak dur. Sakin Yılan bunu üç boyutlu bir bahçeye taşır. Meyve yedikçe sayın artar, sayısı seninkinden küçük olan yılanları yutabilirsin. Bahçedeki bütün yılanları yiyince sıradaki bahçe açılır.
+## Hızlı uzamak için
+- Önce meyvelerin sık durduğu yere git. İlk birkaç meyve seni en küçük yılanlardan uzun yapar.
+- Yeşil sayılı yılanları gör gör ye. Onları yutmak meyveden daha çok uzatır.
+- İri meyveler dört meyve yerine geçer, yakındaysa yolunu değiştirmeye değer.
+- Ekranda yiyebileceğin yılan yoksa yeşil ok en yakındakini gösterir.
+## Büyük yılanlardan korunmak
+Üçgenli sayı, o yılanın senden uzun olduğunu söyler. Gövdesine değmek zararsızdır, yalnız ağzı ısırır. Yanından geçeceksen başının önünden değil kuyruğunun arkasından dolan. Isırılırsan biraz kısalırsın ve düşen parçaları geri toplayabilirsin; oyun bitmez.
+## Yaprakları neye harcamalı?
+Boy, bahçeye daha uzun başlatır ve ilk dakikayı rahatlatır. İştah her meyveden daha çok uzatır, uzun bahçelerde işe yarar. Hız kaçan küçükleri yakalamayı kolaylaştırır.
+? Bilgisayarda nasıl oynanır?
+Fareyi gezdir, yılan imlece doğru gider. İstersen W A S D ya da ok tuşlarını kullan.
+? Kendime ya da duvara çarparsam yanar mıyım?
+Hayır. Kendi gövdenin üstünden geçebilirsin, bahçenin kenarında da kayarak devam edersin.
+? Yılan oyunu ile solucan oyunu aynı şey mi?
+Çoğu kişi ikisini aynı tür için kullanır. Snake, solucan ve kobra oyunu diye aranan oyunlarda da küçük başlayıp yiyerek uzarsın.
+? Sakin Yılan çok oyunculu mu?
+Hayır, bahçedeki yılanları oyun yönetir. İnternet yavaşken takılmaz, telefona kurunca çevrimdışı da açılır.
+? Ücretsiz mi, indirmek gerekiyor mu?
+Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır. Gözün yorulursa menüden loş ekranı açabilirsin.
+
 @ son-sefer
 repo: son-sefer
 h1: Otobüse yolcu bindirme oyunu nasıl oynanır?
@@ -355,10 +382,12 @@ Tek doğru yok. Oyuncuların çoğu kabaca 200-400 aralığında oynar. Rahat 18
 
 @ benzer-oyunlar
 repo: hergun1proje
-h1: Hole.io, Bridge Race ve My Mini Mart benzeri ücretsiz oyunlar
-title: Hole.io, Bridge Race, My Mini Mart Benzeri Oyunlar (Türkçe)
-desc: Hole.io, Bridge Race, My Mini Mart, TapTap Heroes ve Idle Ants sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar, farklarıyla birlikte.
+h1: Snake Clash, Hole.io ve Bridge Race benzeri ücretsiz oyunlar
+title: Snake Clash, Hole.io, Bridge Race Benzeri Oyunlar (Türkçe)
+desc: Snake Clash, Hole.io, Bridge Race, My Mini Mart ve Idle Ants sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar, farklarıyla birlikte.
 Sevdiğin bir telefon oyununun benzerini indirmeden oynamak istiyorsan bu liste işini görür. Aşağıdakiler o oyunların kendisi ya da kopyası değil; aynı türde, bizim yaptığımız Türkçe tarayıcı oyunları. Neyin benzediğini, neyin farklı olduğunu tek tek yazdık.
+## Snake Clash benzeri: Sakin Yılan
+[[yilan-oyunu]] da meyve yiyip uzadığın, senden küçük yılanları yuttuğun bir oyun. Farkı temposu: süre yoktur, ısırılınca oyun bitmez, renkler ve sesler göz ve kulak yormayacak kadar kısıktır.
 ## Hole.io benzeri: Dipsiz
 [[dipsiz]] da küçük bir delikle başlayıp yuttukça büyüdüğün bir oyun. Farkı, rakip delikler yerine şehrin kendisiyle uğraşman: her turdan altın kalır, deliğin gelişir, şehir bitince yenisi açılır.
 ## Bridge Race benzeri: Kunduz Köprüsü
