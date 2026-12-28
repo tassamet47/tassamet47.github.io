@@ -434,5 +434,23 @@
       "Tek Mermi, tarayıcıda oynanan ücretsiz bir 3D keskin nişancı oyunu. Küp kafalı 7 rakiple aynı arenaya girersin ve herkesi tek mermi eler. İki dakikada en çok vuruşu yapan kazanır, ilk üçe giren sıradaki maça geçer. Kan yok: vurulan karakter renkli küplere dağılır ve birazdan geri döner.",
       "Diğer sniper oyunlarından farkı gelişme yolu. Reklam izleyerek güç almazsın: üst üste 3 vuruş Bazuka ya da Duvar Delen gibi bir güç getirir, maçlardan kalan altınla da kurma kolunu, ayakkabını ve yeleğini geliştirirsin. Limandan Ay'a altı arena var, her beşinci maçta bir reis bekler."
     ]
+  },
+  "zombi-oyunu": {
+    "title": "Zombi Oyunu Oyna: Diz Boyu, Ücretsiz 3D Zombi Vurma",
+    "desc": "Ücretsiz zombi oyunu oyna: diz boyu denizde dalga dalga gelen zombileri tara, patronu devir, silahını geliştir. Telefonda ve bilgisayarda, indirmeden.",
+    "alt": [
+      "zombi oyunu",
+      "zombi oyunu oyna",
+      "zombi vurma oyunu",
+      "zombi oyunları",
+      "zombi hayatta kalma oyunu",
+      "zombi silah oyunu",
+      "silahla zombi vurma oyunu",
+      "taramalı silah oyunu"
+    ],
+    "hak": [
+      "Diz Boyu, tarayıcıda oynanan ücretsiz bir 3D zombi oyunu. Dizine kadar gelen sonsuz bir denizdesin ve 27 saniyede bir yeni dalga çıkar. Bitiremediğin dalga bir sonrakiyle birleşir, bu yüzden taramalı, pompalı ve keskin nişancı arasında geçiş yapıp siperleri kullanman gerekir. Kan yok: vurulan zombi renkli küplere dağılır.",
+      "Her 10 dalga bir bölümdür ve sonunda patron bekler. Ölürsen bölümün başından başlarsın, altının sende kalır, onunla hasarını, canını ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda yan ekran, otomatik ateş ve isteğe bağlı jiroskop var."
+    ]
   }
 }

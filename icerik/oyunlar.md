@@ -1,3 +1,35 @@
+@ zombi-oyunu
+repo: zombi-oyunu
+h1: Zombi oyunu nasıl oynanır?
+title: Zombi Oyunu Nasıl Oynanır? Diz Boyu Rehberi
+desc: Zombi oyununda daha uzun dayanmanın yolu: hangi silah ne zaman, zombi türlerinden nasıl kaçılır, patron nasıl devrilir? Tuşlar ve telefon ayarları.
+link: Diz Boyu'nu oyna
+Diz Boyu'nda dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası çıkar. Dalgayı süresinde bitiremezsen sıradaki dalga onunla birleşir. Her 10 dalga bir bölümdür, onuncu dalgada patron gelir. Ölürsen o bölümün başından denersin ve altının sende kalır.
+## Bilgisayar tuşları
+- WASD: yürü, fare: bak, sol tık: ateş, sağ tık: nişan
+- 1: taramalı, 2: pompalı, 3: uzun menzil. Tekerlek de silah değiştirir.
+- R: doldur, Boşluk: zıpla, Shift ya da C: atıl
+- F: sıradaki dalgayı erken çağır ve altın kazan
+## Silah değiştirme
+Şarjör bitince doldurmayı beklemek yerine öbür silaha geç. Bıraktığın silah arkada kendi kendine dolar. Taramalı orta mesafede, pompalı dibine gelen kalabalıkta, nişancı ise uzaktaki tehlikeli zombide işe yarar. Yürürken ateş edince mermi sekmez, bu yüzden durma.
+## Zombi türleri
+- Şişko ölünce patlar. Onu kalabalığın içindeyken vur, yanındakiler de gider.
+- Ağır dümdüz hücum eder. Yana atıl, sipere çarparsa sersemler.
+- Atlayan ve asit atan zombide kırmızı halkaya bak ve halkanın dışına çık.
+- Kapı taşıyan zombide önden gelen gövde atışlarını kapı karşılar. Kafasına nişan al ya da kapıyı pompalıyla kır.
+## Patronu devirmek
+Patronun beyaz dalgası gelince üstünden zıpla. Hücumundan sonra kısa bir süre sersemler, en çok hasarı o anda verirsin. Bölümü geçemiyorsan altınını önce Hasar ve Can geliştirmesine harca.
+? Telefonda nasıl oynanır?
+Telefonu yan çevir. Soldaki kol yürütür, sağı sürükleyerek bakarsın. Otomatik ateş açık gelir: nişan zombiye gelince silah kendi ateş eder. İstersen menüdeki Telefon kontrolleri bölümünden kapatabilir ya da jiroskopu açabilirsin.
+? 100. dalgaya ulaşmak için baştan mı başlıyorum?
+Hayır. Her 10 dalgada bir bölüm biter ve ilerlemen kaydedilir. Örneğin 9. bölümü geçtiysen 91. dalgadan başlarsın.
+? Kaç harita var?
+İlk 10 bölümün her biri ayrı bir deniz. Sonrasında oyun temaları karıştırarak yeni haritalar kurar, bir son yok.
+? Kan var mı?
+Yok. Zombiler küp kafalıdır ve vurulunca renkli küplere dağılır.
+? Ücretsiz mi, indirmek gerekiyor mu?
+Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
+
 @ keskin-nisanci-oyunu
 repo: keskin-nisanci-oyunu
 h1: Keskin nişancı oyunu nasıl oynanır?
@@ -447,6 +479,8 @@ h1: Snake Clash, Hole.io ve Bridge Race benzeri ücretsiz oyunlar
 title: Snake Clash, Hole.io, Bridge Race Benzeri Oyunlar (Türkçe)
 desc: Snake Clash, Sniper Fight, Ladder Master, Hole.io ve Bridge Race sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar.
 Sevdiğin bir telefon oyununun benzerini indirmeden oynamak istiyorsan bu liste işini görür. Aşağıdakiler o oyunların kendisi ya da kopyası değil; aynı türde, bizim yaptığımız Türkçe tarayıcı oyunları. Neyin benzediğini, neyin farklı olduğunu tek tek yazdık.
+## Zombi dalgası oyunları sevenlere: Diz Boyu
+Zombiler süreyle, dalga dalga gelir ve bitiremediğin dalga bir sonrakiyle birleşir. [[zombi-oyunu]] bunu dizine kadar gelen bir denizde yapar. Farkı bölüm yapısı: her 10 dalgada bir patronu devirip ilerlemeni kaydedersin, 100. dalga için baştan başlaman gerekmez.
 ## Sniper Fight benzeri: Tek Mermi
 [[keskin-nisanci-oyunu]] da tek vuruşla elediğin, 2 dakikalık arena maçlarından oluşan bir nişancı oyunu. Farkı gelişme yolu: güçler reklamla değil üst üste vuruşla gelir, altınla tüfeğini ve yeleğini geliştirir, altı arenayı sırayla geçersin.
 ## Ladder Master benzeri: Aya Merdiven
