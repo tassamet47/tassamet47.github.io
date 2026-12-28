@@ -67,7 +67,7 @@ h1: Merdiven oyunu nasıl oynanır?
 title: Merdiven Oyunu Nasıl Oynanır? Aya Merdiven Rehberi
 desc: Merdiven oyununda en uzun merdiveni yapmanın yolu: hangi basamak toplanır, testereden nasıl kaçılır, ×10 nasıl alınır? İndirmeden oyna bağlantısıyla.
 link: Aya Merdiven'i oyna
-Merdiven oyununda stickman kendi kendine koşar, sen onu sağa sola kaydırırsın. Kendi rengindeki her basamak merdivenini uzatır, başka renk kısaltır. Tırmanırken harcadığın basamaklar merdivenden eksilir. Merdivenin duvara yetmezse bölümü yeniden denersin. Aya Merdiven'de yol deniz üstündeki çatılarda başlar ve 30. bölümde Ay'da biter.
+Merdiven oyununda stickman kendi kendine koşar, sen onu sağa sola kaydırırsın. Kendi rengindeki her basamak merdivenini uzatır, başka renk kısaltır. Tırmanırken harcadığın basamaklar merdivenden eksilir. Merdivenin duvara yetmezse bölümü yeniden denersin. Aya Merdiven'de yol deniz üstündeki çatılarda başlar ve 1.500 metre yukarıda, Ay'da biter. Tırmandığın her basamak yarım metredir.
 ## Merdiveni uzun tutmak için
 - Senin rengindeki basamaklar biraz daha yüksekte durur. Renge bakmaya yetişemezsen yüksekte olana git.
 - Şerit değiştirirken iki basamak sırasının arasındaki boşluğu kullan. Sıranın ortasından geçersen yanlış renge değersin.
@@ -78,13 +78,15 @@ Duvarın üstündeki sayı kaç basamak gerektiğini söyler. Sayı yeşilse mer
 
 İki çatı arasındaki yeşil trambolinin üstünden geçersen karşıya uçarsın. Kaçırırsan kendin atlarsın ve 5 basamağın gider. 5 basamaktan fazlası yoksa suya düşersin. İpe gelince bir şey yapman gerekmez, stickman merdivenini takıp kayar.
 ## Kulede ×10 almak
-Bölüm sonundaki kulenin sekiz katı var, en üstü altınını 10 ile çarpar. Oraya kapılarda doğru rengi seçip basamakların neredeyse hepsini toplayarak çıkılır. Altını önce Merdiven geliştirmesine harcarsan her bölüme daha uzun bir merdivenle başlarsın.
+Bölüm sonundaki kulenin sekiz katı var, en üstü altınını 10 ile çarpar. Oraya kapılarda doğru rengi seçip basamakların neredeyse hepsini toplayarak çıkılır. 
+## Hangi geliştirme önce?
+Sekiz geliştirme var. Duvarda kalıyorsan Merdiven ve Yedek ip, testereye çok değiyorsan Çelik merdiven işine yarar. Tutumlu adım tırmanırken bazı basamakları harcatmaz, Uzun basamak ise her basamakta daha çok yükselmeni sağlar ve Ay'ı yaklaştırır.
 ? Bilgisayarda nasıl oynanır?
 Fareyi sağa sola gezdir. İstersen A ve D ya da sol ve sağ ok tuşlarını kullan.
 ? Merdiven yetmezse ne olur?
 Topladığın altın sende kalır, bölümü yeniden denersin. Her denemede duvarlar biraz alçalır.
 ? Kaç bölüm var?
-Ay'a 30 bölümde varılır, ortalama 45 dakika sürer. Sonrasında yolculuk daha uzun bölümlerle devam eder.
+Ay 1.500 metre yukarıda ve oraya ortalama 30 bölümde varılır. Yolda altı bölge var: kıyı, şehrin üstü, dağların üstü, bulutların üstü, gökyüzünün sonu ve uzay. Sonrasında yolculuk daha uzun bölümlerle devam eder.
 ? Yılan merdiven oyunu ile aynı mı?
 Hayır. Yılan merdiven zarla oynanan bir kutu oyunudur. Bu, basamak toplayıp tırmandığın bir koşu oyunu.
 ? Ücretsiz mi, indirmek gerekiyor mu?
@@ -483,7 +485,7 @@ Zombiler süreyle, dalga dalga gelir ve bitiremediğin dalga bir sonrakiyle birl
 ## Sniper Fight benzeri: Tek Mermi
 [[keskin-nisanci-oyunu]] da tek vuruşla elediğin, 2 dakikalık arena maçlarından oluşan bir nişancı oyunu. Farkı gelişme yolu: güçler reklamla değil üst üste vuruşla gelir, altınla tüfeğini ve yeleğini geliştirir, altı arenayı sırayla geçersin.
 ## Ladder Master benzeri: Aya Merdiven
-[[merdiven-oyunu]] da kendi rengindeki basamakları toplayıp merdivenini uzattığın bir koşu oyunu. Farkı bir hedefi olması: deniz üstündeki çatılardan yola çıkıp 30 bölümde Ay'a varırsın. Trambolinle uçar, iplerde kayarsın ve takıldığın bölüm her denemede biraz kolaylaşır.
+[[merdiven-oyunu]] da kendi rengindeki basamakları toplayıp merdivenini uzattığın bir koşu oyunu. Farkı bir hedefi olması: deniz üstündeki çatılardan yola çıkıp 1.500 metre tırmanıp Ay'a varırsın. Trambolinle uçar, iplerde kayarsın ve takıldığın bölüm her denemede biraz kolaylaşır.
 ## Snake Clash benzeri: Sakin Yılan
 [[yilan-oyunu]] da meyve yiyip uzadığın, senden küçük yılanları yuttuğun bir oyun. Farkı temposu: süre yoktur, ısırılınca oyun bitmez, renkler ve sesler göz ve kulak yormayacak kadar kısıktır.
 ## Hole.io benzeri: Dipsiz
