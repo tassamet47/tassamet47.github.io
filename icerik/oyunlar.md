@@ -4,12 +4,11 @@ h1: Zombi oyunu nasıl oynanır?
 title: Zombi Oyunu Nasıl Oynanır? Diz Boyu Rehberi
 desc: Zombi oyununda daha uzun dayanmanın yolu: hangi silah ne zaman, zombi türlerinden nasıl kaçılır, patron nasıl devrilir? Tuşlar ve telefon ayarları.
 link: Diz Boyu'nu oyna
-Diz Boyu'nda dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası çıkar. Dalgayı süresinde bitiremezsen sıradaki dalga onunla birleşir. Her 10 dalga bir bölümdür, onuncu dalgada patron gelir. Ölürsen o bölümün başından denersin ve altının sende kalır.
+Diz Boyu'nda dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası çıkar. Dalgayı süresinde bitiremezsen sıradaki dalga onunla birleşir, erken bitirirsen yenisi beklemeden gelir ve altın kazanırsın. Her 10 dalga bir bölümdür, onuncu dalgada patron gelir. Ölürsen o bölümün başından denersin ve altının sende kalır.
 ## Bilgisayar tuşları
 - WASD: yürü, fare: bak, sol tık: ateş, sağ tık: nişan
 - 1: taramalı, 2: pompalı, 3: uzun menzil. Tekerlek de silah değiştirir.
 - R: doldur, Boşluk: zıpla, Shift ya da C: atıl
-- F: sıradaki dalgayı erken çağır ve altın kazan
 ## Silah değiştirme
 Şarjör bitince doldurmayı beklemek yerine öbür silaha geç. Bıraktığın silah arkada kendi kendine dolar. Taramalı orta mesafede, pompalı dibine gelen kalabalıkta, nişancı ise uzaktaki tehlikeli zombide işe yarar. Yürürken ateş edince mermi sekmez, bu yüzden durma.
 ## Zombi türleri
