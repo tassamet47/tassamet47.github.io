@@ -455,7 +455,7 @@
   },
   "dalis-oyunu": {
     "title": "Dalış Oyunu Oyna: Bubblepocket Dive, Ücretsiz",
-    "desc": "Ücretsiz dalış oyunu oyna: altın topla, kart seç, komboları aç, köpekbalığından kaç ve altı batık bölgenin dibine in. Telefonda, indirmeden, reklamsız.",
+    "desc": "Ücretsiz dalış oyunu oyna: altın topla, kart seç, dalgıçlarını birleştir, köpekbalığından kaç ve altı batık bölgeye in. Telefonda, indirmeden, reklamsız.",
     "alt": [
       "dalış oyunu",
       "dalış oyunu oyna",
@@ -469,7 +469,7 @@
     ],
     "hak": [
       "Bubblepocket Dive, tarayıcıda tek parmakla oynanan ücretsiz bir dalış oyunu. Küçük dalgıcın kendi kendine derine iner, sen onu sağa sola kaydırıp altın ve kupa toplar, mayınlardan, denizanalarından ve kayalardan kaçarsın. İlk çarpışta peşine köpekbalığı düşer, o gitmeden bir daha çarparsan yakalanırsın.",
-      "Kupalar dolunca üç karttan birini seçersin. 12 kart ve altı kombo var: Mıknatıs ile Altın Eldiven buluşunca bütün altınlar sana akar, Palet ile Uzun Akıntı buluşunca engelleri kırarak geçersin. Derine indikçe batık gemilerden çan kulesine, cam bahçeden ay ışıklı resife altı bölge görürsün. Topladığın altınla nefesini uzatır, altı dalgıcı açarsın."
+      "Kupalar dolunca üç karttan birini seçersin. 12 kart ve altı kombo var: Mıknatıs ile Altın Eldiven buluşunca bütün altınlar sana akar, Palet ile Uzun Akıntı buluşunca engelleri kırarak geçersin. Derine indikçe batık gemilerden çan kulesine, cam bahçeden ay ışıklı resife altı bölge görürsün. Her dalgıcın kendi seviyesi, nefesi ve hızı var. Aynı iki dalgıcı birleştirince bir üst dalgıç olur, geliştirmeleri kaybolmaz. Dalış Pası daldıkça ilerler, süresi yoktur ve bitince yenisi başlar."
     ]
   }
 }
