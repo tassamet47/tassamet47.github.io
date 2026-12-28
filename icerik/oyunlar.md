@@ -1,3 +1,24 @@
+@ dalis-oyunu
+repo: dalis-oyunu
+h1: Dalış oyunu nasıl oynanır?
+title: Dalış Oyunu Nasıl Oynanır? Bubblepocket Dive Rehberi
+desc: Dalış oyununda daha derine inmenin yolu: hangi kartlar birlikte alınır, köpekbalığından nasıl kurtulunur, altın önce neye harcanır?
+link: Bubblepocket Dive'ı oyna
+Bubblepocket Dive'da dalgıcın kendi kendine iner, sen onu parmağınla sağa sola kaydırırsın. Dalış iki şekilde biter: nefesin tükenir ya da köpekbalığı seni yakalar. Bilgisayarda fareyle ya da ok tuşlarıyla oynanır.
+## Köpekbalığından kurtulmak
+İlk çarpışta köpekbalığı arkana takılır ve 7 saniye kalır. Bu sürede altın peşinde koşma, engelsiz yolu seç. Çarpmadan dayanırsan gider. Akıntıdayken engeller sana çarpmaz, yakındaki bir girdap en güvenli yerdir.
+## Birlikte alınacak kartlar
+- Mıknatıs ve Altın Eldiven: 12 saniyede bir ekrandaki bütün altınlar sana akar.
+- Palet ve Uzun Akıntı: akıntıdayken engelleri kırar, altın alırsın.
+- Büyük Tüp ve Hava Baloncuğu: nefesin bitince bir kez 15 saniye daha gelir.
+- Kalkan ve Sert Kabuk: kalkanın kırılınca köpekbalığı kaçar, yakındaki engeller patlar.
+- Derin Kese ve Çan: çan her çaldığında bir sandık düşer.
+- Ay Işığı ve İkiz Dalgıç: ay ışığında altınlar iki kat sayılır.
+## Hangi kart seçilmeli?
+Bir dalışta en çok 6 farklı kart taşıyabilirsin. Sarı yanan kart elindeki bir kartın eşidir ve komboyu hemen açar. Dalışların çoğu nefes bittiği için sona erer, bu yüzden erken gelen Büyük Tüp iyi bir seçimdir.
+## Altın neye harcanmalı?
+Önce Hava tüpü ve Baloncuk seviyelerini yükselt, daha uzun dalış daha çok altın demektir. Görevleri üçer üçer bitirince açılan sandık altınını kalıcı olarak %5 artırır.
+
 @ zombi-oyunu
 repo: zombi-oyunu
 h1: Zombi oyunu nasıl oynanır?

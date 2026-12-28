@@ -452,5 +452,24 @@
       "Diz Boyu, tarayıcıda oynanan ücretsiz bir 3D zombi oyunu. Dizine kadar gelen sonsuz bir denizdesin ve 27 saniyede bir yeni dalga çıkar. Bitiremediğin dalga bir sonrakiyle birleşir, bu yüzden taramalı, pompalı ve keskin nişancı arasında geçiş yapıp siperleri kullanman gerekir. Kan yok: vurulan zombi renkli küplere dağılır.",
       "Her 10 dalga bir bölümdür ve sonunda patron bekler. Her 5 dalgada bir ilerlemen kaydedilir; ölürsen son kayıttan başlarsın, altının sende kalır, onunla hasarını, canını ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda yan ekran, otomatik ateş ve isteğe bağlı jiroskop var."
     ]
+  },
+  "dalis-oyunu": {
+    "title": "Dalış Oyunu Oyna: Bubblepocket Dive, Ücretsiz",
+    "desc": "Ücretsiz dalış oyunu oyna: altın topla, kart seç, komboları aç, köpekbalığından kaç ve altı batık bölgenin dibine in. Telefonda, indirmeden, reklamsız.",
+    "alt": [
+      "dalış oyunu",
+      "dalış oyunu oyna",
+      "dalgıç oyunu",
+      "deniz altı oyunu",
+      "su altı oyunu",
+      "köpekbalığından kaçma oyunu",
+      "altın toplama oyunu",
+      "engelden kaçma oyunu",
+      "tek parmak oyunu"
+    ],
+    "hak": [
+      "Bubblepocket Dive, tarayıcıda tek parmakla oynanan ücretsiz bir dalış oyunu. Küçük dalgıcın kendi kendine derine iner, sen onu sağa sola kaydırıp altın ve kupa toplar, mayınlardan, denizanalarından ve kayalardan kaçarsın. İlk çarpışta peşine köpekbalığı düşer, o gitmeden bir daha çarparsan yakalanırsın.",
+      "Kupalar dolunca üç karttan birini seçersin. 12 kart ve altı kombo var: Mıknatıs ile Altın Eldiven buluşunca bütün altınlar sana akar, Palet ile Uzun Akıntı buluşunca engelleri kırarak geçersin. Derine indikçe batık gemilerden çan kulesine, cam bahçeden ay ışıklı resife altı bölge görürsün. Topladığın altınla nefesini uzatır, altı dalgıcı açarsın."
+    ]
   }
 }
