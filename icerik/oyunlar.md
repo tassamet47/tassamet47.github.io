@@ -52,7 +52,7 @@ Vurulmadan 3 kişiyi elersen bir güç kazanırsın. Duvar Delen duvarın arkas�
 ## Altını neye harcamalı?
 İlk altınını Kurma kolu geliştirmesine ver, iki atış arasındaki bekleme kısalır. Sonra Yelek al: bir mermiyi durdurur ve bir süre sonra yenilenir. Kafadan vuruş ve uzun seri maç sonunda daha çok altın bırakır.
 ? Telefonda nasıl oynanır?
-Soldaki kol yürütür, ekranın sağını sürükleyerek bakarsın. Ateş düğmesine basılı tutarken parmağını kaydırıp nişan da alabilirsin. Telefonda hafif bir nişan yardımı açıktır.
+Telefonu yan çevir. Soldaki kol yürütür, ekranın sağını sürükleyerek bakarsın. Solda ve sağda birer ateş düğmesi var. Nişan rakibe gelince tüfek kendi ateş eder, bunu ve jiroskopu menüdeki Telefon kontrolleri bölümünden değiştirebilirsin.
 ? Gerçek kişilerle mi oynanıyor?
 Hayır. Rakipleri bilgisayar oynatır, bu yüzden bekleme ve hesap yok.
 ? Reis nedir?
