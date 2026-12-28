@@ -4,14 +4,16 @@ h1: Merdiven oyunu nasıl oynanır?
 title: Merdiven Oyunu Nasıl Oynanır? Aya Merdiven Rehberi
 desc: Merdiven oyununda en uzun merdiveni yapmanın yolu: hangi basamak toplanır, testereden nasıl kaçılır, ×10 nasıl alınır? İndirmeden oyna bağlantısıyla.
 link: Aya Merdiven'i oyna
-Merdiven oyununda stickman kendi kendine koşar, sen onu sağa sola kaydırırsın. Kendi rengindeki her basamak merdivenini uzatır, başka renk kısaltır. Merdivenin duvara yeterse tırmanır, yetmezse bölümü yeniden denersin. Aya Merdiven'de yol mahalleden başlar ve 30. bölümde Ay'da biter.
+Merdiven oyununda stickman kendi kendine koşar, sen onu sağa sola kaydırırsın. Kendi rengindeki her basamak merdivenini uzatır, başka renk kısaltır. Merdivenin duvara yeterse tırmanır, yetmezse bölümü yeniden denersin. Aya Merdiven'de yol deniz üstündeki çatılarda başlar ve 30. bölümde Ay'da biter.
 ## Merdiveni uzun tutmak için
-- Senin rengindeki basamaklar havada durur, diğerleri yerde yatar. Renge bakmaya yetişemezsen yüksekte olana git.
+- Senin rengindeki basamaklar biraz daha yüksekte durur. Renge bakmaya yetişemezsen yüksekte olana git.
 - Şerit değiştirirken iki basamak sırasının arasındaki boşluğu kullan. Sıranın ortasından geçersen yanlış renge değersin.
-- Renkli şeritten geçmeden önce ilerideki sıralara bak ve sana yakın duran rengi seç.
+- Renkli kapıdan geçmeden önce ilerideki sıralara bak ve sana yakın duran rengi seç.
 - Testere merdivenin beşte birini keser. Bir uçtan ötekine gider, sen de boş kalan kenardan geç.
-## Duvar ve köprü
-Duvarın üstündeki sayı kaç basamak gerektiğini söyler. Sayı yeşilse merdivenin yetiyor, kırmızıysa toplamaya devam et. Boşluklarda aynı kural geçerlidir, merdiven bu kez yere yatıp köprü olur. Tırmandıktan sonra merdiven sende kalır.
+## Duvar, trambolin ve ip
+Duvarın üstündeki sayı kaç basamak gerektiğini söyler. Sayı yeşilse merdivenin yetiyor, kırmızıysa toplamaya devam et. Yarım duvarların yanından da geçebilirsin, ama altınlar çoğu zaman duvarın arkasındadır. Tırmandıktan sonra merdiven sende kalır.
+
+İki çatı arasındaki yeşil trambolinin üstünden geçersen karşıya uçarsın. Kaçırırsan kendin atlarsın ve 5 basamağın gider. 5 basamaktan fazlası yoksa suya düşersin. İpe gelince bir şey yapman gerekmez, stickman merdivenini takıp kayar.
 ## Kulede ×10 almak
 Bölüm sonundaki kulenin sekiz katı var, en üstü altınını 10 ile çarpar. Oraya bölümdeki basamakların neredeyse hepsini toplayarak çıkılır. Altını önce Merdiven geliştirmesine harcarsan her bölüme daha uzun bir merdivenle başlarsın.
 ? Bilgisayarda nasıl oynanır?
@@ -414,7 +416,7 @@ title: Snake Clash, Hole.io, Bridge Race Benzeri Oyunlar (Türkçe)
 desc: Snake Clash, Ladder Master, Hole.io, Bridge Race ve My Mini Mart sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar, farklarıyla birlikte.
 Sevdiğin bir telefon oyununun benzerini indirmeden oynamak istiyorsan bu liste işini görür. Aşağıdakiler o oyunların kendisi ya da kopyası değil; aynı türde, bizim yaptığımız Türkçe tarayıcı oyunları. Neyin benzediğini, neyin farklı olduğunu tek tek yazdık.
 ## Ladder Master benzeri: Aya Merdiven
-[[merdiven-oyunu]] da kendi rengindeki basamakları toplayıp merdivenini uzattığın bir koşu oyunu. Farkı bir hedefi olması: mahalleden yola çıkıp 30 bölümde Ay'a varırsın. Merdiven boşluklarda köprü de olur ve takıldığın bölüm her denemede biraz kolaylaşır.
+[[merdiven-oyunu]] da kendi rengindeki basamakları toplayıp merdivenini uzattığın bir koşu oyunu. Farkı bir hedefi olması: deniz üstündeki çatılardan yola çıkıp 30 bölümde Ay'a varırsın. Trambolinle uçar, iplerde kayarsın ve takıldığın bölüm her denemede biraz kolaylaşır.
 ## Snake Clash benzeri: Sakin Yılan
 [[yilan-oyunu]] da meyve yiyip uzadığın, senden küçük yılanları yuttuğun bir oyun. Farkı temposu: süre yoktur, ısırılınca oyun bitmez, renkler ve sesler göz ve kulak yormayacak kadar kısıktır.
 ## Hole.io benzeri: Dipsiz

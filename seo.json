@@ -1,7 +1,7 @@
 {
   "merdiven-oyunu": {
     "title": "Merdiven Oyunu Oyna: Aya Merdiven, Ücretsiz 3D Oyun",
-    "desc": "Ücretsiz merdiven oyunu oyna: kendi rengindeki basamakları topla, merdivenini uzat, duvarları aş ve mahalleden Ay'a tırman. İndirmeden, reklamsız.",
+    "desc": "Ücretsiz merdiven oyunu oyna: kendi rengindeki basamakları topla, merdivenini uzat, trambolinle uç, duvarları aş ve Ay'a tırman. İndirmeden, reklamsız.",
     "alt": [
       "merdiven oyunu",
       "merdiven oyunu oyna",
@@ -13,8 +13,8 @@
       "tırmanma oyunu"
     ],
     "hak": [
-      "Aya Merdiven, tarayıcıda oynanan ücretsiz bir merdiven oyunu. Stickman'in koşarken kendi rengindeki basamakları toplar, merdiveni uzar. Merdiven duvara yeterse tırmanır, boşluğa yeterse köprü olur. Her bölüm çarpanlı bir kuleyle biter.",
-      "Diğer merdiven toplama oyunlarından farkı, bir yere varması: mahallede başlar, çatıların, denizin, dağların ve bulutların üstünden geçip 30. bölümde Ay'a merdiven dayarsın. Takılırsan sonraki denemede duvarlar biraz alçalır."
+      "Aya Merdiven, tarayıcıda oynanan ücretsiz bir merdiven oyunu. Stickman'in koşarken kendi rengindeki basamakları toplar, merdiveni uzar. Merdiven duvara yeterse tırmanır, yeşil trambolinle karşı çatıya uçar, iplerde merdivenine tutunup kayar. Her bölüm çarpanlı bir kuleyle biter.",
+      "Diğer merdiven toplama oyunlarından farkı, bir yere varması: körfezdeki çatılarda başlar, altı ayrı denizin üstünden geçip 30. bölümde Ay'a merdiven dayarsın. Takılırsan sonraki denemede duvarlar biraz alçalır."
     ]
   },
   "yilan-oyunu": {
