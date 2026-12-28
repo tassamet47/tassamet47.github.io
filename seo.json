@@ -416,5 +416,23 @@
       "ekran süresi azaltma",
       "sosyal medyayı bırakma"
     ]
+  },
+  "keskin-nisanci-oyunu": {
+    "title": "Keskin Nişancı Oyunu Oyna: Tek Mermi, Ücretsiz 3D Oyun",
+    "desc": "Ücretsiz keskin nişancı oyunu oyna: tek mermiyle vur, 7 rakibi geç, altınla tüfeğini geliştir. Telefonda ve bilgisayarda 3D, indirmeden, reklamsız.",
+    "alt": [
+      "keskin nişancı oyunu",
+      "keskin nişancı oyunu oyna",
+      "nişancı oyunu",
+      "sniper oyunu",
+      "sniper oyunu oyna",
+      "fps oyunu oyna",
+      "silah oyunu",
+      "vurma oyunu"
+    ],
+    "hak": [
+      "Tek Mermi, tarayıcıda oynanan ücretsiz bir 3D keskin nişancı oyunu. Küp kafalı 7 rakiple aynı arenaya girersin ve herkesi tek mermi eler. İki dakikada en çok vuruşu yapan kazanır, ilk üçe giren sıradaki maça geçer. Kan yok: vurulan karakter renkli küplere dağılır ve birazdan geri döner.",
+      "Diğer sniper oyunlarından farkı gelişme yolu. Reklam izleyerek güç almazsın: üst üste 3 vuruş Bazuka ya da Duvar Delen gibi bir güç getirir, maçlardan kalan altınla da kurma kolunu, ayakkabını ve yeleğini geliştirirsin. Limandan Ay'a altı arena var, her beşinci maçta bir reis bekler."
+    ]
   }
 }

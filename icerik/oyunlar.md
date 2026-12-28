@@ -1,3 +1,35 @@
+@ keskin-nisanci-oyunu
+repo: keskin-nisanci-oyunu
+h1: Keskin nişancı oyunu nasıl oynanır?
+title: Keskin Nişancı Oyunu Nasıl Oynanır? Tek Mermi Rehberi
+desc: Keskin nişancı oyununda daha çok vurmanın yolu: dürbün ne zaman açılır, hareketli hedef nasıl vurulur, hangi geliştirme önce alınır? Tuşlar ve ipuçları.
+link: Tek Mermi'yi oyna
+Tek Mermi'de herkesi bir mermi eler. 7 rakiple aynı arenadasın, ilk 10 puana ulaşan ya da 2 dakika sonunda önde olan kazanır. İlk üçe girersen sıradaki maça geçersin. Her atıştan sonra tüfeğin yeniden kurulur, yani kaçırdığın mermi sana zaman kaybettirir.
+## Bilgisayar tuşları
+- WASD ya da ok tuşları: yürü
+- Fare: bak, sol tık: ateş et, sağ tık: dürbün
+- Boşluk: zıpla, C ya da Shift: kay
+- E: kazandığın gücü kullan, Esc: durdur
+## Daha çok vurmak için
+- Uzaktakine dürbünle, yakındakine dürbünsüz ateş et. Dürbünsüz atışta durursan mermi noktaya daha yakın gider.
+- Hedefi kovalamak yerine nişanını geçeceği yere koy ve bekle.
+- Tüfek kurulurken bir duvarın arkasına geç. Nişan noktasının altındaki çubuk dolunca yeniden çık.
+- Açık alanda düz koşma. Kayarken ve zıplarken rakipler seni daha zor vurur.
+## Üst üste 3 vuruş
+Vurulmadan 3 kişiyi elersen bir güç kazanırsın. Duvar Delen duvarın arkasını gösterir ve mermini geçirir, Bazuka geniş bir alanı temizler, Güdümlü Mermi hedefi kendi bulur, Koca Kafalar rakiplerin kafasını büyütür, Seri Ateş kurma süresini kısaltır. Gücü kalabalık bir an için saklayabilirsin.
+## Altını neye harcamalı?
+İlk altınını Kurma kolu geliştirmesine ver, iki atış arasındaki bekleme kısalır. Sonra Yelek al: bir mermiyi durdurur ve bir süre sonra yenilenir. Kafadan vuruş ve uzun seri maç sonunda daha çok altın bırakır.
+? Telefonda nasıl oynanır?
+Soldaki kol yürütür, ekranın sağını sürükleyerek bakarsın. Ateş düğmesine basılı tutarken parmağını kaydırıp nişan da alabilirsin. Telefonda hafif bir nişan yardımı açıktır.
+? Gerçek kişilerle mi oynanıyor?
+Hayır. Rakipleri bilgisayar oynatır, bu yüzden bekleme ve hesap yok.
+? Reis nedir?
+Her beşinci maçta taçlı bir rakip çıkar. İki mermiye dayanır, vurunca 3 puan verir.
+? Kaç arena var?
+Liman, Kasaba, Kale, Kar Üssü, Çöl Tapınağı ve Ay Üssü olmak üzere altı. Ay'da daha yükseğe zıplarsın.
+? Ücretsiz mi, indirmek gerekiyor mu?
+Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
+
 @ merdiven-oyunu
 repo: merdiven-oyunu
 h1: Merdiven oyunu nasıl oynanır?
@@ -413,8 +445,10 @@ Tek doğru yok. Oyuncuların çoğu kabaca 200-400 aralığında oynar. Rahat 18
 repo: hergun1proje
 h1: Snake Clash, Hole.io ve Bridge Race benzeri ücretsiz oyunlar
 title: Snake Clash, Hole.io, Bridge Race Benzeri Oyunlar (Türkçe)
-desc: Snake Clash, Ladder Master, Hole.io, Bridge Race ve My Mini Mart sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar, farklarıyla birlikte.
+desc: Snake Clash, Sniper Fight, Ladder Master, Hole.io ve Bridge Race sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar.
 Sevdiğin bir telefon oyununun benzerini indirmeden oynamak istiyorsan bu liste işini görür. Aşağıdakiler o oyunların kendisi ya da kopyası değil; aynı türde, bizim yaptığımız Türkçe tarayıcı oyunları. Neyin benzediğini, neyin farklı olduğunu tek tek yazdık.
+## Sniper Fight benzeri: Tek Mermi
+[[keskin-nisanci-oyunu]] da tek vuruşla elediğin, 2 dakikalık arena maçlarından oluşan bir nişancı oyunu. Farkı gelişme yolu: güçler reklamla değil üst üste vuruşla gelir, altınla tüfeğini ve yeleğini geliştirir, altı arenayı sırayla geçersin.
 ## Ladder Master benzeri: Aya Merdiven
 [[merdiven-oyunu]] da kendi rengindeki basamakları toplayıp merdivenini uzattığın bir koşu oyunu. Farkı bir hedefi olması: deniz üstündeki çatılardan yola çıkıp 30 bölümde Ay'a varırsın. Trambolinle uçar, iplerde kayarsın ve takıldığın bölüm her denemede biraz kolaylaşır.
 ## Snake Clash benzeri: Sakin Yılan
