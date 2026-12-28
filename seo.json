@@ -450,7 +450,7 @@
     ],
     "hak": [
       "Diz Boyu, tarayıcıda oynanan ücretsiz bir 3D zombi oyunu. Dizine kadar gelen sonsuz bir denizdesin ve 27 saniyede bir yeni dalga çıkar. Bitiremediğin dalga bir sonrakiyle birleşir, bu yüzden taramalı, pompalı ve keskin nişancı arasında geçiş yapıp siperleri kullanman gerekir. Kan yok: vurulan zombi renkli küplere dağılır.",
-      "Her 10 dalga bir bölümdür ve sonunda patron bekler. Ölürsen bölümün başından başlarsın, altının sende kalır, onunla hasarını, canını ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda yan ekran, otomatik ateş ve isteğe bağlı jiroskop var."
+      "Her 10 dalga bir bölümdür ve sonunda patron bekler. Her 5 dalgada bir ilerlemen kaydedilir; ölürsen son kayıttan başlarsın, altının sende kalır, onunla hasarını, canını ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda yan ekran, otomatik ateş ve isteğe bağlı jiroskop var."
     ]
   }
 }

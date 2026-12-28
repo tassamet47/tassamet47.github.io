@@ -4,7 +4,7 @@ h1: Zombi oyunu nasıl oynanır?
 title: Zombi Oyunu Nasıl Oynanır? Diz Boyu Rehberi
 desc: Zombi oyununda daha uzun dayanmanın yolu: hangi silah ne zaman, zombi türlerinden nasıl kaçılır, patron nasıl devrilir? Tuşlar ve telefon ayarları.
 link: Diz Boyu'nu oyna
-Diz Boyu'nda dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası çıkar. Dalgayı süresinde bitiremezsen sıradaki dalga onunla birleşir, erken bitirirsen yenisi beklemeden gelir ve altın kazanırsın. Her 10 dalga bir bölümdür, onuncu dalgada patron gelir. Ölürsen o bölümün başından denersin ve altının sende kalır.
+Diz Boyu'nda dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası çıkar. Dalgayı süresinde bitiremezsen sıradaki dalga onunla birleşir, erken bitirirsen yenisi beklemeden gelir ve altın kazanırsın. Her 10 dalga bir bölümdür, onuncu dalgada patron gelir. Her 5 dalgada bir ilerlemen kaydedilir. Ölürsen son kayıttan başlarsın ve altının sende kalır.
 ## Bilgisayar tuşları
 - WASD: yürü, fare: bak, sol tık: ateş, sağ tık: nişan
 - 1: taramalı, 2: pompalı, 3: uzun menzil. Tekerlek de silah değiştirir.
@@ -21,7 +21,7 @@ Patronun beyaz dalgası gelince üstünden zıpla. Hücumundan sonra kısa bir s
 ? Telefonda nasıl oynanır?
 Telefonu yan çevir. Soldaki kol yürütür, sağı sürükleyerek bakarsın. Otomatik ateş açık gelir: nişan zombiye gelince silah kendi ateş eder. İstersen menüdeki Telefon kontrolleri bölümünden kapatabilir ya da jiroskopu açabilirsin.
 ? 100. dalgaya ulaşmak için baştan mı başlıyorum?
-Hayır. Her 10 dalgada bir bölüm biter ve ilerlemen kaydedilir. Örneğin 9. bölümü geçtiysen 91. dalgadan başlarsın.
+Hayır. Her 5 dalgada bir ilerlemen kaydedilir. Örneğin 95. dalgayı geçtiysen 96. dalgadan başlarsın.
 ? Kaç harita var?
 İlk 10 bölümün her biri ayrı bir deniz. Sonrasında oyun temaları karıştırarak yeni haritalar kurar, bir son yok.
 ? Kan var mı?
@@ -479,7 +479,7 @@ title: Snake Clash, Hole.io, Bridge Race Benzeri Oyunlar (Türkçe)
 desc: Snake Clash, Sniper Fight, Ladder Master, Hole.io ve Bridge Race sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar.
 Sevdiğin bir telefon oyununun benzerini indirmeden oynamak istiyorsan bu liste işini görür. Aşağıdakiler o oyunların kendisi ya da kopyası değil; aynı türde, bizim yaptığımız Türkçe tarayıcı oyunları. Neyin benzediğini, neyin farklı olduğunu tek tek yazdık.
 ## Zombi dalgası oyunları sevenlere: Diz Boyu
-Zombiler süreyle, dalga dalga gelir ve bitiremediğin dalga bir sonrakiyle birleşir. [[zombi-oyunu]] bunu dizine kadar gelen bir denizde yapar. Farkı bölüm yapısı: her 10 dalgada bir patronu devirip ilerlemeni kaydedersin, 100. dalga için baştan başlaman gerekmez.
+Zombiler süreyle, dalga dalga gelir ve bitiremediğin dalga bir sonrakiyle birleşir. [[zombi-oyunu]] bunu dizine kadar gelen bir denizde yapar. Farkı bölüm yapısı: her 5 dalgada bir ilerlemen kaydedilir, her 10 dalgada bir patron gelir, 100. dalga için baştan başlaman gerekmez.
 ## Sniper Fight benzeri: Tek Mermi
 [[keskin-nisanci-oyunu]] da tek vuruşla elediğin, 2 dakikalık arena maçlarından oluşan bir nişancı oyunu. Farkı gelişme yolu: güçler reklamla değil üst üste vuruşla gelir, altınla tüfeğini ve yeleğini geliştirir, altı arenayı sırayla geçersin.
 ## Ladder Master benzeri: Aya Merdiven
