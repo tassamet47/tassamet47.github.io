@@ -1,3 +1,28 @@
+@ maden-treni
+repo: maden-treni
+h1: Kazı Treni nasıl oynanır?
+title: Tren ve Maden Oyunu Nasıl Oynanır? Kazı Treni Rehberi
+desc: Kazı Treni'nde madeni daha hızlı temizlemenin yolu: önce ne alınır, ne zaman birleştirilir, köstebek nasıl yenilir, üç yıldız nasıl alınır?
+link: Kazı Treni'ni oyna
+Ekrana basılı tutunca tren rayın çevresinde gider, yanındaki testereler blokları biçer. Raya düşen parçalar kasaya dolar, soldaki istasyonda durunca satılır. Bilgisayarda boşluk tuşuyla da oynanır.
+## Rayı genişletmek
+Rayın bir kenarına değen bütün bloklar bitince o kenar bir adım dışarı açılır. Uzun ray daha çok vagon demektir, bu yüzden dağınık kesmek yerine bir kenarı tamamlamaya bak.
+## Önce ne alınmalı?
+- Başta birkaç vagon ekle. Her vagon bir testere daha demektir.
+- Aynı iki vagonu birleştir. İki birinci seviye vagon toplam 2 güçle keser, birleşince 3 güçle.
+- Kasa sık doluyorsa kasayı büyüt. Dolu kasayla dönen tren blok kırar ama para toplayamaz.
+- Hız, ray uzadıkça daha çok işe yarar.
+## Sert bloklar
+Dış katmanlar daha serttir ama daha değerlidir. Kesim yavaşladıysa birleştirme zamanı gelmiştir. Kırmızı varile dokunursan yanındaki bloklarla birlikte patlar.
+## Köstebeği yenmek
+Her bölgede bir köstebek vardır ve yakınındaki boşlukları yeniden doldurur. Canı azalınca raya taş atar, taşa dokunup kır. Bilenmiş testere eşyasını köstebeğin yanından geçerken kullan.
+## Kalıcı güçlenmek
+Altın her bölgede sıfırlanır. Yetenekler, müze parçaları ve trenler hep seninle kalır. Üç yıldız için süren yetmiyorsa önce Yağlı Dingil ve Bilenmiş Testere yeteneklerini yükseltip bölgeye geri dön.
+? Kazı Treni ücretsiz mi?
+Evet. Reklam, üyelik ve satın alma yok. Elmas yalnız oynayarak kazanılır.
+? İnternetsiz oynanır mı?
+Bir kez açtıktan sonra çevrimdışı da açılır.
+
 @ dalis-oyunu
 repo: dalis-oyunu
 h1: Dalış oyunu nasıl oynanır?
@@ -507,6 +532,8 @@ Zombiler süreyle, dalga dalga gelir ve bitiremediğin dalga bir sonrakiyle birl
 [[keskin-nisanci-oyunu]] da tek vuruşla elediğin, 2 dakikalık arena maçlarından oluşan bir nişancı oyunu. Farkı gelişme yolu: güçler reklamla değil üst üste vuruşla gelir, altınla tüfeğini ve yeleğini geliştirir, altı arenayı sırayla geçersin.
 ## Ladder Master benzeri: Aya Merdiven
 [[merdiven-oyunu]] da kendi rengindeki basamakları toplayıp merdivenini uzattığın bir koşu oyunu. Farkı bir hedefi olması: deniz üstündeki çatılardan yola çıkıp 1.500 metre tırmanıp Ay'a varırsın. Trambolinle uçar, iplerde kayarsın ve takıldığın bölüm her denemede biraz kolaylaşır.
+## Train Miner benzeri: Kazı Treni
+[[maden-treni]] de testereli trenle blok biçip vagon birleştirdiğin bir oyun. Farkı kalıcı ilerlemesi: on bölge, köstebek patronlar, yetenekler, müze ve 16 mod var.
 ## Snake Clash benzeri: Sakin Yılan
 [[yilan-oyunu]] da meyve yiyip uzadığın, senden küçük yılanları yuttuğun bir oyun. Farkı temposu: süre yoktur, ısırılınca oyun bitmez, renkler ve sesler göz ve kulak yormayacak kadar kısıktır.
 ## Hole.io benzeri: Dipsiz

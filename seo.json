@@ -471,5 +471,24 @@
       "Bubblepocket Dive, tarayıcıda tek parmakla oynanan ücretsiz bir dalış oyunu. Küçük dalgıcın kendi kendine derine iner, sen onu sağa sola kaydırıp altın ve kupa toplar, mayınlardan, denizanalarından ve kayalardan kaçarsın. İlk çarpışta peşine köpekbalığı düşer, o gitmeden bir daha çarparsan yakalanırsın.",
       "Kupalar dolunca üç karttan birini seçersin. 12 kart ve altı kombo var: Mıknatıs ile Altın Eldiven buluşunca bütün altınlar sana akar, Palet ile Uzun Akıntı buluşunca engelleri kırarak geçersin. Derine indikçe batık gemilerden çan kulesine, cam bahçeden ay ışıklı resife altı bölge görürsün. Her dalgıcın kendi seviyesi, nefesi ve hızı var. Aynı iki dalgıcı birleştirince bir üst dalgıç olur, geliştirmeleri kaybolmaz. Dalış Pası daldıkça ilerler, süresi yoktur ve bitince yenisi başlar."
     ]
+  },
+  "maden-treni": {
+    "title": "Tren Oyunu Oyna: Kazı Treni, Ücretsiz Maden Oyunu",
+    "desc": "Ücretsiz 3D tren ve maden oyunu: testereli vagonlarla blokları biç, vagonları birleştir, rayı genişlet, köstebeği yen. İndirmeden, reklamsız.",
+    "alt": [
+      "tren oyunu",
+      "tren oyunu oyna",
+      "maden oyunu",
+      "kazma oyunu",
+      "birleştirme oyunu",
+      "vagon birleştirme oyunu",
+      "blok kırma oyunu",
+      "testere oyunu",
+      "3d tren oyunu"
+    ],
+    "hak": [
+      "Kazı Treni, tarayıcıda tek parmakla oynanan ücretsiz bir tren ve maden oyunu. Ekrana basılı tutarsın, testereli vagonlar rayın yanındaki blokları biçer. Yükünü istasyonda satar, yeni vagon alır, aynı iki vagonu birleştirip güçlendirirsin. Bir kenar tamamen temizlenince ray genişler.",
+      "Çayırdan Ay Üssü'ne on bölge var, her birinde başka bir köstebek bekler. Ardından sonu olmayan Sonsuz Damar açılır. Yetenekler, görevler, müze, garaj ve 16 ayrı mod oynadıkça ortaya çıkar. Oyun kaydın kendi cihazında durur, açtıktan sonra internetsiz de oynanır."
+    ]
   }
 }
