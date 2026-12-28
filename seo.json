@@ -1,4 +1,22 @@
 {
+  "merdiven-oyunu": {
+    "title": "Merdiven Oyunu Oyna: Aya Merdiven, Ücretsiz 3D Oyun",
+    "desc": "Ücretsiz merdiven oyunu oyna: kendi rengindeki basamakları topla, merdivenini uzat, duvarları aş ve mahalleden Ay'a tırman. İndirmeden, reklamsız.",
+    "alt": [
+      "merdiven oyunu",
+      "merdiven oyunu oyna",
+      "merdiven çıkma oyunu",
+      "merdiven toplama oyunu",
+      "renkli merdiven oyunu",
+      "stickman oyunu",
+      "çöp adam koşu oyunu",
+      "tırmanma oyunu"
+    ],
+    "hak": [
+      "Aya Merdiven, tarayıcıda oynanan ücretsiz bir merdiven oyunu. Stickman'in koşarken kendi rengindeki basamakları toplar, merdiveni uzar. Merdiven duvara yeterse tırmanır, boşluğa yeterse köprü olur. Her bölüm çarpanlı bir kuleyle biter.",
+      "Diğer merdiven toplama oyunlarından farkı, bir yere varması: mahallede başlar, çatıların, denizin, dağların ve bulutların üstünden geçip 30. bölümde Ay'a merdiven dayarsın. Takılırsan sonraki denemede duvarlar biraz alçalır."
+    ]
+  },
   "yilan-oyunu": {
     "title": "Yılan Oyunu Oyna: Sakin Yılan, Ücretsiz 3D Yılan Oyunu",
     "desc": "Ücretsiz 3D yılan oyunu oyna: meyve ye, uza, senden küçük yılanları yut, bahçenin en uzunu ol. Süre yok, reklam yok, indirmeden tarayıcıda açılır.",

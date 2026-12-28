@@ -1,3 +1,30 @@
+@ merdiven-oyunu
+repo: merdiven-oyunu
+h1: Merdiven oyunu nasıl oynanır?
+title: Merdiven Oyunu Nasıl Oynanır? Aya Merdiven Rehberi
+desc: Merdiven oyununda en uzun merdiveni yapmanın yolu: hangi basamak toplanır, testereden nasıl kaçılır, ×10 nasıl alınır? İndirmeden oyna bağlantısıyla.
+link: Aya Merdiven'i oyna
+Merdiven oyununda stickman kendi kendine koşar, sen onu sağa sola kaydırırsın. Kendi rengindeki her basamak merdivenini uzatır, başka renk kısaltır. Merdivenin duvara yeterse tırmanır, yetmezse bölümü yeniden denersin. Aya Merdiven'de yol mahalleden başlar ve 30. bölümde Ay'da biter.
+## Merdiveni uzun tutmak için
+- Senin rengindeki basamaklar havada durur, diğerleri yerde yatar. Renge bakmaya yetişemezsen yüksekte olana git.
+- Şerit değiştirirken iki basamak sırasının arasındaki boşluğu kullan. Sıranın ortasından geçersen yanlış renge değersin.
+- Renkli şeritten geçmeden önce ilerideki sıralara bak ve sana yakın duran rengi seç.
+- Testere merdivenin beşte birini keser. Bir uçtan ötekine gider, sen de boş kalan kenardan geç.
+## Duvar ve köprü
+Duvarın üstündeki sayı kaç basamak gerektiğini söyler. Sayı yeşilse merdivenin yetiyor, kırmızıysa toplamaya devam et. Boşluklarda aynı kural geçerlidir, merdiven bu kez yere yatıp köprü olur. Tırmandıktan sonra merdiven sende kalır.
+## Kulede ×10 almak
+Bölüm sonundaki kulenin sekiz katı var, en üstü altınını 10 ile çarpar. Oraya bölümdeki basamakların neredeyse hepsini toplayarak çıkılır. Altını önce Merdiven geliştirmesine harcarsan her bölüme daha uzun bir merdivenle başlarsın.
+? Bilgisayarda nasıl oynanır?
+Fareyi sağa sola gezdir. İstersen A ve D ya da sol ve sağ ok tuşlarını kullan.
+? Merdiven yetmezse ne olur?
+Topladığın altın sende kalır, bölümü yeniden denersin. Her denemede duvarlar biraz alçalır.
+? Kaç bölüm var?
+Ay'a 30 bölümde varılır, ortalama yarım saat sürer. Sonrasında yolculuk daha uzun bölümlerle devam eder.
+? Yılan merdiven oyunu ile aynı mı?
+Hayır. Yılan merdiven zarla oynanan bir kutu oyunudur. Bu, basamak toplayıp tırmandığın bir koşu oyunu.
+? Ücretsiz mi, indirmek gerekiyor mu?
+Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
+
 @ yilan-oyunu
 repo: yilan-oyunu
 h1: Yılan oyunu nasıl oynanır?
@@ -384,8 +411,10 @@ Tek doğru yok. Oyuncuların çoğu kabaca 200-400 aralığında oynar. Rahat 18
 repo: hergun1proje
 h1: Snake Clash, Hole.io ve Bridge Race benzeri ücretsiz oyunlar
 title: Snake Clash, Hole.io, Bridge Race Benzeri Oyunlar (Türkçe)
-desc: Snake Clash, Hole.io, Bridge Race, My Mini Mart ve Idle Ants sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar, farklarıyla birlikte.
+desc: Snake Clash, Ladder Master, Hole.io, Bridge Race ve My Mini Mart sevenlere: aynı türde, indirmeden oynanan Türkçe ve reklamsız oyunlar, farklarıyla birlikte.
 Sevdiğin bir telefon oyununun benzerini indirmeden oynamak istiyorsan bu liste işini görür. Aşağıdakiler o oyunların kendisi ya da kopyası değil; aynı türde, bizim yaptığımız Türkçe tarayıcı oyunları. Neyin benzediğini, neyin farklı olduğunu tek tek yazdık.
+## Ladder Master benzeri: Aya Merdiven
+[[merdiven-oyunu]] da kendi rengindeki basamakları toplayıp merdivenini uzattığın bir koşu oyunu. Farkı bir hedefi olması: mahalleden yola çıkıp 30 bölümde Ay'a varırsın. Merdiven boşluklarda köprü de olur ve takıldığın bölüm her denemede biraz kolaylaşır.
 ## Snake Clash benzeri: Sakin Yılan
 [[yilan-oyunu]] da meyve yiyip uzadığın, senden küçük yılanları yuttuğun bir oyun. Farkı temposu: süre yoktur, ısırılınca oyun bitmez, renkler ve sesler göz ve kulak yormayacak kadar kısıktır.
 ## Hole.io benzeri: Dipsiz
