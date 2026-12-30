@@ -215,19 +215,20 @@ h1: Pizzacı oyunu nasıl oynanır?
 title: Pizzacı Oyunu Nasıl Oynanır? Pizza Dükkânı İşletme Rehberi
 desc: Pizza dükkânı işletme oyunu Dilim Dilim'de önce ne alınır, hangi çalışan ne işe yarar, şubeler nasıl hızlı büyür? Kısa ipuçları ve ücretsiz oyna bağlantısı.
 link: Dilim Dilim'i oyna
-Dilim Dilim, kendi pizzacını tek fırınla açıp büyüttüğün bir işletme oyunu. Hamuru hazırlık masasından alır, fırına verir, pişen pizzayı tezgâha bırakır, kasada parayı toplarsın. Hepsi yanına yaklaşınca kendiliğinden olur; bilgisayarda W A S D ile yürümen yeter.
-## Dükkânı hızlı büyütmek için
-- İlk paranı bekletme. Kesik çizgili karede durunca para oraya akar ve yeni eşya kurulur.
-- Tepsini erken geliştir. Bir seferde daha çok pizza taşımak ilk dakikalarda en çok yolu kısaltır.
-- Kasiyer gelince kasada beklemen gerekmez. O andan sonra fırınlarla tezgâh arasında kal.
-- Aşçı fırınlara hamur, garson tezgâha pizza taşır. İkisi birlikteyken sen paket siparişine bakabilirsin.
-- Paket servis siparişleri iki kat öder. Kurye dönünce parasını paket masasından alırsın.
+Dilim Dilim, tek fırın ve tek masayla açtığın pizzacıyı büyüttüğün bir işletme oyunu. Fırından bütün pizzayı alırsın, sekiz dilimdir. Her masa kaç dilim istediğini gösterir. Yanına gidince dilimler masaya kendiliğinden geçer.
+## Daha çok kazanmak için
+- Pizzayı artansız bitir. 3 dilim isteyen masadan sonra 5 isteyene gidersen pizza tam bölünür ve fazladan para alırsın. Üst üste yaptıkça ödül büyür.
+- Altın balonu kaçırma. Balon altın renkteyse elindeki pizza o masada tam biter.
+- Fırından çıkmadan sırayı kur. Pizza sıcakken verilen dilim yarı fazlasına satılır, turuncu halka kalan süreyi gösterir.
+- İlk paranla masa aç. Masa çoğaldıkça sekizi tamamlayan sipariş bulmak kolaylaşır.
+- Paket servis kesilmemiş pizza ister ve iki kat öder. Taze pizzayı önce oraya götür.
+- Garson yalnız uzun bekleyen masalara bakar, kasiyer masalardaki parayı toplar.
 ## Yıldızlar ve şubeler
-Bir ürünü sattıkça yıldız kazanır, her yıldız fiyatını %20 artırır. Dükkân tamamlanınca yeni şubeye geçersin. Geliştirmelerin ve yıldızların seninle gelir, eski şube de para kazandırmayı sürdürür. Sekiz farklı yer var, sonrasında şubeler devam eder.
+Bir pizzayı dağıttıkça yıldız kazanır, her yıldız fiyatını %20 artırır. Dükkân tamamlanınca yeni şubeye geçersin. Geliştirmelerin ve yıldızların seninle gelir, eski şube de para kazandırmayı sürdürür. Sekiz farklı yer var, sonrasında şubeler devam eder.
 ? Dilim Dilim My Mini Mart'a benziyor mu?
-Evet, aynı türden. Ürünü elinle taşır, satar, kazandığınla dükkânı büyütürsün. Burada market yerine pizzacı işletiyorsun; tarif yıldızları, paket servis ve şubeler var.
+Dükkânı büyütme kısmı benzer. Farkı dilimlerde: burada masaların istediği sayıları denk getirip pizzayı artansız bitirmeye çalışırsın.
 ? Pizza oyunu telefonda da çalışır mı?
-Evet, tarayıcıdan açılır. Ekranı sürükleyerek yürürsün, indirme gerekmez.
+Evet, tarayıcıdan açılır. Ekranın altındaki joystickle yürürsün, indirme gerekmez.
 ? Oyun kaydediliyor mu?
 Evet, kullandığın tarayıcıda kaydedilir. Tarayıcı verilerini silersen kayıt da silinir.
 
@@ -565,7 +566,7 @@ Zombiler süreyle, dalga dalga gelir ve bitiremediğin dalga bir sonrakiyle birl
 ## Bridge Race benzeri: Kunduz Köprüsü
 [[kunduz-koprusu]] içinde kendi renginden tahta toplar, köprü kurar, karşıya ilk geçmeye çalışırsın. Ek olarak döşediğin tahtalar evdeki barajını büyütür ve kalıcı kartlar kazanırsın.
 ## My Mini Mart benzeri: Dilim Dilim
-[[dilim-dilim]] aynı "taşı, sat, büyüt" düzeninde ilerler ama market yerine pizzacı işletirsin. Tarif yıldızları, paket servis ve yeni şubeler var.
+[[dilim-dilim]] de dükkânını adım adım büyüttüğün bir oyun. Burada pizzayı masalara dilim dilim dağıtır, artansız bitirdikçe fazla kazanırsın.
 ## Bus Jam ve Bus Boarding Rush benzeri: Son Sefer
 [[son-sefer]] de renkli otobüsleri park yerinden çıkarıp yolcuları bindirdiğin bir bulmaca. Farkı sakin olması: gece geçer, süre yoktur, hamleni geri alabilirsin.
 ## TapTap Heroes benzeri: Tamu Kapısı
