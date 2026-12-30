@@ -10,7 +10,7 @@ Dokununca kuş kanat çırpar, basılı tutunca süzülür, bırakınca hızla a
 - Bir sonraki geçit alçaktaysa basılı tutma, bırak. Süzülerek inmek uzun sürer.
 - Geçit yakınsa üst üste dokunma. Tek çırpış çoğu zaman yeter.
 ## Balık ne zaman yakalanır?
-Balıklar iki geçidin arasında, suyun yüzündedir. Geçitten çıkar çıkmaz bırakırsan suya girip bir sonraki geçitten önce yükselmeye vaktin kalır. Sıradaki geçit çok yüksekse o balığı bırakmak daha iyidir. Altın alabalık havaya sıçrar ve iki balık sayılır, onun için suya inmen gerekmez.
+Balıklar iki geçidin arasında, suyun yüzündedir. Geçitten çıkar çıkmaz bırakırsan suya girip bir sonraki geçitten önce yükselmeye vaktin kalır. Sıradaki geçit çok yüksekse o balığı bırakmak daha iyidir. Altın alabalık havaya sıçrar ve iki balık sayılır, onun için suya inmen gerekmez. Mor iri balık dipte yüzer ve üç balık sayılır. Ona ancak yüksekten, süzülmeden bırakınca ulaşırsın.
 ## Yavrular nasıl uçar?
 Her yuvada üç yavru vardır. Bir yavru üç balık yiyince uçar ve yanına katılır. Gagan en çok beş balık alır, bu yüzden bir yuvayı tamamlamak için birkaç uçuş gerekir.
 ## Çarpınca ne olur?
