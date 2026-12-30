@@ -15,6 +15,8 @@ Balıklar iki geçidin arasında, sen yaklaşınca sudan sıçrar. Sudaki halka 
 Her yuvada üç yavru vardır. Bir yavru üç balık yiyince uçar ve yanına katılır. Gagan dokuz balık alır, iyi bir uçuşta bir yuvadaki üç yavruyu birden doyurabilirsin.
 ## Çarpınca ne olur?
 Yanında uçan yavru varsa yerini o alır ve yola devam edersin. Kimse yoksa uçuş biter, son ulaştığın yuvadan yeniden başlarsın. Zor bir bölüme gelmeden önceki yuvada yavru büyütmek bu yüzden işe yarar.
+## Nehir nerede biter?
+Bitmez. Her iki yuvada bir yer değişir, on yedi farklı yer var. Hepsini geçince sıra karışır, gökyüzü ve renkler de değişir. Haritadan ulaştığın her yuvaya dönebilirsin.
 ? Mavi Kanat ücretsiz mi?
 Evet. Reklam, üyelik ve satın alma yok.
 ? Oyundaki kuş gerçek mi?
