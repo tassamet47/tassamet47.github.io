@@ -307,14 +307,20 @@ title: Idle Oyun Nedir, Nasıl Oynanır? Türkçe Idle RPG Rehberi
 desc: Idle (AFK) oyun ne demek, takım nasıl dizilir, zindanda takılınca ne yapılır? Türk mitolojisinden esinlenen ücretsiz idle RPG Tamu Kapısı ile anlatım.
 Idle oyun, sen oynamazken de ilerleyen oyundur. AFK oyun ya da kendi kendine oynanan oyun da denir. Kahramanların savaşmaya devam eder; geri döndüğünde birikenleri toplar, takımını güçlendirirsin. Tamu Kapısı bu türün Türkçe, tarayıcıda oynanan bir örneği.
 ## Tamu Kapısı'nda ne yaparsın?
-- 24 kahramandan beşini seçip dizersin. Onlar kendi kendine savaşır.
-- Ekrana dokunursan kendi kahramanın da vurur. Hızlı dokunuş kombo yapar.
+- 24 kahramandan beşini seçip dizersin. Dokunmazsan kendi kendilerine savaşırlar.
+- Beş kahraman tek bir ateşi paylaşır. Dokunduğun kahraman ateşi alır, veren becerisini bırakır.
+- Ateş herkesin elinden bir kez geçince senin kahramanın, kapının bekçisi iner ve ağır bir darbe vurur.
 - 10 bölümlük hikâyede Erlik Han'ın sarayına inersin.
 - Beş sınırsız zindandan silah, zırh ve tılsım toplarsın.
+## Ateşi ne zaman vermeli?
+- Kahramanın çevresindeki halka dolunca ver. Erken verirsen beceri zayıf çıkar, çok beklersen ateş elini yakar.
+- Düşman gerildiğinde yerdeki halka kızarır. O an ateş kalkanlı kahramanda olsun; vuruş boşa gider, düşman sendeler ve daha çok hasar alır.
+- Aynı iki kişi arasında dolaştırma. Beşi de tutmadan bekçi inmez.
+- Ekibin canı azaldıysa ateşi destek kahramanında ısıt, verince herkesi iyileştirir.
 ## Takıldığında
 Güçlü kahramanları yan yana koymak her yerde işe yaramaz. Cin Pazarı alan hasarını, Demirkazık Ocağı fiziksel vuruşu sever. Bir durakta kalırsan önce dizilişi o yere göre değiştir, sonra bir alt katta kasıp geri dön.
 ? Clicker oyun ile idle oyun aynı mı?
-Akrabalar. Clicker, yani tıklama oyununda ilerleme dokunuşla başlar; idle oyunda sen yokken de sürer. Tamu Kapısı'nda ikisi de var.
+Akrabalar. Clicker, yani tıklama oyununda ilerleme dokunuşla başlar; idle oyunda sen yokken de sürer. Tamu Kapısı'nda hızlı tıklamak gerekmez, doğru anda doğru kahramana dokunmak yeter.
 ? İnternetten indirmeden oynanır mı?
 Evet, tarayıcıda açılır. Üyelik, reklam ve ücret yok.
 
