@@ -26,18 +26,18 @@ h1: Kazı Treni nasıl oynanır?
 title: Tren ve Maden Oyunu Nasıl Oynanır? Kazı Treni Rehberi
 desc: Kazı Treni'nde rayı altın damarına nasıl uzatırsın, önce ne alınır, ne zaman birleştirilir, köstebek nasıl yenilir, üç yıldız nasıl alınır?
 link: Kazı Treni'ni oyna
-Bir bloğa dokunursun, tren oraya gider ve testereleriyle kazar. Raya düşen parçalar kasaya dolar. İstasyona ya da kasa düğmesine dokununca tren yükünü satar, sonra kazdığı yere döner. Bilgisayarda sağ ve sol ok treni sürer, boşluk tuşu istasyona gönderir.
+Tren rayın üstünde hiç durmadan döner ve testereleriyle yanındaki blokları keser. Raya düşen parçalar kasaya dolar, tren istasyondan geçerken yükünü kendisi satar. Dokunduğun yer işaretlenir ve çevresi iki buçuk kat hızlı kesilir. Parmağını basılı tutunca tren hızlanır, bilgisayarda bunu boşluk tuşu yapar.
 ## Rayı uzatmak
-Kesilen her bloğun yerine hemen ray döşenir, rayın şekli kazdığın yere göre değişir. Altın damarı ya da elmas görürsen rayını oraya doğru uzat. Uzun ray daha çok vagon taşır ama istasyona dönüş yolu da uzar. Rayın içinde kalan bloklar kendiliğinden çöker.
+Kesilen her bloğun yerine hemen ray döşenir, rayın şekli kestiğin yere göre değişir. Altın damarı ya da elmas görürsen oraya dokunup işaretle, ray önce o yöne uzar. Uzun ray daha çok vagon taşır ama bir tur da daha uzun sürer. Rayın içinde kalan bloklar kendiliğinden çöker.
 ## Önce ne alınmalı?
 - Başta birkaç vagon ekle. Her vagon bir testere daha demektir.
 - Aynı iki vagonu birleştir. İki birinci seviye vagon toplam 2 güçle keser, birleşince 3 güçle.
-- Kasa sık doluyorsa kasayı büyüt. Dolu kasayla dönen tren blok kırar ama para toplayamaz.
+- Kasa sık doluyorsa kasayı büyüt. Dolu kasayla dönen tren blok kırar ama para toplayamaz. Tam dolu kasa ise istasyonda %25 fazla kazandırır, ikisini dengele.
 - Hız, ray uzadıkça daha çok işe yarar.
 ## Sert bloklar
 Dış katmanlar daha serttir ama daha değerlidir. Kesim yavaşladıysa birleştirme zamanı gelmiştir. Kırmızı varili kesersen yanındaki bloklarla birlikte patlar.
 ## Köstebeği yenmek
-Her bölgede bir köstebek vardır ve yakınındaki boşlukları yeniden doldurur. Canı azalınca raya taş atar, taşa dokunup kır. Bilenmiş testere eşyasını köstebeğin yanını kazarken kullan.
+Her bölgede bir köstebek vardır ve yakınındaki boşlukları yeniden doldurur. Canı azalınca raya taş atar, taşa dokunup kır. Bilenmiş testere eşyasını tren köstebeğin yanından geçerken kullan.
 ## Kalıcı güçlenmek
 Altın her bölgede sıfırlanır. Yetenekler, müze parçaları ve trenler hep seninle kalır. Üç yıldız için süren yetmiyorsa önce Yağlı Dingil ve Bilenmiş Testere yeteneklerini yükseltip bölgeye geri dön.
 ? Kazı Treni ücretsiz mi?

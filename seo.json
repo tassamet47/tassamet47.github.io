@@ -511,7 +511,7 @@
   },
   "maden-treni": {
     "title": "Tren Oyunu Oyna: Kazı Treni, Ücretsiz Maden Oyunu",
-    "desc": "Ücretsiz 3D tren ve maden oyunu: dokunduğun yeri tren kazsın, rayın oraya uzasın, vagonları birleştir, köstebeği yen. İndirmeden, reklamsız.",
+    "desc": "Ücretsiz 3D tren ve maden oyunu: tren döndükçe blokları kessin, rayın uzasın, vagonları birleştir, köstebeği yen. İndirmeden, reklamsız.",
     "alt": [
       "tren oyunu",
       "tren oyunu oyna",
@@ -524,7 +524,7 @@
       "3d tren oyunu"
     ],
     "hak": [
-      "Kazı Treni, tarayıcıda tek parmakla oynanan ücretsiz bir tren ve maden oyunu. Bir bloğa dokunursun, testereli tren gidip orayı kazar. Kesilen her bloğun yerine ray döşenir, rayını altın damarlarına doğru uzatırsın. Yükünü istasyonda satar, yeni vagon alır, aynı iki vagonu birleştirip güçlendirirsin.",
+      "Kazı Treni, tarayıcıda tek parmakla oynanan ücretsiz bir tren ve maden oyunu. Testereli tren rayda hiç durmadan döner, yanındaki blokları keser. Kesilen her bloğun yerine ray döşenir, işaretlediğin altın damarına doğru uzar. Yük istasyondan geçerken satılır. Yeni vagon alır, aynı iki vagonu birleştirip güçlendirirsin.",
       "Çayırdan Ay Üssü'ne on bölge var, her birinde başka bir köstebek bekler. Ardından sonu olmayan Sonsuz Damar açılır. Yetenekler, görevler, müze, garaj ve 16 ayrı mod oynadıkça ortaya çıkar. Oyun kaydın kendi cihazında durur, açtıktan sonra internetsiz de oynanır."
     ]
   }
