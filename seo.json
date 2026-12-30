@@ -123,7 +123,7 @@
   },
   "dipsiz": {
     "title": "Dipsiz: Kara Delik Oyunu Oyna, Şehir Yutma Oyunu",
-    "desc": "Kara delik oyununu ücretsiz oyna: yut, karnındakini binaya fırlat, dökülenleri yiyip büyü. 90 saniyede şehri bitir. İndirmeden, reklamsız.",
+    "desc": "Kara delik oyununu ücretsiz oyna: küçük bir delikle başla, yuttukça büyü, 90 saniyede şehri yut. İndirmeden, reklamsız 3D delik büyütme oyunu.",
     "alt": [
       "kara delik oyunu",
       "delik oyunu",
@@ -131,7 +131,7 @@
       "yiyerek büyüme oyunu"
     ],
     "hak": [
-      "Dipsiz, küçük bir kara delikle başlayıp koca şehri yuttuğun bir oyun. Çiçekleri, tavukları, çitleri yutarsın; iri lokmalar karnında kalır. Sığmayan bir binaya dokununca karnındaki ona fırlar, bina yıkılır, dökülen parçaları yutarsın. Bir tur 90 saniye sürer.",
+      "Dipsiz, küçük bir kara delikle başlayıp koca şehri yuttuğun bir oyun. Önce çiçekleri, tavukları, çitleri yutarsın; delik büyüdükçe arabalar, evler ve gökdelenler de sığar. Bir tur 90 saniye sürer.",
       "Altınla deliğini geliştirir, şehirde bir şey kalmayınca sıradakine geçersin. Kasabadan adaya, şeker diyarından Ay'a on temalı şehir var; ondan sonra her numara yeni bir şehir kurar.",
       "Ana oyunun yanında Günün Şehri, Otuz Saniye ve Nokta Kadar gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]

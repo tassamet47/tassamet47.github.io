@@ -286,24 +286,18 @@ Hayır, rakipleri oyun yönetir. İnternetten kimseyle eşleşmezsin.
 h1: Kara delik oyunu nasıl oynanır?
 title: Kara Delik Oyunu Nasıl Oynanır? Dipsiz Rehberi
 desc: Delik büyütme ve şehir yutma oyunu Dipsiz'de önce ne yutulur, süre nasıl yetişir, hangi güçlendirme ne işe yarar? Kısa rehber ve ücretsiz oyna bağlantısı.
-Kara delik oyunlarında yerde gezen bir deliği yönetirsin. Üstünden geçtiğin şeyler içine düşer, delik büyür, büyüdükçe daha iri şeyleri yutar. Dipsiz'de bir adım daha var: yuttuğun iri şeyler karnında kalır, onları binalara fırlatırsın. Bina yıkılır, dökülen parçaları yutarsın. 90 saniyen var, hedef koca bir şehri bitirmek.
-## Fırlatma nasıl çalışır?
-- Karnına en fazla üç iri parça sığar, deliğin içinde dönerken görürsün.
-- Sığmayan bir binaya dokununca en irisi ona uçar. Bilgisayarda boşluk tuşu en yakın binaya fırlatır.
-- Bina tek vuruşta yıkılmazsa çatlar ve birkaç parça döker. Bir daha vur.
-- İri bir şey küçük binayı delip arkasındakine de çarpar. Aynı hizada duranları seç.
-- Büyüdükçe eski yükün hafif kalır, karnını yeni lokmalarla tazele.
+Kara delik oyunlarında yerde gezen bir deliği yönetirsin. Üstünden geçtiğin şeyler içine düşer, delik büyür, büyüdükçe daha iri şeyleri yutar. Dipsiz bu fikrin indirmeden, tarayıcıda oynanan Türkçe hâli: 90 saniyen var, hedef koca bir şehri yutmak.
 ## Hızlı büyümek için ne yapmalı?
 - İlk saniyelerde çiçek, tavuk, çit gibi küçük şeylerin sık olduğu yerde dolaş. Tek tek uzaklara koşmak süre kaybettirir.
-- Deliğinden geniş bir şey sığmaz. Beklemek yerine karnındakini ona fırlat, parçalarını yut.
-- Karnın doluyken dolaşma, yükü hemen bir binaya at.
+- Deliğinden geniş bir şey sığmaz. Bir arabaya takılıyorsan bırak, birkaç küçük şey daha yutup geri dön.
+- Büyük binalara son bölümde sıra gelir. Yolunu, turun sonunda gökdelenlerin yanında olacak şekilde çiz.
 - Mıknatısı kalabalık bir sokakta, Turbo'yu boş bir meydanı geçerken kullan.
 ## Şehri bitiremiyorsan
 Her turda altın kazanırsın. Altınla deliğini geliştirip aynı şehre daha güçlü dönersin; şehirde bir şey kalmayınca sıradaki açılır. Kasabadan adaya, şeker diyarından Ay'a farklı temalar var, sonrasında yeni şehirler gelmeye devam eder.
 ? Şehir yutma oyunu ile kara delik oyunu aynı şey mi?
 Evet, aynı türün iki adı. Delik oyunu, yutma oyunu, yiyerek büyüme oyunu diye de aranır. Hepsinde küçük başlayıp yuttukça büyürsün.
 ? Dipsiz Hole.io'ya benziyor mu?
-Türü aynı: delik büyüdükçe daha iri şeyler yutar. Dipsiz'de rakip delik yok; yuttuklarını binalara fırlatır, kazandığın altınla deliğini geliştirip şehirden şehre ilerlersin.
+Türü aynı: delik büyüdükçe daha iri şeyler yutar. Dipsiz'de rakip delik yok; kazandığın altınla deliğini geliştirip şehirden şehre ilerlersin.
 ? Dipsiz ücretsiz mi, indirmek gerekiyor mu?
 Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
 
