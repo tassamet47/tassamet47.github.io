@@ -107,25 +107,30 @@ Yok. Zombiler vurulunca renkli küplere dağılır.
 repo: keskin-nisanci-oyunu
 h1: Keskin nişancı oyunu nasıl oynanır?
 title: Keskin Nişancı Oyunu Nasıl Oynanır? Tek Mermi Rehberi
-desc: Keskin nişancı oyununda daha çok vurmanın yolu: dürbün ne zaman açılır, hareketli hedef nasıl vurulur, hangi geliştirme önce alınır? Tuşlar ve ipuçları.
+desc: Keskin nişancı oyununda daha çok vurmanın yolu: dürbün ne zaman açılır, ıskaladığın mermi nasıl geri alınır, hangi geliştirme önce gelir? Tuşlar ve ipuçları.
 link: Tek Mermi'yi oyna
-Tek Mermi'de herkesi bir mermi eler. 7 rakiple aynı arenadasın, ilk 10 puana ulaşan ya da 2 dakika sonunda önde olan kazanır. İlk üçe girersen sıradaki maça geçersin. Her atıştan sonra tüfeğin yeniden kurulur, yani kaçırdığın mermi sana zaman kaybettirir.
+Tek Mermi'de herkesi bir mermi eler. 7 rakiple aynı arenadasın, ilk 10 puana ulaşan ya da 2 dakika sonunda önde olan kazanır. İlk üçe girersen sıradaki maça geçersin. Yanında tek mermi var. Birini vurursan eline döner, ıskalarsan düştüğü yerde kalır ve bıçağın çıkar.
 ## Bilgisayar tuşları
 - WASD ya da ok tuşları: yürü
 - Fare: bak, sol tık: ateş et, sağ tık: dürbün
 - Boşluk: zıpla, C ya da Shift: kay
-- E: kazandığın gücü kullan, Esc: durdur
+- 1: tüfek, 3: bıçak, Esc: durdur
+## Mermi nasıl geri alınır?
+- Işık yükselen yere koş ve üstünden geç. Ekrandaki işaret kaç metre uzakta olduğunu yazar.
+- Birini bıçakla: mermi hemen eline gelir. Sağ tık tek vuruşta devirir.
+- Beklersen birkaç saniye sonra kendi döner, Mıknatıs geliştirmesi bu süreyi kısaltır.
+- Boşken rakiplerin ıskaladığı mermileri de alabilirsin.
 ## Daha çok vurmak için
-- Uzaktakine dürbünle, yakındakine dürbünsüz ateş et. Dürbünsüz atışta durursan mermi noktaya daha yakın gider.
+- Uzaktakine dürbünle, yakındakine dürbünsüz ateş et. Dürbünde halka daralıp kırmızı olunca mermi tam noktaya gider.
 - Hedefi kovalamak yerine nişanını geçeceği yere koy ve bekle.
-- Tüfek kurulurken bir duvarın arkasına geç. Nişan noktasının altındaki çubuk dolunca yeniden çık.
+- Beyaz çizgili rakip ıskalamıştır ve boştur, üstüne git. Kırmızı çizgilinin mermisi hazırdır.
 - Açık alanda düz koşma. Kayarken ve zıplarken rakipler seni daha zor vurur.
 ## Üst üste 3 vuruş
-Vurulmadan 3 kişiyi elersen bir güç kazanırsın. Duvar Delen duvarın arkasını gösterir ve mermini geçirir, Bazuka geniş bir alanı temizler, Güdümlü Mermi hedefi kendi bulur, Koca Kafalar rakiplerin kafasını büyütür, Seri Ateş kurma süresini kısaltır. Gücü kalabalık bir an için saklayabilirsin.
+Vurulmadan 3 kişiyi mermiyle elersen sonraki 3 atışın özel olur. Duvar Delen duvarın arkasını gösterir ve mermini geçirir, Bazuka düştüğü yerde patlar, Güdümlü Mermi hedefi kendi bulur, Koca Kafalar rakiplerin kafasını büyütür, Sadık Mermi ıskalasan da eline döner. Vurulursan özel mermi gider.
 ## Altını neye harcamalı?
-İlk altınını Kurma kolu geliştirmesine ver, iki atış arasındaki bekleme kısalır. Sonra Yelek al: bir mermiyi durdurur ve bir süre sonra yenilenir. Kafadan vuruş ve uzun seri maç sonunda daha çok altın bırakır.
+İlk altınını Mıknatıs geliştirmesine ver, ıskaladığın mermi daha çabuk döner. Sonra Yelek al: bir mermiyi durdurur ve bir süre sonra yenilenir. Kafadan vuruş ve uzun seri maç sonunda daha çok altın bırakır.
 ? Telefonda nasıl oynanır?
-Telefonu yan çevir. Soldaki kol yürütür, ekranın sağını sürükleyerek bakarsın. Solda ve sağda birer ateş düğmesi var. Nişan rakibe gelince tüfek kendi ateş eder, bunu ve jiroskopu menüdeki Telefon kontrolleri bölümünden değiştirebilirsin.
+Telefonu dik ya da yan tutabilirsin. Soldaki kol yürütür, ekranın sağını sürükleyerek bakarsın. Rakibe dokunursan hızlı ama dağınık atarsın. Ateşi basılı tutarsan dürbün açılır, halka daralınca bırakırsın. Jiroskop, Diğer menüsündeki Telefon kontrolleri bölümünde.
 ? Gerçek kişilerle mi oynanıyor?
 Hayır. Rakipleri bilgisayar oynatır, bu yüzden bekleme ve hesap yok.
 ? Reis nedir?
