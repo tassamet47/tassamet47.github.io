@@ -350,15 +350,20 @@ Hayır. Sen yokken de üretim sürer, döndüğünde birikeni alırsın.
 @ kose-donmece
 h1: Kurye, taksi ve iş kurma oyunu: Köşe Dönmece rehberi
 title: Zengin Olma Oyunu: Kurye, Taksi ve İş Kurma Rehberi
-desc: Sıfır lirayla başlayıp pizza dağıttığın, taksi sürdüğün, işletme kurduğun ücretsiz 3D şehir oyunu Köşe Dönmece. İlk para nasıl kazanılır, nasıl yükselinir?
-Köşe Dönmece'de cebinde sıfır lira var, şehir önünde. Pizza kuryeliğiyle başlayıp taksi şoförlüğüne, kendi işletmene ve holding patronluğuna uzanırsın. Tek oyunda kurye oyunu, taksi oyunu ve iş kurma oyunu var gibi düşünebilirsin.
+desc: Köşe dönerek para kazandığın, paket taşıdığın, işletme kurduğun ücretsiz 3D şehir oyunu Köşe Dönmece. İlk para nasıl kazanılır, seri nasıl büyür?
+Köşe Dönmece'de cebinde sıfır lira var, şehir önünde. Araban kendi gider, sen parmağını kaydırıp köşeleri dönersin. Oradan kuryeliğe, taksi şoförlüğüne, kendi işletmene ve holding patronluğuna uzanırsın.
 ## İlk paranı kazanmak
-- Pizza dağıtımıyla başla. Yolları öğrenmenin de en kolay yolu bu.
-- Taksiye geçtiğinde kestirmeleri bilmek işine yarar.
-- Yorulunca balık tut; sakin ama kazandıran bir iş.
-- Kazandığını bekletme. İşletme, araç ve ekip sonraki kademeleri açar.
+- Yanan köşeyi dön. Art arda döndükçe her köşe daha çok verir.
+- Yanan köşeyi düz geçersen serin biter. Önündeki köşe sönükse düz gidebilirsin.
+- Köşeye iyice yaklaşınca kaydırırsan dönüş keskin olur, yarısı kadar fazla kazanırsın.
+- Paketi al, yeşil yere götür. Teslimat para verir, depona da yakıt ekler.
+- Seviye 3'ten sonra kırmızı halkalı çekiciden uzak dur. Çarparsan serin biter, yakıtın azalır.
+## Parayı büyütmek
+- İşletme al. Turda köşesinden geçersen kasası %20 fazlasıyla boşalır.
+- Araba geliştir. Hız, depo ve yol tutuş turunu uzatır.
+- Pizza kuryeliği, taksi ve balıkçılık gibi işler ayrı ayrı oynanır, malzeme de getirir.
 ## Kısa oturumla oynamak
-Oyunda 144 kariyer kademesi var ama hepsini bir günde bitirmen gerekmiyor. Günün hedefleri yaklaşık 10 dakika sürer.
+Bir tur yaklaşık bir dakika sürer. Günde dört tur tam ödeme yapar. Oyunda 148 kariyer kademesi var, hepsini bir günde bitirmen gerekmiyor. Günün hedefleri yaklaşık 10 dakika sürer.
 ? Kazandığım para gerçek mi?
 Hayır. Bu bir oyun; gerçek para kazandırmaz, senden de para istemez.
 ? Telefonda açılır mı?

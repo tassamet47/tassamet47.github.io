@@ -248,7 +248,7 @@
   },
   "kose-donmece": {
     "title": "Köşe Dönmece: Fakirden Zengin Olma ve Kurye Oyunu (3D)",
-    "desc": "Sıfır liradan holding patronluğuna: pizza kuryeliği yap, taksi sür, işletme kur, soygun planla. İndirmeden oynanan ücretsiz 3D zengin olma oyunu.",
+    "desc": "Arabanla şehirde tura çık, yanan köşeleri dön, para kazan. Paket taşı, işletme kur, soygun planla. İndirmeden oynanan ücretsiz 3D zengin olma oyunu.",
     "alt": [
       "zengin olma oyunu",
       "fakirden zengin olma oyunu",
@@ -258,8 +258,8 @@
       "iş kurma oyunu"
     ],
     "hak": [
-      "Köşe Dönmece'de cebinde sıfır lirayla şehre çıkarsın. Pizza kuryeliği yapar, taksi sürer, balık tutarsın; kazandığınla işletme, araç ve ekip alır, 144 kariyer kademesinden geçerek patronluğa yükselirsin.",
-      "Fakirlikten zenginliğe giden kurye, taksi ve iş kurma oyunlarını tek bir 3D şehirde topladık. Günün hedefleri yaklaşık 10 dakika sürer. Oyundaki para gerçek değildir, senden de para istenmez.",
+      "Köşe Dönmece'de araban şehirde kendi gider, sen köşeleri dönersin. Yanan her köşe para verir, art arda döndükçe kazancın artar. Yolda paket taşır, pizza kuryeliği ve taksicilik gibi 11 işe girer, kazandığınla işletme, araç ve ekip alırsın.",
+      "Fakirlikten zenginliğe giden kurye, taksi ve iş kurma oyunlarını tek bir 3D şehirde topladık. Bir tur yaklaşık bir dakika, günün hedefleri 10 dakika sürer. Oyundaki para gerçek değildir, senden de para istenmez.",
       "Ayarlardan yazıyı büyütebilir, hareketi azaltabilir, renkleri belirginleştirebilir, kaydını bir kodla yedekleyebilirsin."
     ]
   },
