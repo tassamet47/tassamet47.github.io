@@ -20,7 +20,7 @@
   },
   "merdiven-oyunu": {
     "title": "Merdiven Oyunu Oyna: Aya Merdiven, Ücretsiz 3D Oyun",
-    "desc": "Ücretsiz merdiven oyunu oyna: merdivenini uzat, tepesini adaya daya, basamak topla, devrilmeden adadan adaya Ay'a tırman. İndirmeden, reklamsız.",
+    "desc": "Ücretsiz merdiven oyunu oyna: kendi rengindeki basamakları topla, merdivenini uzat, trambolinle uç, duvarları aş ve Ay'a tırman. İndirmeden, reklamsız.",
     "alt": [
       "merdiven oyunu",
       "merdiven oyunu oyna",
@@ -32,9 +32,9 @@
       "tırmanma oyunu"
     ],
     "hak": [
-      "Aya Merdiven, tarayıcıda oynanan ücretsiz bir merdiven oyunu. Havada asılı bir adada durursun ve merdivenin yukarı doğru uzar. Tepesini sağa sola sürükler, yolda basamak toplar, bir adaya dayayınca oraya çıkıp merdivenini yanına çekersin. Topladığın her basamak merdivenini uzatır. Uzun merdiven sallanır, hızlı savurursan devrilir. Her bölüm çarpanlı bir kuleyle biter.",
-      "Diğer merdiven toplama oyunlarından farkı, merdivenin dengesini senin tutman ve oyunun bir yere varması. Kıyıdan başlarsın, şehrin, dağların ve bulutların üstünden geçip uzaya çıkarsın, 1.500 metrede Ay var. Yakındaki adayı geçip daha yukarıdakine dayarsan fazladan basamak kazanırsın.",
-      "Ana oyunun yanında Günün Kulesi, Kısa Merdiven ve Ada Atla gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
+      "Aya Merdiven, tarayıcıda oynanan ücretsiz bir merdiven oyunu. Stickman'in koşarken kendi rengindeki basamakları toplar, merdiveni yukarı doğru uzar. Kapılarda ileride en çok hangi renk varsa onu seçersin, duvara tırmandıkça basamakların eksilir, yeşil trambolinle karşı çatıya uçar, iplerde merdivenine tutunup kayar. Her bölüm çarpanlı bir kuleyle biter.",
+      "Diğer merdiven toplama oyunlarından farkı, bir yere varması: körfezdeki çatılarda başlar, her basamakta yarım metre yükselip şehrin, dağların ve bulutların üstünden uzaya çıkar, 1.500 metrede Ay'a merdiven dayarsın. Takılırsan sonraki denemede duvarlar biraz alçalır.",
+      "Ana oyunun yanında Günün Kulesi, Minik Basamak ve Aç Testereler gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "yilan-oyunu": {
