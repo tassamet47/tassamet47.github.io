@@ -1,4 +1,23 @@
 {
+  "kus-oyunu": {
+    "title": "Mavi Kanat: Flappy Bird Tarzı 3D Kuş Oyunu Oyna",
+    "desc": "Ücretsiz 3D kuş oyunu: yalıçapkınıyla nehir boyunca uç, suya dalıp balık yakala, yuvadaki yavruları büyüt. İndirmeden, reklamsız, telefonda ve PC'de.",
+    "alt": [
+      "kuş oyunu",
+      "flappy bird tarzı oyun",
+      "kuş uçurma oyunu",
+      "3d kuş oyunu",
+      "uçma oyunu",
+      "tek tuşla oynanan oyun",
+      "balık yakalama oyunu",
+      "yalıçapkını",
+      "doğa oyunu"
+    ],
+    "hak": [
+      "Mavi Kanat, tarayıcıda tek parmakla oynanan ücretsiz bir 3D kuş oyunu. Dokununca kanat çırpar, basılı tutunca süzülür, bırakınca dalarsın. Taş sütunların arasından geçer, suya dalıp balık yakalar, balığı yuvadaki yavrulara götürürsün.",
+      "Üç balık yiyen yavru uçar ve yanında kanat çırpmaya başlar. Bir yere çarparsan yerini o alır. Söğütlü kıyıdan nehrin kaynağına kadar altı bölge ve on iki yuva var, kaynağa varınca sonsuz nehir açılır. Kaydın kendi cihazında durur."
+    ]
+  },
   "merdiven-oyunu": {
     "title": "Merdiven Oyunu Oyna: Aya Merdiven, Ücretsiz 3D Oyun",
     "desc": "Ücretsiz merdiven oyunu oyna: kendi rengindeki basamakları topla, merdivenini uzat, trambolinle uç, duvarları aş ve Ay'a tırman. İndirmeden, reklamsız.",
