@@ -144,30 +144,30 @@ Liman, Kasaba, Kale, Kar Üssü, Çöl Tapınağı ve Ay Üssü olmak üzere alt
 repo: merdiven-oyunu
 h1: Merdiven oyunu nasıl oynanır?
 title: Merdiven Oyunu Nasıl Oynanır? Aya Merdiven Rehberi
-desc: Merdiven oyununda en uzun merdiveni yapmanın yolu: hangi basamak toplanır, testereden nasıl kaçılır, ×10 nasıl alınır? İndirmeden oyna bağlantısıyla.
+desc: Merdiven oyununda devrilmeden Ay'a çıkmanın yolu: merdiven nasıl sürülür, ada nasıl atlanır, ×10 nasıl alınır? İndirmeden oyna bağlantısıyla.
 link: Aya Merdiven'i oyna
-Merdiven oyununda stickman kendi kendine koşar, sen onu sağa sola kaydırırsın. Kendi rengindeki her basamak merdivenini uzatır, başka renk kısaltır. Tırmanırken harcadığın basamaklar merdivenden eksilir. Merdivenin duvara yetmezse bölümü yeniden denersin. Aya Merdiven'de yol deniz üstündeki çatılarda başlar ve 1.500 metre yukarıda, Ay'da biter. Tırmandığın her basamak yarım metredir.
-## Merdiveni uzun tutmak için
-- Senin rengindeki basamaklar biraz daha yüksekte durur. Renge bakmaya yetişemezsen yüksekte olana git.
-- Şerit değiştirirken iki basamak sırasının arasındaki boşluğu kullan. Sıranın ortasından geçersen yanlış renge değersin.
-- Renkli kapıdan geçmeden önce ilerideki basamaklara bak. Renkler eşit sayıda değildir, en çok hangisi varsa o kapıdan geç.
-- Testere merdivenin beşte birini keser. Bir uçtan ötekine gider, sen de boş kalan kenardan geç.
-## Duvar, trambolin ve ip
-Duvarın üstündeki sayı kaç basamak gerektiğini söyler. Sayı yeşilse merdivenin yetiyor, kırmızıysa toplamaya devam et. Yarım duvarların yanından da geçebilirsin, ama altınlar çoğu zaman duvarın arkasındadır. Tırmandığın kadar basamak merdivenden eksilir, bu yüzden yarım duvarın yanından geçmek çoğu zaman daha kârlıdır.
+Aya Merdiven'de havada asılı bir adada durursun ve merdivenin kendiliğinden yukarı uzar. Parmağını sağa sola kaydırınca merdivenin tepesi eğilir. Tepesini yukarıdaki bir adanın üstüne getirince merdiven oraya yaslanır, sen çıkarsın, merdivenini yanına çeker ve yeniden uzatırsın. Yol kıyıda başlar, 1.500 metre yukarıda, Ay'da biter.
+## Merdiveni devirmemek için
+- Yavaş sür. Merdiven tepeyi biraz geriden izler, hızlı savurursan sallanmaya başlar.
+- Merdiven sararmaya başladıysa parmağını durdur ya da eğildiği yönün tersine az az çek.
+- Uzun merdiven daha çok sallanır. Çok uzadıysa en yakın adaya daya, orada yeniden kısa başlarsın.
+- Rüzgâr çizgilerini görürsen esen yönün tersine sür. Kuşun önünden geçmesini bekle.
+## Basamak toplamak ve ada atlamak
+Yolda duran her basamak merdivenini yarım metre uzatır. Bayrak yeşilse merdivenin o adaya yetiyor, griyse biraz daha basamak toplaman gerekir.
 
-İki çatı arasındaki yeşil trambolinin üstünden geçersen karşıya uçarsın. Kaçırırsan kendin atlarsın ve 5 basamağın gider. 5 basamaktan fazlası yoksa suya düşersin. İpe gelince bir şey yapman gerekmez, stickman merdivenini takıp kayar.
+Yakındaki adaya dayamak zorunda değilsin. Merdivenin yetiyorsa onu geçip daha yukarıdakine daya: atladığın her ada için 2 basamak gelir. Ama merdiven o sırada uzar ve sallanır, bu yüzden dengeni tutamıyorsan yakın adayı seç.
 ## Kulede ×10 almak
-Bölüm sonundaki kulenin sekiz katı var, en üstü altınını 10 ile çarpar. Oraya kapılarda doğru rengi seçip basamakların neredeyse hepsini toplayarak çıkılır. 
+Bölüm sonundaki kulenin sekiz katı var, en üstü altınını 10 ile çarpar. Oraya çıkmak için yoldaki basamakların çoğunu toplaman ve birkaç ada atlaman gerekir. Her düşüş topladığın basamakların bir kısmını götürür.
 ## Hangi geliştirme önce?
-Sekiz geliştirme var. Duvarda kalıyorsan Merdiven ve Yedek ip, testereye çok değiyorsan Çelik merdiven işine yarar. Tutumlu adım tırmanırken bazı basamakları harcatmaz, Uzun basamak ise her basamakta daha çok yükselmeni sağlar ve Ay'ı yaklaştırır.
+Sekiz geliştirme var. Sık devriliyorsan Çelik ray ve Güvenlik ipi, adalara yetişemiyorsan Hazır basamak ve Mıknatıs işine yarar. Uzun basamak her basamağı daha çok metre sayar ve Ay'ı yaklaştırır.
 ? Bilgisayarda nasıl oynanır?
 Fareyi sağa sola gezdir. İstersen A ve D ya da sol ve sağ ok tuşlarını kullan.
-? Merdiven yetmezse ne olur?
-Topladığın altın sende kalır, bölümü yeniden denersin. Her denemede duvarlar biraz alçalır.
+? Merdiven devrilince ne olur?
+Son çıktığın adada kalırsın ve basamaklarının bir kısmı gider. Bölüm baştan başlamaz, oradan yeniden uzatırsın.
 ? Kaç bölüm var?
-Ay 1.500 metre yukarıda ve oraya ortalama 30 bölümde varılır. Yolda altı bölge var: kıyı, şehrin üstü, dağların üstü, bulutların üstü, gökyüzünün sonu ve uzay. Sonrasında yolculuk daha uzun bölümlerle devam eder.
+Ay'a ortalama 27 bölümde varılır. Yolda altı bölge var: kıyı, şehrin üstü, dağların üstü, bulutların üstü, gökyüzünün sonu ve uzay. Sonra yeni yolculuk yine kıyıdan başlar.
 ? Yılan merdiven oyunu ile aynı mı?
-Hayır. Yılan merdiven zarla oynanan bir kutu oyunudur. Bu, basamak toplayıp tırmandığın bir koşu oyunu.
+Hayır. Yılan merdiven zarla oynanan bir kutu oyunudur. Bu, merdiveni dengede tutup tırmandığın bir oyun.
 ? Ücretsiz mi, indirmek gerekiyor mu?
 Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
 
