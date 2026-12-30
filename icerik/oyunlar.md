@@ -164,18 +164,21 @@ Hayır. Yılan merdiven zarla oynanan bir kutu oyunudur. Bu, basamak toplayıp t
 repo: yilan-oyunu
 h1: Yılan oyunu nasıl oynanır?
 title: Yılan Oyunu Nasıl Oynanır? Sakin Yılan Rehberi ve İpuçları
-desc: Yılan oyununda hızlı uzamanın yolu, hangi yılan yenir, hangisinden kaçılır? Sakin Yılan için kısa ipuçları ve indirmeden, ücretsiz oyna bağlantısı.
+desc: Yılan oyununda halka nasıl çizilir, hangi yılan sarılır, nasıl hızlı uzanır? Sakin Yılan için kısa ipuçları ve indirmeden, ücretsiz oyna bağlantısı.
 link: Sakin Yılan'ı oyna
-Yılan oyununda kural yıllardır aynı: ye, uza, tehlikeden uzak dur. Sakin Yılan bunu üç boyutlu bir bahçeye taşır. Meyve yedikçe sayın artar, sayısı seninkinden küçük olan yılanları yutabilirsin. Bahçedeki bütün yılanları yiyince sıradaki bahçe açılır.
+Çoğu yılan oyununda kendi gövdene değersen yanarsın. Sakin Yılan'da tam tersi: gövdenle bir halka çizer, başın gövdene değince halkayı kapatırsın. İçeride kalan meyveler ve yılanlar senin olur. Bahçedeki bütün yılanları sarınca sıradaki bahçe açılır.
 ## Hızlı uzamak için
-- Önce meyvelerin sık durduğu yere git. İlk birkaç meyve seni en küçük yılanlardan uzun yapar.
-- Yeşil sayılı yılanları gör gör ye. Onları yutmak meyveden daha çok uzatır.
-- İri meyveler dört meyve yerine geçer, yakındaysa yolunu değiştirmeye değer.
-- Ekranda yiyebileceğin yılan yoksa yeşil ok en yakındakini gösterir.
-## Büyük yılanlardan korunmak
-Üçgenli sayı, o yılanın senden uzun olduğunu söyler. Gövdesine değmek zararsızdır, yalnız ağzı ısırır. Yanından geçeceksen başının önünden değil kuyruğunun arkasından dolan. Isırılırsan biraz kısalırsın ve düşen parçaları geri toplayabilirsin; oyun bitmez.
+- Meyvelerin sık durduğu yerde halka çiz. Tek halkaya ne kadar çok meyve sığarsa her biri o kadar çok uzatır.
+- Başta halkanı küçük tut. Gövden kısayken geniş daire kapanmaz, uzadıkça çapı büyüt.
+- Çevresi ışıklı olan yılanı sar. Işık, gövdenin onu çevrelemeye yettiğini gösterir.
+- İki yılan yan yanaysa ikisini birden sar. Fazladan yaprak kazanırsın.
+- Ekranda sarabileceğin yılan yoksa yeşil ok en yakındakini gösterir.
+## Yılanı kaçırmadan sarmak
+Gövden çit gibidir, çarpan yılan geri döner. Önce önünü kes, sonra arkasından dolanıp halkayı kapat. Gövdesinin yarısından fazlası içeride kalırsa sayılır, kuyruğunun ucu dışarıda kalabilir.
 ## Yaprakları neye harcamalı?
-Boy, bahçeye daha uzun başlatır ve ilk dakikayı rahatlatır. İştah her meyveden daha çok uzatır, uzun bahçelerde işe yarar. Hız kaçan küçükleri yakalamayı kolaylaştırır.
+Boy, bahçeye daha uzun başlatır, yani ilk halkaların geniş olur. İştah her meyveden daha çok uzatır. Hız, halkayı yılan dönmeden kapatmayı kolaylaştırır.
+? Telefonda nasıl oynanır?
+Bir yere dokunursan yılan oraya gider. Parmağını basılı tutup daire çizersen yılan çizdiğin yolu izler.
 ? Bilgisayarda nasıl oynanır?
 Fareyi gezdir, yılan imlece doğru gider. İstersen W A S D ya da ok tuşlarını kullan.
 ? Kendime ya da duvara çarparsam yanar mıyım?
@@ -560,7 +563,7 @@ Zombiler süreyle, dalga dalga gelir ve bitiremediğin dalga bir sonrakiyle birl
 ## Train Miner benzeri: Kazı Treni
 [[maden-treni]] de testereli trenle blok biçip vagon birleştirdiğin bir oyun. Farkı kalıcı ilerlemesi: on bölge, köstebek patronlar, yetenekler, müze ve 16 mod var.
 ## Snake Clash benzeri: Sakin Yılan
-[[yilan-oyunu]] da meyve yiyip uzadığın, senden küçük yılanları yuttuğun bir oyun. Farkı temposu: süre yoktur, ısırılınca oyun bitmez, renkler ve sesler göz ve kulak yormayacak kadar kısıktır.
+[[yilan-oyunu]] da büyüdükçe bahçeye hükmettiğin bir yılan oyunu. Farkı yöntemi: rakipleri gövdenle çevreleyip sararsın. Süre yoktur, renkler ve sesler göz ve kulak yormayacak kadar kısıktır.
 ## Hole.io benzeri: Dipsiz
 [[dipsiz]] da küçük bir delikle başlayıp yuttukça büyüdüğün bir oyun. Farkı, rakip delikler yerine şehrin kendisiyle uğraşman: her turdan altın kalır, deliğin gelişir, şehir bitince yenisi açılır.
 ## Bridge Race benzeri: Kunduz Köprüsü

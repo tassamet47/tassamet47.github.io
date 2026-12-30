@@ -39,7 +39,7 @@
   },
   "yilan-oyunu": {
     "title": "Yılan Oyunu Oyna: Sakin Yılan, Ücretsiz 3D Yılan Oyunu",
-    "desc": "Ücretsiz 3D yılan oyunu oyna: meyve ye, uza, senden küçük yılanları yut, bahçenin en uzunu ol. Süre yok, reklam yok, indirmeden tarayıcıda açılır.",
+    "desc": "Ücretsiz 3D yılan oyunu oyna: gövdenle halka çiz, içindeki meyveleri ve yılanları topla, uza. Süre yok, reklam yok, indirmeden tarayıcıda açılır.",
     "alt": [
       "yılan oyunu",
       "yılan oyunu oyna",
@@ -50,8 +50,8 @@
       "sakin oyunlar"
     ],
     "hak": [
-      "Sakin Yılan, tarayıcıda oynanan ücretsiz bir yılan oyunu. Meyve yiyerek uzarsın, sayısı seninkinden küçük olan yılanları yutarsın, büyüklerin ağzından uzak durursun. Bahçede başka yılan kalmayınca sıradaki bahçeye geçersin.",
-      "Eski yılan oyunundan farkı, duvara ya da kendine çarpınca yanmaman. Solucan ve snake oyunlarını sevip acele etmek istemeyenler için yapıldı: süre yok, renkler soluk, sesler kısık.",
+      "Sakin Yılan, tarayıcıda oynanan ücretsiz bir yılan oyunu. Gövdenle halka çizersin, halka kapanınca içindeki meyveler ve yılanlar senin olur. Uzadıkça daha geniş halkalar çizer, daha iri yılanları sararsın. Bahçede başka yılan kalmayınca sıradaki bahçeye geçersin.",
+      "Eski yılan oyunundan farkı, kendine değmenin yanmak değil kazanmak olması. Solucan ve snake oyunlarını sevip acele etmek istemeyenler için yapıldı: süre yok, renkler soluk, sesler kısık.",
       "Ana oyunun yanında Minik Yılan, Meyve Şöleni ve Koca Bahçe gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
