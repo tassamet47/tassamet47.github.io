@@ -368,16 +368,22 @@ Evet, tarayıcıda açılır. İndirme ve üyelik yok.
 h1: Canavar besleme oyunu: Kazan Kepçe rehberi
 title: Canavar Besleme Oyunu: Kazan Kepçe Rehberi ve İpuçları
 desc: Kepçeyi kazana daldır, çıkan yemekle canavarları doyur. Ücretsiz kepçe oyunu Kazan Kepçe'de hangi malzeme ne yapar, hangi yetenek seçilir?
-Oyuncak makinesindeki pençeyi düşün; burada oyuncak yerine köfte, biber ve soğan çıkıyor. Kazan Kepçe'de kepçeyi kazana daldırır, ne tutarsan üstüne gelen aç canavarlara fırlatırsın.
+Kazan Kepçe'de ateş kazanın altındadır. Dipteki malzeme önce pişer, uzun kalırsa yanar. Kepçeyi kazanın istediğin yerine daldırır, çıkardığını sofradaki misafirlerden birine verirsin.
+## Pişmiş mi, çiğ mi?
+- Soluk olan çiğdir, yarım doyurur.
+- Altın kenarlı olan pişmiştir, çiğden üç kat fazla doyurur.
+- Koyulaşan yanmak üzeredir, önce onu al.
+- Kararan yanmıştır, hiç doyurmaz ve kepçede yer kaplar.
 ## Malzemeler ne yapar?
-- Köfte doyurur; en güvenilir atışın.
-- Biber yakar.
-- Limon sekip başka canavara da gider.
-- Soğan ağlatır.
+- Köfte tek başına en çok doyurandır.
+- Biber yiyen misafir sonraki iki turda da doymaya devam eder.
+- Limon yanındaki misafire de seker.
+- Soğan yiyen bir tur bekler, sabrı azalmaz.
+- Yoğurt tezgâhını onarır.
 ## Daha uzun dayanmak için
-Her turda tek dalış hakkın var ve canavarlar her turda bir adım yaklaşır. Bu yüzden en yakındakini doyurmak çoğu zaman en büyüğe vurmaktan iyidir. Öğün aralarında seçtiğin yetenekleri aynı yöne yığ: kepçeyi büyütmek ile malzemeyi güçlendirmek birlikte iyi çalışır. Koca Aç gelmeden hazır ol.
+Misafirin altındaki noktalar kaç tur bekleyeceğini gösterir. Tek noktası kalana öncelik ver. Başının üstündeki malzeme onu iki kat doyurur; halkanın üstündeki sayıyı misafirin sayısına yaklaştırırsan tam karar olur, bahşiş artar. Öğün aralarında seçtiğin yetenekleri aynı yöne yığ: kepçeyi büyütmek ile malzemeyi güçlendirmek birlikte iyi çalışır. Koca Aç gelmeden hazır ol.
 ? Pençe oyunu ile farkı ne?
-Tutma kısmı aynı his. Farkı, tuttuğun şeyin hemen bir işe yaraması ve her elin başka gelişmesi.
+Burada şans yok. Kepçenin neyi alacağını daldırmadan görürsün, önemli olan nereyi ve kimi seçtiğin.
 ? Ücretsiz mi?
 Evet, reklamsız ve üyeliksiz. Üç mekân ve sonsuz mod var.
 

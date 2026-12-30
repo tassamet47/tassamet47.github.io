@@ -218,7 +218,7 @@
   },
   "kazan-kepce": {
     "title": "Kazan Kepçe: Canavar Besleme Oyunu, Ücretsiz Oyna",
-    "desc": "Kepçeyi kazana daldır, çıkan yemekleri aç canavarlara fırlat. İndirmeden oynanan, reklamsız canavar besleme oyunu. Yetenek seç, Koca Aç'ı doyur.",
+    "desc": "Kazanın dibi yanmadan kepçeyi daldır, pişmiş malzemeyi aç canavarlara yetiştir. İndirmeden oynanan, reklamsız canavar besleme oyunu.",
     "alt": [
       "canavar besleme oyunu",
       "pençe oyunu",
@@ -226,8 +226,8 @@
       "yemek fırlatma oyunu"
     ],
     "hak": [
-      "Kazan Kepçe, aç canavarları doyurduğun bir oyun. Oyuncak makinesindeki pençe gibi kepçeyi kazana bırakırsın, ne tutarsa canavarlara fırlar: köfte doyurur, biber yakar, limon seker, soğan ağlatır.",
-      "Her turda tek dalış hakkın var ve canavarlar bir adım yaklaşır. Öğün aralarında yetenek seçer, Koca Aç gelmeden kepçeni büyütürsün. Üç mekân ve sonsuz mod var. İş makinesi oyunu değil; buradaki kepçe mutfaktan.",
+      "Kazan Kepçe, aç canavarları doyurduğun bir yemek oyunu. Kazanın altındaki ateş dipteki malzemeyi önce pişirir, beklersen yakar. Kepçeyi istediğin yere daldırır, çıkardığını istediğin misafire verirsin. Pişmiş malzeme çiğden üç kat fazla doyurur, yanan hiç doyurmaz.",
+      "Köfte çok doyurur, biber sonraki turlarda da doyurmaya devam eder, limon yandakine seker, soğan yiyen misafiri bir tur bekletir. Her misafirin sevdiği bir malzeme ve sınırlı bir sabrı var; sabrı biten tezgâhını ısırıp gider. Öğün aralarında bir yetenek seçersin, beş öğünde bir Koca Aç gelir. Üç mekân ve sonsuz mod var. İş makinesi oyunu değil; buradaki kepçe mutfaktan.",
       "Ana oyunun yanında Acı Gecesi, Koca Aç Sofrası ve Çırak İşi gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
