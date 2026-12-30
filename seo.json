@@ -57,19 +57,19 @@
   },
   "son-sefer": {
     "title": "Son Sefer: Otobüs Yolcu Bindirme Oyunu, Sakin Bulmaca",
-    "desc": "Otobüsleri otoparktan çıkar, yolcuları renklerine göre bindir. Süresiz, koyu temalı, rahatlatıcı otobüs bulmacası. Ücretsiz ve indirmesiz oyna.",
+    "desc": "Gecenin son otobüsünü sür, yolcuları al ve tek çizgide evlerine bırak. Süresiz, koyu temalı, rahatlatıcı otobüs bulmacası. Ücretsiz ve indirmesiz oyna.",
     "alt": [
       "otobüs yolcu bindirme oyunu",
       "otobüs renk oyunu",
       "otobüs oyunu",
-      "otoparktan araba çıkarma oyunu",
+      "tek çizgi oyunu",
       "rahatlatıcı oyun",
       "kafa dağıtmalık oyun"
     ],
     "hak": [
-      "Son Sefer, otobüslere yolcu bindirdiğin sakin bir bulmaca. Sıkışık park yerindeki renkli otobüsleri doğru sırayla çıkarırsın; durakta bekleyenler kendi renklerindeki otobüse biner, dolan otobüs yola çıkar. Bütün duraklar dolar ve kimse binemezse seferi yeniden denersin.",
-      "Otobüs renk eşleştirme ve otoparktan araba çıkarma oyunlarını sevenler yabancılık çekmez. Burada süre sayacı yok, ekran koyu, sesler kısık; kafa dağıtmak için birkaç sefer yapıp çıkabilirsin.",
-      "Ana oyunun yanında Günün Seferi, Dört Durak ve Üç Durak gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
+      "Son Sefer, gecenin son otobüsünü sürdüğün sakin bir otobüs oyunu. Parmağını sokaklarda gezdirirsin, otobüs peşinden gelir. Durakta bekleyen yolcuyu alır, kendi renkli evinin önünde bırakırsın. Otobüs dar olduğu için son binen ilk iner, geçtiğin yerden de bir daha geçemezsin.",
+      "Yolcu bindirme, renk eşleştirme ve tek çizgi oyunlarını sevenler yabancılık çekmez. Burada süre sayacı yok, ekran koyu, sesler kısık. Yanlış gittiysen parmağını geri sürmen yeter. Herkes eve varınca bütün mahalle ışığını yakar.",
+      "Ana oyunun yanında Günün Seferi, Dar Otobüs ve Kapalı Sokaklar gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "dilim-dilim": {

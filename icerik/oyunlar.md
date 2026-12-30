@@ -205,21 +205,27 @@ Hayır, bahçedeki yılanları oyun yönetir. İnternet yavaşken takılmaz, tel
 repo: son-sefer
 h1: Otobüse yolcu bindirme oyunu nasıl oynanır?
 title: Otobüs Yolcu Bindirme Oyunu Nasıl Oynanır? Son Sefer Rehberi
-desc: Otoparktan otobüs çıkarma ve renk eşleştirme oyunu Son Sefer'de hangi otobüs önce çıkmalı, duraklar dolunca ne yapmalı? Kısa ipuçları ve oyna bağlantısı.
+desc: Tek çizgide yolcu taşıma oyunu Son Sefer'de hangi yolcu önce alınmalı, yol kapanınca ne yapmalı? Kısa ipuçları ve oyna bağlantısı.
 link: Son Sefer'i oyna
-Son Sefer, gece vakti geçen sakin bir otobüs bulmacası. Sıkışık park yerindeki otobüsleri doğru sırayla çıkarırsın, durakta bekleyen yolcular kendi renklerindeki otobüse biner. Süre ve puan baskısı yoktur, kafa dağıtmak için birkaç sefer yapıp çıkabilirsin.
-## Hangi otobüs önce çıkmalı?
-- Işığı yanan otobüslerin önü açıktır, yalnız onlar çıkabilir.
-- Kuyruğun başındaki yolcunun rengine bak. O renkten bir otobüs çıkarsa durak çabuk boşalır.
-- Yalnız ilk yolcuya değil, arkasındaki beş altı kişiye de bak. Sıradaki renkleri önceden durağa almak yer kazandırır.
-- Aradığın renk arkada sıkıştıysa önce yolunu kapatan otobüsü çıkar.
-- En az bir durağı boş tutmaya çalış.
-## Duraklar dolarsa
-Bütün duraklar dolar ve sıradaki yolcu hiçbirine binemezse sefer kaybedilir, aynı bölümü baştan denersin. O noktaya gelmeden hamlelerini istediğin kadar geri alabilir, her seferde iki ek durak açabilirsin. İpucu düğmesi de sıradaki doğru otobüsün altını aydınlatır.
+Son Sefer, gece vakti geçen sakin bir otobüs bulmacası. Gecenin son otobüsünü parmağınla sokaklarda sürersin, duraktaki yolcuları alır ve her birini kendi renkli evine bırakırsın. Süre ve puan baskısı yoktur, kafa dağıtmak için birkaç sefer yapıp çıkabilirsin.
+## İki kural her şeyi belirler
+- Son binen ilk iner. Otobüs dar, yalnız kapıdaki yolcu inebilir. Aşağıdaki sırada beyaz halkalı olan odur.
+- Aynı yerden iki kez geçilmez. Yolun tek bir çizgi olarak ilerler.
+## Hangi yolcu önce alınmalı?
+Önce evlere bak, sonra duraklara. Evi en uzakta olan yolcuyu önce al, çünkü en son o inecek. Evi yakında olanı sonra al ve hemen bırak.
+
+- Bir yolcuyu almadan önce kendine sor: bu inmeden kimse inemez, evi yolumun üstünde mi?
+- Haritanın kenarlarını erken dolaş. Ortadan geçersen iki yarı birbirinden kopar.
+- Otobüs dolduysa yeni durağa giremezsin, önce birini bırakman gerekir.
+- Kediyi almak zorunlu değil, ama herkesi bırakmadan önce alırsan fazladan bilet getirir.
+## Yol kapandıysa
+Parmağını geldiğin yoldan geri sür, otobüs de geri gelir ve hamlelerin geri alınır. Bunun bir cezası yoktur. İpucu düğmesi seni doğru yolun son noktasına götürür ve sonraki birkaç kavşağı aydınlatır.
 ? Son Sefer rahatlatıcı bir oyun mu?
-Öyle olsun diye yapıldı. Renkler koyu ve yumuşak, sesler kısık; süre sayacı ve yanıp sönen efekt yok. Kaybedersen tek dokunuşla baştan başlarsın. Sesleri ve müziği ayrı ayrı kapatabilirsin.
+Öyle olsun diye yapıldı. Renkler koyu ve yumuşak, sesler kısık; süre sayacı ve yanıp sönen efekt yok. Kaybetmek de yok, yalnız geri sürersin. Sesleri ve müziği ayrı ayrı kapatabilirsin.
 ? Renkleri ayırt etmekte zorlanıyorum, oynayabilir miyim?
-Menüden renk simgelerini aç. Her rengin otobüsünde ve yolcusunda aynı şekil görünür.
+Diğer bölümünden renk simgelerini aç. Yolcuda ve evinin önünde aynı şekil görünür.
+? Biletler ne işe yarar?
+Otobüsünü boyarsın. Boya yalnız görünümdür, oyunu kolaylaştırmaz.
 ? Kaç bölüm var?
 Bölümler sıra numarasından üretilir, yenileri gelmeye devam eder. On seferde bir semt değişir.
 
