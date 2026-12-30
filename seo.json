@@ -472,7 +472,7 @@
   },
   "zombi-oyunu": {
     "title": "Zombi Oyunu Oyna: Diz Boyu, Ücretsiz 3D Zombi Vurma",
-    "desc": "Ücretsiz zombi oyunu oyna: diz boyu denizde dalga dalga gelen zombileri tara, patronu devir, silahını geliştir. Telefonda ve bilgisayarda, indirmeden.",
+    "desc": "Ücretsiz zombi oyunu oyna: canın suyun boyu. Zombi devirdikçe su iner, deniz çekilince dipteki hazineyi al. Telefonda ve bilgisayarda, indirmeden.",
     "alt": [
       "zombi oyunu",
       "zombi oyunu oyna",
@@ -484,9 +484,9 @@
       "taramalı silah oyunu"
     ],
     "hak": [
-      "Diz Boyu, tarayıcıda oynanan ücretsiz bir 3D zombi oyunu. Dizine kadar gelen sonsuz bir denizdesin ve 27 saniyede bir yeni dalga çıkar. Bitiremediğin dalga bir sonrakiyle birleşir, bu yüzden taramalı, pompalı ve keskin nişancı arasında geçiş yapıp siperleri kullanman gerekir. Kan yok: vurulan zombi renkli küplere dağılır.",
-      "Her 10 dalga bir bölümdür ve sonunda patron bekler. Her 5 dalgada bir ilerlemen kaydedilir; ölürsen son kayıttan başlarsın, altının sende kalır, onunla hasarını, canını ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda yan ekran, otomatik ateş ve isteğe bağlı jiroskop var.",
-      "Ana oyunun yanında Saçma Gecesi, Uzaktan Kumanda ve Cam Kemik gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
+      "Diz Boyu, tarayıcıda oynanan ücretsiz bir 3D zombi oyunu. Canın, suyun boyudur: yara aldıkça su dizinden boğazına çıkar, zombi devirdikçe iner. Dalgayı temizleyince deniz çekilir ve dipte üç hazine kalır. Birini alırsın, su yeni dalgayla geri gelir. Kan yok: vurulan zombi renkli küplere dağılır.",
+      "27 saniyede temizleyemediğin dalga bir sonrakiyle birleşir. Her 10 dalga bir bölümdür ve sonunda patron bekler. Her 5 dalgada bir ilerlemen kaydedilir; ölürsen son kayıttan başlarsın, altının sende kalır, onunla hasarını, boyunu ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda dik ya da yan tutabilirsin: zombiye dokun, silahın ona dönüp sıkar.",
+      "Ana oyunun yanında Saçma Gecesi, Uzaktan Kumanda ve Kısa Boy gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "dalis-oyunu": {

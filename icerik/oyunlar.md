@@ -72,7 +72,13 @@ h1: Zombi oyunu nasıl oynanır?
 title: Zombi Oyunu Nasıl Oynanır? Diz Boyu Rehberi
 desc: Zombi oyununda daha uzun dayanmanın yolu: hangi silah ne zaman, zombi türlerinden nasıl kaçılır, patron nasıl devrilir? Tuşlar ve telefon ayarları.
 link: Diz Boyu'nu oyna
-Diz Boyu'nda dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası çıkar. Dalgayı süresinde bitiremezsen sıradaki dalga onunla birleşir, erken bitirirsen yenisi beklemeden gelir ve altın kazanırsın. Her 10 dalga bir bölümdür, onuncu dalgada patron gelir. Her 5 dalgada bir ilerlemen kaydedilir. Ölürsen son kayıttan başlarsın ve altının sende kalır.
+Diz Boyu'nda can çubuğu yok, canın suyun boyudur. Yara aldıkça su dizinden boğazına çıkar, boyunu aşarsa oyun biter. Zombi devirdikçe su iner, kafadan vurursan daha çok iner. Dalgayı 27 saniyede bitiremezsen sıradaki onunla birleşir. Her 10 dalga bir bölümdür, onuncu dalgada patron gelir. Her 5 dalgada bir ilerlemen kaydedilir. Ölürsen son kayıttan başlarsın ve altının sende kalır.
+## Deniz çekilince ne alınır?
+Dalgayı temizleyince deniz birkaç saniyeliğine çekilir, dipte üç hazine kalır. Yalnız birini alabilirsin.
+- Altın sandığı kalıcı geliştirmeler için para verir.
+- İnci boyunu uzatır ve suyu dizine indirir. Su göğsündeyken en iyisi odur.
+- Batık silah bir sonraki çekilmeye kadar senindir, henüz açmadığın silahlar da çıkar.
+- 3., 6. ve 9. dalgadan sonra kristaller çıkar. Her biri bölüm sonuna kadar süren bir güçtür.
 ## Bilgisayar tuşları
 - WASD: yürü, fare: bak, sol tık: ateş, sağ tık: nişan
 - 1: taramalı, 2: pompalı, 3: uzun menzil. Tekerlek de silah değiştirir.
@@ -85,15 +91,15 @@ Diz Boyu'nda dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası çı
 - Atlayan ve asit atan zombide kırmızı halkaya bak ve halkanın dışına çık.
 - Kapı taşıyan zombide önden gelen gövde atışlarını kapı karşılar. Kafasına nişan al ya da kapıyı pompalıyla kır.
 ## Patronu devirmek
-Patronun beyaz dalgası gelince üstünden zıpla. Hücumundan sonra kısa bir süre sersemler, en çok hasarı o anda verirsin. Bölümü geçemiyorsan altınını önce Hasar ve Can geliştirmesine harca.
+Patronun beyaz dalgası gelince üstünden zıpla. Hücumundan sonra kısa bir süre sersemler, en çok hasarı o anda verirsin. Bölümü geçemiyorsan altınını önce Hasar ve Boy geliştirmesine harca.
 ? Telefonda nasıl oynanır?
-Telefonu yan çevir. Soldaki kol yürütür, sağı sürükleyerek bakarsın. Otomatik ateş açık gelir: nişan zombiye gelince silah kendi ateş eder. İstersen menüdeki Telefon kontrolleri bölümünden kapatabilir ya da jiroskopu açabilirsin.
+Telefonu dik ya da yan tutabilirsin. Soldaki kol yürütür. Zombiye dokununca silahın ona dönüp sıkar, basılı tutarsan sürer. Bakmak için sağı sürükle. Hazineye dokunursan kendin yürürsün. Jiroskop, Diğer menüsündeki Telefon kontrolleri bölümünde.
 ? 100. dalgaya ulaşmak için baştan mı başlıyorum?
 Hayır. Her 5 dalgada bir ilerlemen kaydedilir. Örneğin 95. dalgayı geçtiysen 96. dalgadan başlarsın.
 ? Kaç harita var?
 İlk 10 bölümün her biri ayrı bir deniz. Sonrasında oyun temaları karıştırarak yeni haritalar kurar, bir son yok.
 ? Kan var mı?
-Yok. Zombiler küp kafalıdır ve vurulunca renkli küplere dağılır.
+Yok. Zombiler vurulunca renkli küplere dağılır.
 ? Ücretsiz mi, indirmek gerekiyor mu?
 Ücretsiz ve reklamsız. Telefonda da bilgisayarda da tarayıcıdan açılır.
 
