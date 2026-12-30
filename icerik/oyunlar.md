@@ -51,9 +51,15 @@ h1: Dalış oyunu nasıl oynanır?
 title: Dalış Oyunu Nasıl Oynanır? Bubblepocket Dive Rehberi
 desc: Dalış oyununda daha derine inmenin yolu: hangi kartlar birlikte alınır, köpekbalığından nasıl kurtulunur, altın önce neye harcanır?
 link: Bubblepocket Dive'ı oyna
-Bubblepocket Dive'da dalgıcın kendi kendine iner, sen onu parmağınla sağa sola kaydırırsın. Dalış iki şekilde biter: nefesin tükenir ya da köpekbalığı seni yakalar. Bilgisayarda fareyle ya da ok tuşlarıyla oynanır.
+Bubblepocket Dive'da dalgıcın kendi kendine iner, sen onu parmağınla sağa sola kaydırırsın. Topladıkların arkandan gelen baloncuk cebe girer. Kısa bir dokunuşla cebi yüzeye yollarsın, gemideki Pip karşılığında hava gönderir. Bilgisayarda fareyi gezdirip tıklarsın ya da ok tuşları ve boşlukla oynarsın.
+## Cebi ne zaman yollamalı?
+- Küçük cep az altın verir, hava da getirmez. En az yeşil olmasını bekle.
+- Sarı cep yaklaşık 7, turuncu cep 15 saniye hava getirir. Altını da katlanır.
+- Cep büyüdükçe genişler ve senin geçtiğin yolun aynısından geçer. Sıkışık bir geçit görünce girmeden yolla.
+- Cep bir engele değerse patlar. Altının üçte biri önüne dökülür, onları yeniden toplayabilirsin.
+- Dalış biterken cebinde kalan altın sayılmaz. Nefesin azalınca bekleme.
 ## Köpekbalığından kurtulmak
-İlk çarpışta köpekbalığı arkana takılır ve 7 saniye kalır. Bu sürede altın peşinde koşma, engelsiz yolu seç. Çarpmadan dayanırsan gider. Akıntıdayken engeller sana çarpmaz, yakındaki bir girdap en güvenli yerdir.
+Dalgıcın kendisi bir engele çarpınca köpekbalığı arkana takılır ve 7 saniye kalır. O gitmeden bir daha çarparsan dalış biter. En az yeşil olmuş bir cebi yollarsan köpekbalığı hemen kaçar. Akıntıdayken engeller sana çarpmaz, yakındaki bir girdap en güvenli yerdir.
 ## Birlikte alınacak kartlar
 - Mıknatıs ve Altın Eldiven: 12 saniyede bir ekrandaki bütün altınlar sana akar.
 - Palet ve Uzun Akıntı: akıntıdayken engelleri kırar, altın alırsın.
@@ -62,7 +68,7 @@ Bubblepocket Dive'da dalgıcın kendi kendine iner, sen onu parmağınla sağa s
 - Derin Kese ve Çan: çan her çaldığında bir sandık düşer.
 - Ay Işığı ve İkiz Dalgıç: ay ışığında altınlar iki kat sayılır.
 ## Hangi kart seçilmeli?
-Bir dalışta en çok 6 farklı kart taşıyabilirsin. Sarı yanan kart elindeki bir kartın eşidir ve komboyu hemen açar. Dalışların çoğu nefes bittiği için sona erer, bu yüzden erken gelen Büyük Tüp iyi bir seçimdir.
+Bir dalışta en çok 6 farklı kart taşıyabilirsin. Sarı yanan kart elindeki bir kartın eşidir ve komboyu hemen açar. Kupalar da cebe girer, kart ancak cep yüzeye çıkınca gelir. Dalışların çoğu nefes bittiği için sona erer, bu yüzden erken gelen Büyük Tüp iyi bir seçimdir.
 ## Altın neye harcanmalı?
 Önce Hava tüpü ve Baloncuk seviyelerini yükselt, daha uzun dalış daha çok altın demektir. Görevleri üçer üçer bitirince açılan sandık altınını kalıcı olarak %5 artırır.
 
