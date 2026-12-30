@@ -90,19 +90,19 @@
     ]
   },
   "kunduz-koprusu": {
-    "title": "Kunduz Köprüsü: Ağaç Devirmeli Köprü Yarışı Oyunu",
-    "desc": "Ağacı kemir, devir, gövdesinden karşıya geç. İndirmeden oynanan ücretsiz 3D köprü yarışı oyunu; domino yap, barajını büyüt, yeni nehirler aç.",
+    "title": "Kunduz Köprüsü: Köprü Yarışı ve Tahta Toplama Oyunu",
+    "desc": "Tahta topla, köprü kur, üç kunduzdan önce karşıya geç. İndirmeden oynanan ücretsiz 3D köprü yarışı oyunu; barajını büyüt, yeni nehirler aç.",
     "alt": [
       "köprü yarışı oyunu",
-      "ağaç kesme oyunu",
+      "tahta toplama oyunu",
       "köprü yapma oyunu",
-      "domino oyunu",
+      "renk toplama oyunu",
       "kunduz oyunu"
     ],
     "hak": [
-      "Kunduz Köprüsü bir köprü yarışı oyunu. Ağacı kemirirsin, durduğun yerin tersine devrilir, karşı kıyıya uzanan gövde köprün olur. Devrilen ağaç çarptığını da devirir. Üç kunduzdan önce bitişe varmaya çalışırsın.",
-      "Yarışta kestiğin odun evdeki barajını büyütür, kaybettiğin yarış da işe yarar. Baraj dolunca nehrin reisiyle yarışır, kalıcı bir kart seçer ve yeni nehre geçersin.",
-      "Ana oyunun yanında Günün Parkuru, Uzun Domino ve Buz Pisti gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
+      "Kunduz Köprüsü bir köprü yarışı oyunu. Kendi renginden tahta toplar, sırtına yığar, adalar arasına köprü kurar ve üç kunduzdan önce bitişe varmaya çalışırsın. Tahtası çok olan, çarpıştığı rakibi devirir.",
+      "Yarışta döşediğin her tahta evdeki barajını büyütür, kaybettiğin yarış da işe yarar. Baraj dolunca nehrin reisiyle yarışır, kalıcı bir kart seçer ve yeni nehre geçersin.",
+      "Ana oyunun yanında Günün Parkuru, Omuz Omuza ve Buz Pisti gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
     ]
   },
   "tamu-kapisi": {
