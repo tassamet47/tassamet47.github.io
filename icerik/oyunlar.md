@@ -4,15 +4,15 @@ h1: Mavi Kanat nasıl oynanır?
 title: Kuş Oyunu Nasıl Oynanır? Mavi Kanat Rehberi
 desc: Mavi Kanat'ta daha uzağa uçmanın yolu: ne zaman süzülünür, balık nerede yakalanır, yavrular kaç balıkla uçar, çarpınca ne olur?
 link: Mavi Kanat'ı oyna
-Dokununca kuş kanat çırpar, basılı tutunca süzülür, bırakınca hızla alçalır. Bilgisayarda boşluk tuşu da aynı işi görür. Suya değmek oyunu bitirmez: kuş dalar, balığı kapar ve yukarı fırlar.
+Dokununca kuş kanat çırpar, basılı tutunca süzülür, bırakınca hızla alçalır. Bilgisayarda boşluk tuşu da aynı işi görür. Suya değmek oyunu bitirmez: kuş dalar ve yukarı fırlar.
 ## Geçitlerden rahat geçmek
 - Açıklığın alt kenarını hedefle. Kanat çırpınca yükselirsin, alttan girersen yukarıda yerin kalır.
 - Bir sonraki geçit alçaktaysa basılı tutma, bırak. Süzülerek inmek uzun sürer.
 - Geçit yakınsa üst üste dokunma. Tek çırpış çoğu zaman yeter.
 ## Balık ne zaman yakalanır?
-Balıklar iki geçidin arasında, suyun yüzündedir. Geçitten çıkar çıkmaz bırakırsan suya girip bir sonraki geçitten önce yükselmeye vaktin kalır. Sıradaki geçit çok yüksekse o balığı bırakmak daha iyidir. Altın alabalık havaya sıçrar ve iki balık sayılır, onun için suya inmen gerekmez. Mor iri balık dipte yüzer ve üç balık sayılır. Ona ancak yüksekten, süzülmeden bırakınca ulaşırsın.
+Balıklar iki geçidin arasında, sen yaklaşınca sudan sıçrar. Sudaki halka nereden çıkacağını gösterir. Üstüne ya da hemen yakınına uçman yeter, gagan kendiliğinden kapar. Altın alabalık daha alçaktan sıçrar ve iki balık sayılır. Mor iri balık dipte yüzer ve üç balık sayılır. Onun için geçitten çıkar çıkmaz parmağını bırakıp suya dal, kuş yukarı kendisi fırlar.
 ## Yavrular nasıl uçar?
-Her yuvada üç yavru vardır. Bir yavru üç balık yiyince uçar ve yanına katılır. Gagan en çok beş balık alır, bu yüzden bir yuvayı tamamlamak için birkaç uçuş gerekir.
+Her yuvada üç yavru vardır. Bir yavru üç balık yiyince uçar ve yanına katılır. Gagan dokuz balık alır, iyi bir uçuşta bir yuvadaki üç yavruyu birden doyurabilirsin.
 ## Çarpınca ne olur?
 Yanında uçan yavru varsa yerini o alır ve yola devam edersin. Kimse yoksa uçuş biter, son ulaştığın yuvadan yeniden başlarsın. Zor bir bölüme gelmeden önceki yuvada yavru büyütmek bu yüzden işe yarar.
 ? Mavi Kanat ücretsiz mi?
