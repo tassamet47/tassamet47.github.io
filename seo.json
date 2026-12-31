@@ -1,4 +1,46 @@
 {
+  "yemezler": {
+    "title": "Yemezler: Dikkat Testi ve Şaşırtmalı Zihin Oyunları",
+    "desc": "On şaşırtmalı soru, on tuzak. Dikkatini dene, sahte mesajı ve şişirilmiş indirimi tanımayı öğren. Ücretsiz, üyeliksiz, günde beş dakika.",
+    "alt": [
+      "dikkat testi",
+      "dikkat testi soruları",
+      "zihin oyunları",
+      "zihin oyunları oyna",
+      "zeka soruları",
+      "şaşırtmalı sorular",
+      "zihin antrenmanı",
+      "dolandırıcılık mesajı nasıl anlaşılır",
+      "sahte mesaj",
+      "eleştirel düşünme"
+    ],
+    "hak": [
+      "Yemezler, kandırılmaya karşı bir zihin antrenmanı. Her turda on olta gelir. Bir kısmı hızlı zihin oyunudur, bir kısmı günlük hayatta karşına çıkan türden: sahte mesaj, şişirilmiş fiyat, kesik grafik, acele ettiren satıcı.",
+      "Bir oltaya gelirsen nedenini ve ne yapacağını tek cümleyle okursun. Aynı oltaya üst üste üç kez gelmezsen o olta kırılır. Arada dürüst örnekler de vardır, çünkü her şeyden şüphelenmek de yanıltır.",
+      "Genel zekâyı artırdığını söylemiyoruz. Araştırmalar, kandırma yöntemlerini önceden tanımanın işe yaradığını gösteriyor. Kaynaklar sitede yazılı."
+    ]
+  },
+  "super-xox": {
+    "title": "Süper XOX: 2 Kişilik Büyük XOX Oyunu Oyna",
+    "desc": "Dokuz tahtalı büyük XOX oyunu. Yazdığın kare, rakibinin oynayacağı tahtayı seçer. Bilgisayara karşı ya da aynı telefonda 2 kişilik oyna, ücretsiz.",
+    "alt": [
+      "xox oyunu",
+      "xox oyunu 2 kişilik",
+      "xox oyunu 2 kişilik büyük",
+      "xox oyunu zor",
+      "xox oyna",
+      "büyük xox",
+      "ultimate tic tac toe",
+      "xox oyunu nasıl oynanır",
+      "2 kişilik zeka oyunu",
+      "strateji oyunu"
+    ],
+    "hak": [
+      "Süper XOX, dokuz küçük XOX tahtasından oluşan bir oyun. Küçük tahtada hangi kareye yazarsan, rakibin o yerdeki tahtada oynamak zorunda kalır. Üç tahtayı yan yana kazanan maçı alır.",
+      "Bilgisayarda on rakip var, sırayla yenilir. Kaybedince maçın döndüğü hamle gösterilir, oradan yeniden denersin. Aynı telefonda iki kişi de oynanır.",
+      "Her gün yeni bir soru gelir: verilen konumda iki hamlede kazan."
+    ]
+  },
   "tam-gaz": {
     "title": "Tam Gaz: Ücretsiz Hızlı Okuma Egzersizleri ve Testi",
     "desc": "Hızlı okuma egzersizleri: kelimeler aksın, sen ortadaki sarıya bak. Kendi metnini yapıştır, dakikada kaç kelime okuduğunu ölç. Ücretsiz, üyeliksiz.",

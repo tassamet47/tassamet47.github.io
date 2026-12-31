@@ -1,3 +1,27 @@
+@ super-xox
+repo: super-xox
+h1: Büyük XOX oyunu nasıl oynanır?
+title: Büyük XOX Oyunu Nasıl Oynanır? 2 Kişilik Süper XOX
+desc: Dokuz tahtalı büyük XOX oyununun kuralları, 2 kişilik oynama ve zor rakibi yenmek için ipuçları. Kısa anlatım ve ücretsiz oyna bağlantısı.
+link: Süper XOX'u oyna
+Normal XOX'ta iki taraf da dikkat ederse maç hep berabere biter. Büyük XOX'ta dokuz küçük tahta var ve yazdığın kare rakibinin nerede oynayacağını belirliyor. Bu yüzden her hamlede iki şeyi birden düşünürsün.
+## Kurallar
+- Küçük bir tahtada üçü yan yana getiren o tahtayı kazanır.
+- Üç küçük tahtayı yan yana kazanan maçı kazanır.
+- Küçük tahtanın sağ üst karesine yazarsan rakibin büyük oyunun sağ üst tahtasında oynar. Diğer kareler de aynı.
+- Gönderildiğin tahta bittiyse istediğin açık tahtada oynarsın.
+## Zor rakibi nasıl yenersin?
+Bir kareye yazmadan önce rakibini nereye gönderdiğine bak. Kazandığın küçük tahta güzel ama rakibini tek hamlede tahta alacağı yere yolluyorsan pahalıya gelir.
+
+- Rakibini bitmiş bir tahtaya gönderme. İstediği yerde oynama hakkı kazanır.
+- Orta tahta dört ayrı üçlünün içinde, köşeler üç üçlünün. Önce onlara bak.
+- Bazen küçük bir tahtayı bırakmak daha iyidir. Büyük üçlüye yaramayan tahta fazla bir şey kazandırmaz.
+## 2 kişilik nasıl oynanır?
+Süper XOX'ta iki kişi seçeneğine dokun, telefonu ortaya koyun ve sırayla yazın. Oynanacak tahta sarı görünür. İnternetten uzaktaki biriyle oynama yok.
+? Büyük XOX ile ultimate tic tac toe aynı oyun mu?
+Evet. İngilizcede ultimate tic tac toe denen dokuz tahtalı XOX budur.
+? Bilgisayar çok mu zor?
+On rakip var, ilki kolay, sonuncusu epey zor. Kaybedince maçın döndüğü hamleyi gösterir, oradan yeniden denersin.
 @ kus-oyunu
 repo: kus-oyunu
 h1: Mavi Kanat nasıl oynanır?

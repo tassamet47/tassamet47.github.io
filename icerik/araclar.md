@@ -1,3 +1,23 @@
+@ yemezler
+repo: yemezler
+h1: Dolandırıcılık mesajı nasıl anlaşılır?
+title: Dolandırıcılık Mesajı Nasıl Anlaşılır? Sahte Mesaj Testi
+desc: Sahte kargo, banka ve çekiliş mesajlarını nasıl tanırsın? Bakman gereken dört şey ve kendini deneyebileceğin ücretsiz dikkat testi.
+link: Yemezler'i aç
+Sahte mesajlar akıllı insanları da yakalıyor, çünkü seni düşünmeye değil acele etmeye çağırıyorlar. Gönderen değişse de istedikleri şeyler hep aynı.
+## Dört şeye bak
+- Acele ettiriyor mu? "24 saat içinde", "hemen", "son uyarı" gibi sözler düşünme vaktini kısaltmak içindir.
+- Para, kart bilgisi ya da telefonuna gelen kodu istiyor mu? Banka sana kod sormaz.
+- Bir linke basmanı mı istiyor? Basma, kurumun uygulamasını ya da sitesini kendin aç.
+- Bunu bekliyor muydun? Katılmadığın çekilişten ödül, vermediğin siparişten kargo gelmez.
+## Her mesaj sahte değil
+Yarınki randevunu hatırlatan, senden bir şey istemeyen mesaj büyük ihtimalle normaldir. Her şeyden şüphelenirsen gerçek uyarıyı da kaçırırsın. [[yemezler]] içinde sahte ve gerçek örnekler karışık gelir, ayırmayı denersin.
+## Bilgini verdiysen
+Hemen bankanı ara, kartını ve hesabını kapattır. Sonra 155'i ara ya da en yakın karakola git. Mesajı silme, delil olur.
+? Yakınım yeni numaradan para isterse ne yapmalıyım?
+Bildiğin eski numarasından ara. Ulaşamıyorsan yalnız onun bileceği bir şey sor.
+? Alıştırma yapmak gerçekten işe yarar mı?
+Kandırma yöntemini önceden tanımak işe yarıyor. Çevrim içi yanıltıcı içerik üzerine 33 deneyi birleştiren bir çalışmada, yöntemleri tanıyanlar güvenilir olanla olmayanı daha iyi ayırdı. Bu site ayrıca denenmedi.
 @ makas
 h1: Filigransız video düzenleme rehberi
 title: Filigransız Video Düzenleme (Online, Ücretsiz) Rehberi
