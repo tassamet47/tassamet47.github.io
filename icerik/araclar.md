@@ -1,3 +1,29 @@
+@ eldiven
+repo: eldiven
+h1: Kaleci antrenman programı nasıl hazırlanır?
+title: Kaleci Antrenman Programı Nasıl Hazırlanır? Örnek Plan
+desc: Isınmadan soğumaya bir kaleci antrenmanı: bölümler, süreler, tekrar sayısı ve yaşa göre dikkat edilecekler. Örnek 60 dakikalık planla.
+link: Eldiven'i aç
+İyi bir kaleci antrenmanı tek konuya bakar. Isınmadan maç benzeri oyuna kadar her set o konuya hizmet edince kaleci ne öğrendiğini bilir.
+## 60 dakikalık örnek: yan top
+- 10 dakika ısınma: karşılıklı tutuş, sonra ayak çalışması.
+- 10 dakika teknik: havadan dik atılan topu en yüksek noktada alma.
+- 20 dakika ana bölüm: önce boş alanda, sonra mankenlerin arasında kanattan gelen orta.
+- 15 dakika maç benzeri: ortayı al, ayağa kalk, kanattaki oyuncuya at.
+- 5 dakika soğuma ve kısa konuşma.
+## Tekrar sayısı
+Kaleci çalışması kısa ve hızlıdır. Altı sekiz tekrardan sonra dinlenme koy. Uçuş ve sıçrama sayısını ayrıca say, çünkü en çok onlar yorar.
+## Yaşa göre
+- Küçüklerde oyun, tutuş ve düşmekten korkmama önce gelir. Yere yatışı oturarak ve diz üstünden öğret.
+- Boy uzama döneminde sıçrama ve sert düşüşü azalt.
+- Büyüklerde karar vermeyi çalış: çıkmak mı, kalmak mı?
+## Seti çizmek
+[[eldiven]] içinde kaleyi, dubayı ve topu sahaya koyup hareketi parmağınla çizersin. Set oynar, kaleciye telefondan gösterebilirsin. Hazır antrenmanlardan birini açıp değiştirmek en kolay başlangıç.
+? Tek kaleciyle antrenman yapılır mı?
+Evet. Tekrarları azalt, araları uzat. İki kalecide biri çalışırken öteki servis yapıp dinlenir.
+? Ücretsiz mi?
+Evet, üyelik de istemez. Hazırladığın planlar kendi cihazında durur, yedeğini alabilirsin.
+
 @ yemezler
 repo: yemezler
 h1: Dolandırıcılık mesajı nasıl anlaşılır?

@@ -1,4 +1,21 @@
 {
+  "eldiven": {
+    "title": "Eldiven: Kaleci Antrenman Programı Hazırlama ve Çizme",
+    "desc": "Kaleci antrenmanını hazırla, setini sahada çiz, animasyon olarak izlet. Yaşa göre hazır programlar, takvim, video ve PDF. Ücretsiz, üyeliksiz.",
+    "alt": [
+      "kaleci antrenman programı",
+      "kaleci çalışmaları",
+      "antrenman çizim programı",
+      "futbol antrenman programı hazırlama",
+      "kaleci antrenörü",
+      "taktik tahtası"
+    ],
+    "hak": [
+      "Eldiven, kaleci antrenörlerinin antrenman hazırladığı bir site. Kaleyi, dubayı, engeli ve topu sahaya koyup kimin nereye gideceğini parmağınla çizersin. Set kuşbakışı ya da 3D olarak oynar.",
+      "Yaş, kaleci sayısı, süre ve konu seçince ısınmadan soğumaya bir antrenman hazırlar. U8'den A takıma hazır antrenmanlar ve haftalara yayılan programlar da var. İstersen kullandığın yapay zekâya yazdırıp cevabındaki bağlantıyla açabilirsin.",
+      "Antrenmanı sahada süre tutarak yürütebilir, seti video olarak kaydedebilir, planı yazdırabilirsin. Kayıtların yalnız kendi cihazında durur. Yaşa ve sağlığa uygunluğuna antrenör karar verir."
+    ]
+  },
   "bukalemun": {
     "title": "Bukalemun: Yazı mı Renk mi? Stroop Testi Renk Oyunu",
     "desc": "MAVİ yazıyor ama rengi kırmızı. Yazıyı okuma, rengine bas. Her doğruda hızlanan, bir yanlışta biten ücretsiz renk ve dikkat oyunu.",
