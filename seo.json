@@ -1,4 +1,23 @@
 {
+  "bukalemun": {
+    "title": "Bukalemun: Yazı mı Renk mi? Stroop Testi Renk Oyunu",
+    "desc": "MAVİ yazıyor ama rengi kırmızı. Yazıyı okuma, rengine bas. Her doğruda hızlanan, bir yanlışta biten ücretsiz renk ve dikkat oyunu.",
+    "alt": [
+      "renk oyunu",
+      "stroop testi",
+      "dikkat oyunu",
+      "refleks oyunu",
+      "yazı renk oyunu",
+      "renk söyleme oyunu",
+      "dikkat testi",
+      "zeka oyunu"
+    ],
+    "hak": [
+      "Bukalemun, Stroop etkisinden yapılmış bir renk oyunu. Ekranda bir renk adı yazar ama harfleri başka renktedir. Sen yazıyı değil, rengi seçersin.",
+      "Her doğruda süre kısalır. Önce seçenekler artar, sonra yerleri karışır, sonra düğmeler de boyanır. Kart siyah olunca kural döner, bu kez yazıyı okursun. Tek yanlışta oyun biter.",
+      "Arkadaşına meydan okuma linki gönderebilirsin, ona da aynı kelimeler gelir. Kırmızı ile yeşili karıştıranlar menüden yeşil yerine siyahı açabilir. Bu bir oyun, sağlık testi değil."
+    ]
+  },
   "yemezler": {
     "title": "Yemezler: Dikkat Testi ve Şaşırtmalı Zihin Oyunları",
     "desc": "On şaşırtmalı soru, on tuzak. Dikkatini dene, sahte mesajı ve şişirilmiş indirimi tanımayı öğren. Ücretsiz, üyeliksiz, günde beş dakika.",

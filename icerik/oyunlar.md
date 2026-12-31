@@ -1,3 +1,24 @@
+@ bukalemun
+repo: bukalemun
+h1: Stroop testi nedir, renk oyunu nasıl oynanır?
+title: Stroop Testi Nedir? Yazı ve Renk Oyunu Bukalemun
+desc: MAVİ yazıp kırmızıya boyanmış kelimenin rengini söylemek neden zor? Stroop etkisi kısaca ve bunu oyuna çeviren ücretsiz Bukalemun.
+link: Bukalemun'u oyna
+Ekranda MAVİ yazıyor ama harfler kırmızı. Rengini sorunca çoğu kişi bir an duruyor. Çünkü okumak alışkanlık olmuş, sen istemesen de yazıyı okuyorsun. Bu yavaşlamaya Stroop etkisi deniyor.
+## Oyun nasıl oynanır?
+- Kelimeyi okuma, harflerin rengine bas.
+- Her doğruda süre biraz kısalır. Bir yanlışta oyun biter.
+- Kart siyah olursa kural değişir, bu kez yazıyı oku.
+## Daha uzun dayanmak için
+- Gözünü kelimenin tamamına değil, tek bir harfin içine dik.
+- Bukalemunun rengine aldanma. İlerledikçe seni şaşırtmak için renk değiştirir.
+- Düğmeler boyanınca düğmenin rengine değil, üstündeki yazıya bak.
+## Arkadaşınla yarış
+Oyun bitince meydan okuma linki gönder. Arkadaşına da aynı kelimeler aynı sırayla gelir.
+? Bu gerçek bir stroop testi mi?
+Aynı fikirden yapılmış bir oyun. Sonucu sağlık ya da dikkat ölçümü olarak kullanma.
+? Renk körüyüm, oynayabilir miyim?
+Menüde yeşil yerine siyahı açabilirsin. Kırmızı ile yeşili karıştıranlar için eklendi.
 @ super-xox
 repo: super-xox
 h1: Büyük XOX oyunu nasıl oynanır?
