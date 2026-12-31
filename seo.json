@@ -1,4 +1,24 @@
 {
+  "tam-gaz": {
+    "title": "Tam Gaz: Ücretsiz Hızlı Okuma Egzersizleri ve Testi",
+    "desc": "Hızlı okuma egzersizleri: kelimeler aksın, sen ortadaki sarıya bak. Kendi metnini yapıştır, dakikada kaç kelime okuduğunu ölç. Ücretsiz, üyeliksiz.",
+    "alt": [
+      "hızlı okuma egzersizleri",
+      "hızlı okuma metinleri",
+      "hızlı okuma testi",
+      "hızlı okuma teknikleri",
+      "hızlı okuma çalışmaları",
+      "okuma hızı ölçme",
+      "dakikada kaç kelime okuyorum",
+      "anlayarak hızlı okuma",
+      "schulte tablosu",
+      "göz egzersizi"
+    ],
+    "hak": [
+      "Tam Gaz, tarayıcıda çalışan ücretsiz bir hızlı okuma oyunu. Kelimeler yol levhasında tek tek, üçer üçer ya da cümle cümle akar; ortadaki kelime sarı görünür, gözün orada kalır. Kendi metnini yapıştırabilir, .txt dosyası açabilir ya da hazır metinlerden seçebilirsin.",
+      "Her metnin sonunda sorular gelir. Doğru bildikçe hız artar, kaçırdıkça düşer; okuyup anladığın kelimeler seni Edirne'den Kars'a götürür. Silinen yazı, yan aynalar, levha avı ve Schulte tablosu da küçük oyunlar olarak yanında. Hangi alıştırmanın ne kadar kanıtı olduğu sayfada kaynaklarıyla yazıyor."
+    ]
+  },
   "kus-oyunu": {
     "title": "Mavi Kanat: Flappy Bird Tarzı 3D Kuş Oyunu Oyna",
     "desc": "Ücretsiz 3D kuş oyunu: yalıçapkınıyla nehir boyunca uç, suya dalıp balık yakala, yuvadaki yavruları büyüt. İndirmeden, reklamsız, telefonda ve PC'de.",

@@ -359,3 +359,27 @@ Ona benzer, ama ölçtüğü şey çok kısa görünen bir işareti yakalayabilm
 Bunu söyleyemeyiz. Dikkat sorunu günlük hayatını etkiliyorsa bir uzmana görünmek gerekir.
 ? Yanıp sönen ışık var mı?
 Kısa süreli noktalar var. Işığa duyarlı epilepsin varsa kullanma.
+
+@ tam-gaz
+h1: Hızlı okuma egzersizleri: ne işe yarar, nasıl yapılır?
+title: Hızlı Okuma Egzersizleri ve Teknikleri (Ücretsiz Rehber)
+desc: Hızlı okuma egzersizleri nasıl yapılır, dakikada kaç kelime okumak normal, hangi teknik gerçekten işe yarar? Araştırmalara dayanan sade ve ücretsiz rehber.
+Hızlı okumanın amacı sayfayı çabuk bitirmek değil, aynı sürede daha çok şey anlamaktır. Araştırmalar hız ile anlama arasında bir denge olduğunu gösteriyor: hızı iki üç katına çıkarınca anlama genellikle düşüyor. Yine de alıştırmayla biraz hızlanmak mümkün.
+## Dakikada kaç kelime okumak normal?
+İngilizce okuyan yetişkinlerde sessiz okuma ortalaması dakikada 238 kelime civarında bulundu. Türkçede kelimeler daha uzun olduğu için sayı daha düşük çıkabilir. Kendini başkasıyla değil, kendi ilk ölçümünle karşılaştır.
+## Evde yapılabilecek egzersizler
+- Önce normal hızını ölç: kısa bir metni her zamanki gibi oku, süre tut, sonra soruları cevapla.
+- Süreni azar azar kısalt. Okuduğun cümle silinirken yetişmeye çalışmak, araştırmalarda en umut veren yöntemlerden biri.
+- Üç kelimelik gruplara bak. Gözünü ortadaki kelimeye koy, yanlarını göz ucuyla al.
+- Aradığın bilgiyi bulmak için göz gezdir. Ana fikri yakalamaya yarar, ayrıntıyı kaçırır.
+- Her gün biraz oku. Bildiğin kelime sayısı arttıkça hızın da artar.
+## Geri dönüp okumak kötü mü?
+Hayır. Birçok kursta yasaklanır ama geri dönmesi engellenen okurların metni daha az anladığı görüldü. Anlamadığın yerde dönmek doğru olandır.
+## Tam Gaz ne yapar?
+Kendi metnini yapıştırır ya da hazır metinlerden seçersin. Yazı yol levhasında tek kelime, üç kelime veya cümle cümle akar, ortadaki kelime sarı görünür. Sonunda sorular gelir; doğru bildikçe hız artar, kaçırdıkça düşer. Yanında dört küçük oyun daha var.
+? Schulte tablosu okumayı hızlandırır mı?
+Bunu gösteren güvenilir bir çalışma bulamadık. Isınma ve dikkat oyunu olarak kullanabilirsin.
+? Günde ne kadar çalışmalıyım?
+Kısa ve düzenli çalışmak daha kolay sürer. Günde beş on dakikayla başla, haftada bir hızını yeniden ölç.
+? Ücretsiz mi?
+Evet. Üyelik istemez, yapıştırdığın metin cihazından çıkmaz.
