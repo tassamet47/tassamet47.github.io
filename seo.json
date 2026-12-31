@@ -1,4 +1,23 @@
 {
+  "koca-balik": {
+    "title": "Koca Balık: Dev Balık Tutma ve Doğrama Oyunu",
+    "desc": "Dev balığı halatla karaya çek, lazerle doğrat, dilimleri penguenlere sat. İndirmeden, reklamsız, telefonda ve PC'de ücretsiz 3D balık oyunu.",
+    "alt": [
+      "balık tutma oyunu",
+      "balık oyunu",
+      "balık kesme oyunu",
+      "balık satma oyunu",
+      "işletme oyunu",
+      "vinç oyunu",
+      "reklamdaki balık oyunu",
+      "3d balık oyunu"
+    ],
+    "hak": [
+      "Koca Balık'ta sarı yağmurluklu bir kutup ayısısın. Kıyıda yürürsün, vincin pençesi suyun üstünde seninle gezer. Kapacağın balığı sen seçersin, sonra halatla karaya çekersin.",
+      "Balık çırpınınca halatı bırakman gerekir, yoksa kopar. Karaya çıkan balığı lazer dilimler. Dilimleri sırtında taşıyıp penguenlere ve kızaklı morslara satarsın.",
+      "Parayla vinci, sepeti, lazeri ve çizmeyi güçlendirirsin. Oyun Koca Reis adlı efsane balığı karaya çekince biter, istersen limanda oynamaya devam edersin."
+    ]
+  },
   "eldiven": {
     "title": "Eldiven: Kaleci Antrenman Programı Hazırlama ve Çizme",
     "desc": "Kaleci antrenmanını hazırla, setini sahada çiz, animasyon olarak izlet. Yaşa göre hazır programlar, takvim, video ve PDF. Ücretsiz, üyeliksiz.",

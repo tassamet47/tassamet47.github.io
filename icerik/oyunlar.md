@@ -1,3 +1,26 @@
+@ koca-balik
+repo: koca-balik
+h1: Koca Balık nasıl oynanır?
+title: Balık Tutma Oyunu Nasıl Oynanır? Koca Balık Rehberi
+desc: Koca Balık'ta halat neden kopar, temiz çekiş ne kazandırır, önce ne alınır, dilimler en pahalıya kime satılır, Koca Reis nasıl çekilir?
+link: Koca Balık'ı oyna
+Kıyıya yürüyünce vincin pençesi suyun üstünde seninle gezer. Pençeyi bir balığın üstüne getirip KAP düğmesine bas, bilgisayarda boşluk tuşuna. Balık takılınca sağa doğru yürüyerek onu karaya çekersin.
+## Halat neden kopuyor?
+- Ekranda BIRAK yazınca elini çek. Balık çırpınırken asılırsan alttaki kırmızı çubuk dolar ve halat kopar.
+- Balık durulur durulmaz yeniden asıl. İlk anda çekersen balık fazladan yol alır.
+- Kırmızı çubuğu fazla doldurmadan çektiğin balıktan dörtte bir fazla dilim çıkar.
+- Balık vince ağır geliyorsa önce vinci güçlendir.
+## Dilimleri kime satmalı?
+Tezgâhtaki penguenler dilimi normal fiyattan alır. Kızaklı morslar toptan alır ve yüzde kırk fazla öder. Silindir şapkalı aşçı belli bir balık ister ve iki katını verir, ama uzun süre beklemez. Tütsühane açılınca dilimleri önce oraya bırak, tütsülenen dilim iki kattan biraz fazla eder.
+## Parayı önce neye harcamalı?
+Önce vinç ve sepet işe yarar. Vinç daha pahalı balık demektir, sepet daha az gidip gelmek. Lazer yetişmemeye başlayınca onu hızlandır. Yardımcı fok dilimleri tezgâha kendi taşır, sen o sırada yeni balık çekersin.
+## Koca Reis nasıl çekilir?
+Koca Reis baştan beri denizde dolaşır ama vinç son kademeye yaklaşmadan onu çekemezsin. Karaya çıkınca dilimleri bütün limanı kaplar. Oyun orada biter, istersen aynı limanda oynamayı sürdürürsün.
+? Koca Balık ücretsiz mi?
+Evet. Reklam, üyelik ve satın alma yok.
+? Oyundan çıkınca ilerlemem silinir mi?
+Hayır. Paran ve aldıkların aynı cihazda saklanır, kaldığın yerden devam edersin.
+
 @ bukalemun
 repo: bukalemun
 h1: Stroop testi nedir, renk oyunu nasıl oynanır?
