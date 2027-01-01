@@ -1,3 +1,33 @@
+@ sarmasik
+repo: sarmasik
+h1: Sarmaşık nasıl oynanır, arkadaşlar nasıl katılır?
+title: Arkadaşlarla Hayatta Kalma Oyunu: Sarmaşık Rehberi
+desc: Sarmaşık'ta oda nasıl açılır, Kör Çan'dan nasıl kaçılır, ilk gün ne toplanır, üs nereye kurulur? Tuşlar ve kısa ipuçları.
+link: Sarmaşık'ı oyna
+Kulübenin önünde uyanırsın. İçerideki telsizi dinleyince ilk sarı kurdele görünür. Kurdeleler yol boyunca seni bir duraktan ötekine götürür, ekranın üstündeki pusulada da sıradaki durağın yönü yazar.
+## Arkadaşlarım nasıl katılır?
+- Giriş ekranında Birlikte oyna, sonra Oda aç düğmesine bas.
+- Çıkan linki arkadaşlarına gönder. Linki açan doğrudan senin dünyana gelir.
+- Oda senin bilgisayarında çalışır. Sen çıkınca kapanır, ama dünyanın bir kopyası arkadaşlarında kalır.
+- Bağlanamayan olursa okul ya da iş ağı engelliyor olabilir, ev internetiyle denesin.
+## Zombilerden nasıl saklanılır?
+- C ile çömel. Yavaş yürürsün ama seni çok daha geç fark ederler.
+- Q tuşuna basılı tutunca duvarın arkasındakileri de görürsün.
+- Şişe fırlatınca sesin geldiği yere giderler. G ile nişan alıp bırak.
+- Arkadan yaklaşıp E'ye basarsan sessizce indirirsin.
+## Kör Çan nedir?
+Kafasında mantar açmış olanlara Kör Çan denir. Görmez ama çok iyi duyar ve yakaladığını bırakmaz. Çantanda sivri uç varsa E ile kurtulursun. Bıçak ve banttan yeni sivri uç yapabilirsin.
+## Üs nereye kurulur?
+Yola yakın ama şehrin dışında bir yer seç. Önce ateş yak, çünkü ölünce orada uyanırsın. Sonra kazık duvar ve kapı koy. Ağaç keserek kütük toplarsın. Bir sandık koyarsan malzemeyi arkadaşlarınla paylaşırsınız.
+## Silahlar nasıl güçlenir?
+Hurda toplayıp bir tezgâha git. Tren garajında ve kampta hazır tezgâh var, kendi üssüne de kurabilirsin. Her silahın hasarı, şarjörü ve hızı üç kademe artar.
+? Sarmaşık ücretsiz mi?
+Evet. Reklam, üyelik ve satın alma yok.
+? Kaç kişi oynanır?
+Tek başına da oynanır, arkadaşlarınla da. Bir sınır koymadık, ama kişi arttıkça odayı açanın interneti ve bilgisayarı daha çok çalışır.
+? Telefonda açılıyor mu?
+Hayır. Klavye ve fare gerekiyor.
+
 @ koca-balik
 repo: koca-balik
 h1: Koca Balık nasıl oynanır?

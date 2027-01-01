@@ -1,4 +1,23 @@
 {
+  "sarmasik": {
+    "title": "Sarmaşık: Arkadaşlarınla Ücretsiz Hayatta Kalma Oyunu",
+    "desc": "Tarayıcıda açılan co-op hayatta kalma oyunu. Terk edilmiş şehirleri gez, zombilerden saklan, üs kur. İndirmeden, üyeliksiz, bilgisayarda.",
+    "alt": [
+      "hayatta kalma oyunu",
+      "arkadaşlarla oynanan oyunlar",
+      "co-op oyun",
+      "zombi hayatta kalma oyunu",
+      "üs kurma oyunu",
+      "açık dünya oyunu",
+      "tarayıcıda survival oyunu",
+      "birlikte oynanan oyun"
+    ],
+    "hak": [
+      "Sarmaşık'ta terk edilmiş bir dünyada uyanırsın. Nehir adında biri yol boyunca sarı kurdele bağlamış. Kurdeleleri takip edip dokuz durakta kervana ne olduğunu öğrenirsin.",
+      "Harita bir tohumdan üretilir ve her yöne sonsuza kadar sürer. Ormanda malzeme toplar, şehirde silah ve yiyecek arar, kazık duvar, kapı ve ateşle üs kurarsın. Gece zombiler üssüne gelir.",
+      "Arkadaşların bir linkle yanına katılır, kişi sınırı yoktur. Oda, kuran kişinin bilgisayarında çalışır. Klavye ve fare gerekir, kayıtlar kendi bilgisayarında durur."
+    ]
+  },
   "koca-balik": {
     "title": "Koca Balık: Dev Balık Tutma ve Doğrama Oyunu",
     "desc": "Dev balığı halatla karaya çek, lazerle doğrat, dilimleri penguenlere sat. İndirmeden, reklamsız, telefonda ve PC'de ücretsiz 3D balık oyunu.",
