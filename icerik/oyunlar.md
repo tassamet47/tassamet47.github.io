@@ -2,9 +2,18 @@
 repo: sarmasik
 h1: Sarmaşık nasıl oynanır, arkadaşlar nasıl katılır?
 title: Arkadaşlarla Hayatta Kalma Oyunu: Sarmaşık Rehberi
-desc: Sarmaşık'ta oda nasıl açılır, Kör Çan'dan nasıl kaçılır, ilk gün ne toplanır, üs nereye kurulur? Tuşlar ve kısa ipuçları.
+desc: Sarmaşık'ta oda nasıl açılır, altı şehirde ne var, Kör Çan'dan nasıl kaçılır, üs nereye kurulur? Tuşlar ve kısa ipuçları.
 link: Sarmaşık'ı oyna
-Kulübenin önünde uyanırsın. İçerideki telsizi dinleyince ilk sarı kurdele görünür. Kurdeleler yol boyunca seni bir duraktan ötekine götürür, ekranın üstündeki pusulada da sıradaki durağın yönü yazar.
+Kulübenin önünde uyanırsın. İçerideki telsizi dinleyince ilk sarı kurdele görünür. Kurdeleler seni önce benzinliğe, sonra ilk şehir Camlıova'ya götürür. Ekranın üstündeki pusulada sıradaki yerin yönü yazar.
+## Haritada hangi şehirler var?
+- Camlıova: cam seraların şehri, altında Kök Mahzeni.
+- Batık Liman: denizin yuttuğu liman, altında kanallar.
+- Makas: trenlerin şehri, altında eski metro.
+- Şenlik: ışıkları hâlâ yanan lunapark.
+- Akmaden: karlı maden kasabası. Gitmeden mont dik, üşürsün.
+- Doruk: kuleler şehri, hikâyenin sonu.
+## Görevler nereden alınır?
+Şehirdeki insanlarla E ile konuş. J tuşu elindeki görevleri gösterir, oradan hangisini izleyeceğini seçersin. Her şehrin ocağında bir iş panosu da var, oradaki işler bitmez ve gittikçe zorlaşır. Kazandığın yetenek puanlarını K ile harcarsın.
 ## Arkadaşlarım nasıl katılır?
 - Giriş ekranında Birlikte oyna, sonra Oda aç düğmesine bas.
 - Çıkan linki arkadaşlarına gönder. Linki açan doğrudan senin dünyana gelir.
@@ -20,7 +29,7 @@ Kafasında mantar açmış olanlara Kör Çan denir. Görmez ama çok iyi duyar 
 ## Üs nereye kurulur?
 Yola yakın ama şehrin dışında bir yer seç. Önce ateş yak, çünkü ölünce orada uyanırsın. Sonra kazık duvar ve kapı koy. Ağaç keserek kütük toplarsın. Bir sandık koyarsan malzemeyi arkadaşlarınla paylaşırsınız.
 ## Silahlar nasıl güçlenir?
-Hurda toplayıp bir tezgâha git. Tren garajında ve kampta hazır tezgâh var, kendi üssüne de kurabilirsin. Her silahın hasarı, şarjörü ve hızı üç kademe artar.
+Hurda toplayıp bir tezgâha git. Şehirlerde hazır tezgâh var, kendi üssüne de kurabilirsin. Her silahın hasarı, şarjörü ve hızı beş kademe artar. Son kademeler çelik ister, çeliği görevlerden ve iş panosundan kazanırsın.
 ? Sarmaşık ücretsiz mi?
 Evet. Reklam, üyelik ve satın alma yok.
 ? Kaç kişi oynanır?

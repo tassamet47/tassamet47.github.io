@@ -1,7 +1,7 @@
 {
   "sarmasik": {
     "title": "Sarmaşık: Arkadaşlarınla Ücretsiz Hayatta Kalma Oyunu",
-    "desc": "Tarayıcıda açılan co-op hayatta kalma oyunu. Terk edilmiş şehirleri gez, zombilerden saklan, üs kur. İndirmeden, üyeliksiz, bilgisayarda.",
+    "desc": "Tarayıcıda açılan co-op hayatta kalma oyunu. Altı farklı şehri görevlerle keşfet, zombilerden saklan, üs kur. İndirmeden, bilgisayarda.",
     "alt": [
       "hayatta kalma oyunu",
       "arkadaşlarla oynanan oyunlar",
@@ -13,8 +13,8 @@
       "birlikte oynanan oyun"
     ],
     "hak": [
-      "Sarmaşık'ta terk edilmiş bir dünyada uyanırsın. Nehir adında biri yol boyunca sarı kurdele bağlamış. Kurdeleleri takip edip dokuz durakta kervana ne olduğunu öğrenirsin.",
-      "Harita bir tohumdan üretilir ve her yöne sonsuza kadar sürer. Ormanda malzeme toplar, şehirde silah ve yiyecek arar, kazık duvar, kapı ve ateşle üs kurarsın. Evlerin dolaplarını karıştırır, benzin bulup arabayla yola çıkarsın. Gölde balık tutar, geyik avlar, tarla eker, eski haritalarla gömülü hazine ararsın. Gece zombiler üssüne gelir.",
+      "Sarmaşık'ta terk edilmiş bir dünyada uyanırsın. Nehir adında biri yol boyunca sarı kurdele bağlamış. Kurdeleler seni altı şehirden geçirir: cam seralar, su altında kalmış bir liman, tren şehri, lunapark, karlı bir maden kasabası ve kulelerle dolu Doruk. Her şehrin bir kaptanı, kendi görevleri ve altında gezilecek bir yeraltı var.",
+      "Seksen beş görev, şehir şehir iş panoları, açılacak yetenekler ve bulunacak çizimler var. Şehirlerin arası zombilerin dolaştığı serbest bölge. Ormanda malzeme toplar, evlerde silah ve yiyecek arar, kazık duvar, kapı ve ateşle üs kurarsın. Evlerin dolaplarını karıştırır, benzin bulup arabayla yola çıkarsın. Gölde balık tutar, geyik avlar, tarla eker, eski haritalarla gömülü hazine ararsın. Gece zombiler üssüne gelir.",
       "Arkadaşların bir linkle yanına katılır, kişi sınırı yoktur. Oda, kuran kişinin bilgisayarında çalışır. Klavye ve fare gerekir, kayıtlar kendi bilgisayarında durur."
     ],
     "online": 1
