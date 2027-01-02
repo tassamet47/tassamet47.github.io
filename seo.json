@@ -16,7 +16,8 @@
       "Sarmaşık'ta terk edilmiş bir dünyada uyanırsın. Nehir adında biri yol boyunca sarı kurdele bağlamış. Kurdeleleri takip edip dokuz durakta kervana ne olduğunu öğrenirsin.",
       "Harita bir tohumdan üretilir ve her yöne sonsuza kadar sürer. Ormanda malzeme toplar, şehirde silah ve yiyecek arar, kazık duvar, kapı ve ateşle üs kurarsın. Evlerin dolaplarını karıştırır, benzin bulup arabayla yola çıkarsın. Gölde balık tutar, geyik avlar, tarla eker, eski haritalarla gömülü hazine ararsın. Gece zombiler üssüne gelir.",
       "Arkadaşların bir linkle yanına katılır, kişi sınırı yoktur. Oda, kuran kişinin bilgisayarında çalışır. Klavye ve fare gerekir, kayıtlar kendi bilgisayarında durur."
-    ]
+    ],
+    "online": 1
   },
   "koca-balik": {
     "title": "Koca Balık: Dev Balık Tutma ve Doğrama Oyunu",
@@ -29,13 +30,16 @@
       "işletme oyunu",
       "vinç oyunu",
       "reklamdaki balık oyunu",
-      "3d balık oyunu"
+      "3d balık oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Koca Balık'ta sarı yağmurluklu bir kutup ayısısın. Kıyıda yürürsün, vincin pençesi suyun üstünde seninle gezer. Kapacağın balığı sen seçersin, sonra halatla karaya çekersin.",
       "Balık çırpınınca halatı bırakman gerekir, yoksa kopar. Karaya çıkan balığı lazer dilimler. Dilimleri sırtında taşıyıp penguenlere ve kızaklı morslara satarsın.",
+      "En çok dört kişi aynı limanda çalışabilir. İpe birlikte asılınca tek başına çekemeyeceğin balık çıkar, ama çırpınınca herkesin bırakması gerekir.",
       "Parayla vinci, sepeti, lazeri ve çizmeyi güçlendirirsin. Oyun Koca Reis adlı efsane balığı karaya çekince biter, istersen limanda oynamaya devam edersin."
-    ]
+    ],
+    "online": 1
   },
   "eldiven": {
     "title": "Eldiven: Kaleci Antrenman Programı Hazırlama ve Çizme",
@@ -65,13 +69,16 @@
       "yazı renk oyunu",
       "renk söyleme oyunu",
       "dikkat testi",
-      "zeka oyunu"
+      "zeka oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Bukalemun, Stroop etkisinden yapılmış bir renk oyunu. Ekranda bir renk adı yazar ama harfleri başka renktedir. Sen yazıyı değil, rengi seçersin.",
       "Her doğruda süre kısalır. Önce seçenekler artar, sonra yerleri karışır, sonra düğmeler de boyanır. Kart siyah olunca kural döner, bu kez yazıyı okursun. Tek yanlışta oyun biter.",
+      "Canlı yarış için oda kurup link gönderebilirsin; herkes aynı kelimelerle kendi telefonunda oynar.",
       "Arkadaşına meydan okuma linki gönderebilirsin, ona da aynı kelimeler gelir. Kırmızı ile yeşili karıştıranlar menüden yeşil yerine siyahı açabilir. Bu bir oyun, sağlık testi değil."
-    ]
+    ],
+    "online": 1
   },
   "yemezler": {
     "title": "Yemezler: Dikkat Testi ve Şaşırtmalı Zihin Oyunları",
@@ -107,13 +114,16 @@
       "ultimate tic tac toe",
       "xox oyunu nasıl oynanır",
       "2 kişilik zeka oyunu",
-      "strateji oyunu"
+      "strateji oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Süper XOX, dokuz küçük XOX tahtasından oluşan bir oyun. Küçük tahtada hangi kareye yazarsan, rakibin o yerdeki tahtada oynamak zorunda kalır. Üç tahtayı yan yana kazanan maçı alır.",
       "Bilgisayarda on rakip var, sırayla yenilir. Kaybedince maçın döndüğü hamle gösterilir, oradan yeniden denersin. Aynı telefonda iki kişi de oynanır.",
+      "Uzaktaki arkadaşınla da oynanır: odayı kurar, linki gönderirsin, o da kendi telefonundan girer.",
       "Her gün yeni bir soru gelir: verilen konumda iki hamlede kazan."
-    ]
+    ],
+    "online": 1
   },
   "tam-gaz": {
     "title": "Tam Gaz: Ücretsiz Hızlı Okuma Egzersizleri ve Testi",
@@ -165,13 +175,16 @@
       "renkli merdiven oyunu",
       "stickman oyunu",
       "çöp adam koşu oyunu",
-      "tırmanma oyunu"
+      "tırmanma oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Aya Merdiven, tarayıcıda oynanan ücretsiz bir merdiven oyunu. Stickman'in koşarken kendi rengindeki basamakları toplar, merdiveni yukarı doğru uzar. Kapılarda ileride en çok hangi renk varsa onu seçersin, duvara tırmandıkça basamakların eksilir, yeşil trambolinle karşı çatıya uçar, iplerde merdivenine tutunup kayar. Her bölüm çarpanlı bir kuleyle biter.",
       "Diğer merdiven toplama oyunlarından farkı, bir yere varması: körfezdeki çatılarda başlar, her basamakta yarım metre yükselip şehrin, dağların ve bulutların üstünden uzaya çıkar, 1.500 metrede Ay'a merdiven dayarsın. Takılırsan sonraki denemede duvarlar biraz alçalır.",
+      "En çok altı kişiyle Ay yarışı da var: aynı yolda koşar, üç kuleye birlikte tırmanırsınız. En çok basamak çıkan Ay'a ilk varır.",
       "Ana oyunun yanında Günün Kulesi, Minik Basamak ve Aç Testereler gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
-    ]
+    ],
+    "online": 1
   },
   "yilan-oyunu": {
     "title": "Yılan Oyunu Oyna: Sakin Yılan, Ücretsiz 3D Yılan Oyunu",
@@ -183,13 +196,16 @@
       "solucan oyunu",
       "snake oyunu",
       "kobra oyunu",
-      "sakin oyunlar"
+      "sakin oyunlar",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Sakin Yılan, tarayıcıda oynanan ücretsiz bir yılan oyunu. Gövdenle halka çizersin, halka kapanınca içindeki meyveler ve yılanlar senin olur. Uzadıkça daha geniş halkalar çizer, daha iri yılanları sararsın. Bahçede başka yılan kalmayınca sıradaki bahçeye geçersin.",
       "Eski yılan oyunundan farkı, kendine değmenin yanmak değil kazanmak olması. Solucan ve snake oyunlarını sevip acele etmek istemeyenler için yapıldı: süre yok, renkler soluk, sesler kısık.",
+      "Arkadaşlarınla aynı bahçede de gezebilirsin: odayı kurar, linki gönderirsin.",
       "Ana oyunun yanında Minik Yılan, Meyve Şöleni ve Koca Bahçe gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
-    ]
+    ],
+    "online": 1
   },
   "son-sefer": {
     "title": "Son Sefer: Otobüs Yolcu Bindirme Oyunu, Sakin Bulmaca",
@@ -217,13 +233,16 @@
       "pizza yapma oyunu",
       "pizza dükkanı işletme oyunu",
       "restoran işletme oyunu",
-      "dükkan işletme oyunu"
+      "dükkan işletme oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Dilim Dilim, tek fırınla açtığın pizzacıyı şube şube büyüttüğün bir dükkân işletme oyunu. Sıcak pizzayı fırından alır, masaların istediği kadar dilim dağıtırsın. Pizzayı artansız bitirirsen fazladan kazanırsın. Kazandıkça fırın, masa ve çalışan alırsın.",
       "Bir pizza sekiz dilimdir ve her masa başka sayıda dilim ister. Hangi masaya önce gideceğin bu yüzden önemli. Bilgisayarda W A S D, telefonda ekranın altındaki joystickle yürürsün.",
+      "En çok dört kişi aynı dükkânı birlikte işletebilir: odayı kurar, linki gönderirsin, kasa ortak olur.",
       "Ana oyunun yanında Öğle Telaşı, Artan Olmasın ve Hızlı Açılış gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
-    ]
+    ],
+    "online": 1
   },
   "kunduz-koprusu": {
     "title": "Kunduz Köprüsü: Köprü Yarışı ve Tahta Toplama Oyunu",
@@ -233,13 +252,16 @@
       "tahta toplama oyunu",
       "köprü yapma oyunu",
       "renk toplama oyunu",
-      "kunduz oyunu"
+      "kunduz oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Kunduz Köprüsü bir köprü yarışı oyunu. Kendi renginden tahta toplar, sırtına yığar, adalar arasına köprü kurar ve üç kunduzdan önce bitişe varmaya çalışırsın. Tahtası çok olan, çarpıştığı rakibi devirir.",
       "Yarışta döşediğin her tahta evdeki barajını büyütür, kaybettiğin yarış da işe yarar. Baraj dolunca nehrin reisiyle yarışır, kalıcı bir kart seçer ve yeni nehre geçersin.",
+      "Arkadaşlarınla da yarışabilirsin: odayı kurar, linki gönderirsin, rakip kunduzların yerine onlar geçer.",
       "Ana oyunun yanında Günün Parkuru, Omuz Omuza ve Buz Pisti gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
-    ]
+    ],
+    "online": 1
   },
   "tamu-kapisi": {
     "title": "Tamu Kapısı: Türk Mitolojisi Oyunu, Ücretsiz Idle RPG",
@@ -264,13 +286,16 @@
       "kara delik oyunu",
       "delik oyunu",
       "şehir yutma oyunu",
-      "yiyerek büyüme oyunu"
+      "yiyerek büyüme oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Dipsiz, küçük bir kara delikle başlayıp koca şehri yuttuğun bir oyun. Önce çiçekleri, tavukları, çitleri yutarsın; delik büyüdükçe arabalar, evler ve gökdelenler de sığar. Bir tur 90 saniye sürer.",
       "Altınla deliğini geliştirir, şehirde bir şey kalmayınca sıradakine geçersin. Kasabadan adaya, şeker diyarından Ay'a on temalı şehir var; ondan sonra her numara yeni bir şehir kurar.",
+      "Arkadaşlarınla aynı şehre de girebilirsin: odayı kurar, linki gönderirsin, herkesin kendi deliği olur.",
       "Ana oyunun yanında Günün Şehri, Otuz Saniye ve Nokta Kadar gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
-    ]
+    ],
+    "online": 1
   },
   "yil-fisim": {
     "title": "2026 Özeti: Kendi Yıl Sonu Fişini Oluştur | 2026 Fişim",
@@ -446,13 +471,16 @@
     "alt": [
       "sesi ters çevirme",
       "ters konuşma oyunu",
-      "tersten konuşma"
+      "tersten konuşma",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Tersten Söyle'de sesini kaydedersin, kayıt ters çevrilip çalar. O garip sesi taklit edersin; taklidin de ters çevrildiğinde ilk söylediğin cümle çıkıyorsa kazandın.",
-      "Yalnızca sesi ters çevirip dinlemek için de kullanabilirsin. Arkadaş grubunda biri gizlice kaydeder, diğeri tersini taklit eder. Kayıt cihazında kalır, bir yere gönderilmez.",
+      "Yalnızca sesi ters çevirip dinlemek için de kullanabilirsin. Arkadaş grubunda biri gizlice kaydeder, diğeri tersini taklit eder. Tek başına oynarken kayıt cihazında kalır; odada oynarken yalnız odadaki arkadaşlarının cihazına gider.",
+      "Uzaktaki arkadaşlarınla oda kurup oynayabilirsin; herkes kendi telefonundan dinler ve taklit eder.",
       "Her gün yenilenen küçük görevler, başarımlar ve bilgi kartlarından oluşan bir albüm var. İstersen hiç açmazsın, sitenin geri kalanı aynı kalır."
-    ]
+    ],
+    "online": 1
   },
   "anda-kal": {
     "title": "Anda Kal: Kaygı İçin Nefes Egzersizi ve Farkındalık",
@@ -514,12 +542,15 @@
       "el kaldırmadan çizme oyunu",
       "tek çizgi çizme oyunu",
       "tek çizgi oyunu",
-      "resim çizme oyunu"
+      "resim çizme oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Tek Çizgi Kelime bir el kaldırmadan çizme oyunu. Ne çizeceğin söylenir: muz, ev, kuş, araba. 30 saniyen var ve kalemi kaldırdığın an çizim biter.",
-      "Hazır çizgilerin üstünden geçilen bulmacalardan farklı olarak burada serbestsin; söyleneni kendi çizginle anlatırsın. Çizimlerin galerinde birikir, beğendiğini kart olarak paylaşırsın."
-    ]
+      "Hazır çizgilerin üstünden geçilen bulmacalardan farklı olarak burada serbestsin; söyleneni kendi çizginle anlatırsın. Çizimlerin galerinde birikir, beğendiğini kart olarak paylaşırsın.",
+      "Arkadaşlarınla da oynanır: biri çizer, ötekiler çizimi canlı izleyip ne olduğunu bilmeye çalışır."
+    ],
+    "online": 1
   },
   "kelime-zinciri": {
     "title": "Kelime Zinciri: Kelime Merdiveni, Harf Değiştirme Oyunu",
@@ -529,12 +560,15 @@
       "harf değiştirme oyunu",
       "tek harf değiştirme oyunu",
       "günlük kelime oyunu",
-      "kelime bulmaca"
+      "kelime bulmaca",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Kelime Zinciri, kelime merdiveni diye de bilinen harf değiştirme oyunu. Bir başlangıç, bir hedef kelimen var; her hamlede tek harf değiştirirsin ve her adım gerçek bir Türkçe kelime olmalıdır. Örneğin KAR, KAŞ, TAŞ.",
-      "Her gün herkese aynı yeni bulmaca gelir, serbest oyunda istediğin kadar devam edebilirsin. Son harften yeni kelime türetilen oyunla karıştırılır; burada kelimenin içinden harf değişir."
-    ]
+      "Her gün herkese aynı yeni bulmaca gelir, serbest oyunda istediğin kadar devam edebilirsin. Son harften yeni kelime türetilen oyunla karıştırılır; burada kelimenin içinden harf değişir.",
+      "Arkadaşınla da yarışabilirsin: linki gönderirsin, ikinize de aynı kelimeler gelir."
+    ],
+    "online": 1
   },
   "zaman-algisi-oyunu": {
     "title": "10 Saniye Durdurma Oyunu, Saniye Tahmin Et | Zaman Algısı",
@@ -543,12 +577,15 @@
       "10 saniye durdurma oyunu",
       "saniye tahmin etme oyunu",
       "zaman tahmin etme oyunu",
-      "zaman algısı testi"
+      "zaman algısı testi",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Zaman Algısı, süreye bakmadan oynanan bir tahmin oyunu. Başlat, istediğin an durdur ve kaç saniye geçtiğini söyle. 10 saniye durdurma oyununu da böyle oynarsınız: hedef 10 der, en yakın olanı seçersiniz.",
-      "Tek başına puanını izleyebilir ya da aynı telefonda 2-6 kişi yarışabilirsiniz. Gerçek süreye en yakın tahmin turu alır."
-    ]
+      "Tek başına puanını izleyebilir ya da aynı telefonda 2-6 kişi yarışabilirsiniz. Gerçek süreye en yakın tahmin turu alır.",
+      "Arkadaşların uzaktaysa oda kurup link gönderirsin; herkes kendi telefonundan aynı anda tahmin eder."
+    ],
+    "online": 1
   },
   "formda": {
     "title": "Formda: Evde Spor Programı, Ekipmansız 10 Dakika",
@@ -598,13 +635,16 @@
       "sniper oyunu oyna",
       "fps oyunu oyna",
       "silah oyunu",
-      "vurma oyunu"
+      "vurma oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Tek Mermi, tarayıcıda oynanan ücretsiz bir 3D keskin nişancı oyunu. Yanında gerçekten tek mermi var: birini vurursan eline döner, ıskalarsan düştüğü yerde kalır ve sen onu geri alana kadar bıçakla kalırsın. İlk 10 puanı alan ya da iki dakika sonunda önde olan kazanır, ilk üçe giren sıradaki maça geçer. Kan yok: vurulan karakter renkli küplere dağılır ve birazdan geri döner.",
       "Diğer sniper oyunlarından farkı gelişme yolu. Reklam izleyerek güç almazsın: üst üste 3 isabet mermini 3 atış boyunca özel yapar, Bazuka ya da Duvar Delen gibi. Altınla mıknatısını, ayakkabını ve yeleğini geliştirirsin. Mermin yokken birini bıçaklarsan mermi hemen geri gelir: sol tık seri keser, sağ tık yavaştır ama tek vuruşta eler. Maç geçtikçe sekiz bıçak çeşidi açılır. Limandan Ay'a altı arena var, her beşinci maçta bir reis bekler.",
+      "Arkadaşlarınla aynı arenaya da girebilirsin: odayı kurar, linki gönderirsin, robotların yerine onlar geçer.",
       "Ana oyunun yanında Yalnız Bıçak, Kafa Avı ve Bir Dakika gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
-    ]
+    ],
+    "online": 1
   },
   "zombi-oyunu": {
     "title": "Zombi Oyunu Oyna: Diz Boyu, Ücretsiz 3D Zombi Vurma",
@@ -617,13 +657,16 @@
       "zombi hayatta kalma oyunu",
       "zombi silah oyunu",
       "silahla zombi vurma oyunu",
-      "taramalı silah oyunu"
+      "taramalı silah oyunu",
+      "arkadaşınla online oyun"
     ],
     "hak": [
       "Diz Boyu, tarayıcıda oynanan ücretsiz bir 3D zombi oyunu. Canın, suyun boyudur: yara aldıkça su dizinden boğazına çıkar, zombi devirdikçe iner. Dalgayı temizleyince deniz çekilir ve dipte üç hazine kalır. Birini alırsın, su yeni dalgayla geri gelir. Kan yok: vurulan zombi renkli küplere dağılır.",
       "27 saniyede temizleyemediğin dalga bir sonrakiyle birleşir. Her 10 dalga bir bölümdür ve sonunda patron bekler. Her 5 dalgada bir ilerlemen kaydedilir; ölürsen son kayıttan başlarsın, altının sende kalır, onunla hasarını, boyunu ve şarjörünü geliştirirsin. İlk 10 bölümün denizi elle yapıldı, sonrasında oyun temaları karıştırıp yeni denizler kurar. Telefonda dik ya da yan tutabilirsin: zombiye dokun, silahın ona dönüp sıkar.",
+      "Arkadaşlarınla co-op da oynanır: en çok dört kişi aynı dalgaya karşı durur, düşen arkadaşını kaldırırsın.",
       "Ana oyunun yanında Saçma Gecesi, Uzaktan Kumanda ve Kısa Boy gibi kısa modlar açılır. Her gün yenilenen görevler, haftalık görevler, başarımlar, günlük hediye ve bilgi kartlarından oluşan bir albüm var. Kaydını bir kodla başka cihaza taşıyabilir, yazıyı büyütüp hareketi azaltabilirsin."
-    ]
+    ],
+    "online": 1
   },
   "dalis-oyunu": {
     "title": "Dalış Oyunu Oyna: Bubblepocket Dive, Ücretsiz",

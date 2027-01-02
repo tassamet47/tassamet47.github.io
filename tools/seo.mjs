@@ -26,7 +26,7 @@ export function apply(h, p) {
         { '@type': 'ItemList', name: 'Tüm projeler', itemListElement: others.map((o, i) => ({ '@type': 'ListItem', position: i + 1, name: o.name, url: o.url })) } ] }
     : { '@context': 'https://schema.org', '@type': p.type === 'oyun' ? ['VideoGame', 'WebApplication'] : 'WebApplication', name: p.name, ...(s.alt ? { keywords: s.alt.join(', ') } : {}), url, description: desc,
         ...(reh(p.repo) ? { subjectOf: { '@type': 'Article', headline: reh(p.repo).h1, url: `${ROOT}rehber/${p.repo}/` } } : {}),
-        ...(p.type === 'oyun' ? { gamePlatform: 'Web browser', playMode: 'SinglePlayer' } : {}), image: `${url}og-image.png`, inLanguage: 'tr', applicationCategory: p.type === 'arac' ? 'DesignApplication' : CAT[p.cat] || 'WebApplication',
+        ...(p.type === 'oyun' ? { gamePlatform: 'Web browser', playMode: s.online ? ['SinglePlayer', 'MultiPlayer'] : 'SinglePlayer' } : {}), image: `${url}og-image.png`, inLanguage: 'tr', applicationCategory: p.type === 'arac' ? 'DesignApplication' : CAT[p.cat] || 'WebApplication',
         operatingSystem: 'Web', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, publisher: ORG };
   const block = `<!-- SEO:start (tools/seo.mjs üretir, elle değiştirme) -->
 <link rel="canonical" href="${url}">
